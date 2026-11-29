@@ -78,6 +78,13 @@
           }
         ]
       }
+    ],
+    "special_indicators": [
+      {
+        "name": "苹果汁含量",
+        "value": "100",
+        "unit": "%"
+      }
     ]
   },
   "attributes": {
@@ -137,23 +144,23 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "nutrition_table",
-      "cropped_sha256": "3f2cc4a26a321affc9b094a6f4905874f12ea0f8448814285dfc19f2567ed3e4",
-      "media_ref": "opf-media://sha256/3f2cc4a26a321affc9b094a6f4905874f12ea0f8448814285dfc19f2567ed3e4",
+      "cropped_sha256": "51f05ec7e87c5b90ef4588331cd9f1f79208eb218565308e536411575cc6cd7d",
+      "media_ref": "opf-media://sha256/51f05ec7e87c5b90ef4588331cd9f1f79208eb218565308e536411575cc6cd7d",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "specimen_id": "sp-huiyuan-apple-juice-1l",
-      "evidence_id": "sha256:3f2cc4a26a321affc9b094a6f4905874f12ea0f8448814285dfc19f2567ed3e4"
+      "evidence_id": "sha256:51f05ec7e87c5b90ef4588331cd9f1f79208eb218565308e536411575cc6cd7d"
     },
     {
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "barcode_net_content",
-      "cropped_sha256": "3648e0fc0d6efcec48c29103b58f479ead9bbfd9c867dab2123cfe218b7dece9",
-      "media_ref": "opf-media://sha256/3648e0fc0d6efcec48c29103b58f479ead9bbfd9c867dab2123cfe218b7dece9",
+      "cropped_sha256": "54b7f04e17e5f70be9340ee88f573190adf498cf59b2f1d50ab4b2a4eddf6b89",
+      "media_ref": "opf-media://sha256/54b7f04e17e5f70be9340ee88f573190adf498cf59b2f1d50ab4b2a4eddf6b89",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "specimen_id": "sp-huiyuan-apple-juice-1l",
-      "evidence_id": "sha256:3648e0fc0d6efcec48c29103b58f479ead9bbfd9c867dab2123cfe218b7dece9"
+      "evidence_id": "sha256:54b7f04e17e5f70be9340ee88f573190adf498cf59b2f1d50ab4b2a4eddf6b89"
     },
     {
       "type": "label_photo",
@@ -175,8 +182,8 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:3f2cc4a26a321affc9b094a6f4905874f12ea0f8448814285dfc19f2567ed3e4",
-        "sha256:3648e0fc0d6efcec48c29103b58f479ead9bbfd9c867dab2123cfe218b7dece9",
+        "sha256:51f05ec7e87c5b90ef4588331cd9f1f79208eb218565308e536411575cc6cd7d",
+        "sha256:54b7f04e17e5f70be9340ee88f573190adf498cf59b2f1d50ab4b2a4eddf6b89",
         "sha256:9d638a5fced3b26ebdd825cfccb1519c411eff731ea3239422f3652cfd211a1e"
       ],
       "patch": []
@@ -320,6 +327,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:abf94b2d622ccbfbc710107e5aae0b03a1617e2dd47d6474b486afbe480717cc",
-  "label_fingerprint": "sha256:83e81384e093607f8e3ceb7680c18e1af43c55220ecd9b072c9ae11e75d050c6"
+  "core_fingerprint": "sha256:ae90ee9628ced0d2a614dd001fc569e32f2ed24789f9a34a6344e073049b523f",
+  "label_fingerprint": "sha256:e57b1cb9ca2998fe800a772234910056559a7f9654f565640937a941ae32835a"
 }

@@ -57,16 +57,12 @@
         "name": "深圳市骏丰农产品有限公司"
       }
     ],
-    "lot_code_rule": "GS1-128 (01)02120013851203 (3103)<克重>",
+    "lot_code_rule": "GS1 QR (01)02120013851203 (3103)<克重>",
     "in_store_barcodes": [
       {
         "retailer": "天虹",
         "code": "02120013851203"
       }
-    ],
-    "claims_text": [
-      "规格: 约750g",
-      "重量:622g"
     ],
     "storage_text": "常温",
     "usage_text": "加工后食用"
@@ -76,13 +72,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "5f1d8e821741c1f27147ec183ea4769586f7c6198d5208413aff0d154e6be106",
-      "media_ref": "opf-media://sha256/5f1d8e821741c1f27147ec183ea4769586f7c6198d5208413aff0d154e6be106",
+      "cropped_sha256": "3ea61cf8adfcccfb67e8e036cd3665478339f5e35a837cd3e608f59fbcce6e25",
+      "media_ref": "opf-media://sha256/3ea61cf8adfcccfb67e8e036cd3665478339f5e35a837cd3e608f59fbcce6e25",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "vintage_month": "2026-11",
       "specimen_id": "sp-0536-xihulu",
-      "evidence_id": "sha256:5f1d8e821741c1f27147ec183ea4769586f7c6198d5208413aff0d154e6be106"
+      "evidence_id": "sha256:3ea61cf8adfcccfb67e8e036cd3665478339f5e35a837cd3e608f59fbcce6e25"
     }
   ],
   "revisions": [
@@ -93,7 +89,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:5f1d8e821741c1f27147ec183ea4769586f7c6198d5208413aff0d154e6be106"
+        "sha256:3ea61cf8adfcccfb67e8e036cd3665478339f5e35a837cd3e608f59fbcce6e25"
       ],
       "patch": []
     }

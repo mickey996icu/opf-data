@@ -81,6 +81,18 @@
       "vintage_month": "2026-11",
       "specimen_id": "sp-0523-mustard-250g",
       "evidence_id": "sha256:19e683a3d9eface2d1564163b30a683d3d4a0e2ca59c735b5cb62899ec11c598"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "d57071f5f6e1d8d60a8ab1f1f7b70d10e0b35b1731f6f87a811a4fbfe7c1c103",
+      "media_ref": "opf-media://sha256/d57071f5f6e1d8d60a8ab1f1f7b70d10e0b35b1731f6f87a811a4fbfe7c1c103",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0523-mustard-250g",
+      "evidence_id": "sha256:d57071f5f6e1d8d60a8ab1f1f7b70d10e0b35b1731f6f87a811a4fbfe7c1c103"
     }
   ],
   "revisions": [
@@ -91,7 +103,8 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:19e683a3d9eface2d1564163b30a683d3d4a0e2ca59c735b5cb62899ec11c598"
+        "sha256:19e683a3d9eface2d1564163b30a683d3d4a0e2ca59c735b5cb62899ec11c598",
+        "sha256:d57071f5f6e1d8d60a8ab1f1f7b70d10e0b35b1731f6f87a811a4fbfe7c1c103"
       ],
       "patch": []
     }

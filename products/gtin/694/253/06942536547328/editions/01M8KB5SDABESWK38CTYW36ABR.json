@@ -84,6 +84,18 @@
       "vintage_month": "2026-11",
       "specimen_id": "sp-rainbow-changbaicai-500g",
       "evidence_id": "sha256:c08cf070d0a16067b37f20fb5acae242cafff867c05af21d7ba304de5e8f7084"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "00c5711f36a1c9981e1fbd9d0acdd35cb00607b81183fab000b1fe8bc2ec72b8",
+      "media_ref": "opf-media://sha256/00c5711f36a1c9981e1fbd9d0acdd35cb00607b81183fab000b1fe8bc2ec72b8",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-rainbow-changbaicai-500g",
+      "evidence_id": "sha256:00c5711f36a1c9981e1fbd9d0acdd35cb00607b81183fab000b1fe8bc2ec72b8"
     }
   ],
   "revisions": [
@@ -94,7 +106,8 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:c08cf070d0a16067b37f20fb5acae242cafff867c05af21d7ba304de5e8f7084"
+        "sha256:c08cf070d0a16067b37f20fb5acae242cafff867c05af21d7ba304de5e8f7084",
+        "sha256:00c5711f36a1c9981e1fbd9d0acdd35cb00607b81183fab000b1fe8bc2ec72b8"
       ],
       "patch": []
     }

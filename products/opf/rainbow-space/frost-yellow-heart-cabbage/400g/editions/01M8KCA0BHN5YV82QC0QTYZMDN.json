@@ -57,7 +57,7 @@
       {
         "role": "distributor",
         "name": "深圳市大智若愚实业有限公司",
-        "address": "深圳市龙岗区平湖街道白泥坑社区浦田路39号B栋201"
+        "address": "深圳市龙岗区平湖街道白泥坑社区浦田路39号B栋201（一照多址企业）"
       }
     ],
     "lot_code_rule": "店内条码:2020016014643",
@@ -81,6 +81,18 @@
       "vintage_month": "2026-11",
       "specimen_id": "sp-0530-huangxincai-400g",
       "evidence_id": "sha256:87526db214a21f4f79fa23aefd64b2c8bbeb33a4c68aeb155556d60230a15cfd"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "914c4fb735f8eb65f05594dee208fe971138fcd05a787f4890d05fc9d5f2dd46",
+      "media_ref": "opf-media://sha256/914c4fb735f8eb65f05594dee208fe971138fcd05a787f4890d05fc9d5f2dd46",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0530-huangxincai-400g",
+      "evidence_id": "sha256:914c4fb735f8eb65f05594dee208fe971138fcd05a787f4890d05fc9d5f2dd46"
     }
   ],
   "revisions": [
@@ -91,7 +103,8 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:87526db214a21f4f79fa23aefd64b2c8bbeb33a4c68aeb155556d60230a15cfd"
+        "sha256:87526db214a21f4f79fa23aefd64b2c8bbeb33a4c68aeb155556d60230a15cfd",
+        "sha256:914c4fb735f8eb65f05594dee208fe971138fcd05a787f4890d05fc9d5f2dd46"
       ],
       "patch": []
     }

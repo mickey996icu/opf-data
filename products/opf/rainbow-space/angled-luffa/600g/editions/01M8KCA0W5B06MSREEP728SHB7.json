@@ -81,6 +81,18 @@
       "vintage_month": "2026-11",
       "specimen_id": "sp-0535-bajiaosigua-600g",
       "evidence_id": "sha256:069f2f5f782085a14df2b67159b99853c65c6d135ea9f06ac4a931b9d81f19da"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "a3e950d0ea379819000f5aad752a1e340f03dab255d6342355a9748fdbcce8fd",
+      "media_ref": "opf-media://sha256/a3e950d0ea379819000f5aad752a1e340f03dab255d6342355a9748fdbcce8fd",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0535-bajiaosigua-600g",
+      "evidence_id": "sha256:a3e950d0ea379819000f5aad752a1e340f03dab255d6342355a9748fdbcce8fd"
     }
   ],
   "revisions": [
@@ -91,7 +103,8 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:069f2f5f782085a14df2b67159b99853c65c6d135ea9f06ac4a931b9d81f19da"
+        "sha256:069f2f5f782085a14df2b67159b99853c65c6d135ea9f06ac4a931b9d81f19da",
+        "sha256:a3e950d0ea379819000f5aad752a1e340f03dab255d6342355a9748fdbcce8fd"
       ],
       "patch": []
     }

@@ -81,6 +81,18 @@
       "vintage_month": "2026-11",
       "specimen_id": "sp-0525-choy-sum-300g",
       "evidence_id": "sha256:89cee1da1332e56bfdfffd663fbd48501b088df6a5cf3085bcf208b9aa4cc8ce"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "655b3c7c59278de9931b6c670d24e1198754f99e8d3f42823d4d96e50cc5e4b9",
+      "media_ref": "opf-media://sha256/655b3c7c59278de9931b6c670d24e1198754f99e8d3f42823d4d96e50cc5e4b9",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0525-choy-sum-300g",
+      "evidence_id": "sha256:655b3c7c59278de9931b6c670d24e1198754f99e8d3f42823d4d96e50cc5e4b9"
     }
   ],
   "revisions": [
@@ -91,7 +103,8 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:89cee1da1332e56bfdfffd663fbd48501b088df6a5cf3085bcf208b9aa4cc8ce"
+        "sha256:89cee1da1332e56bfdfffd663fbd48501b088df6a5cf3085bcf208b9aa4cc8ce",
+        "sha256:655b3c7c59278de9931b6c670d24e1198754f99e8d3f42823d4d96e50cc5e4b9"
       ],
       "patch": []
     }

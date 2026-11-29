@@ -81,6 +81,18 @@
       "vintage_month": "2026-11",
       "specimen_id": "sp-0522-spinach-250g",
       "evidence_id": "sha256:462d5422eb67e2c1d9f645b0194934fd382a96946ebb3ae67e51e54494d39f24"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "4698705d16de4f3128ca567cea50d134da669abf82a97357df2828be072ec25c",
+      "media_ref": "opf-media://sha256/4698705d16de4f3128ca567cea50d134da669abf82a97357df2828be072ec25c",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0522-spinach-250g",
+      "evidence_id": "sha256:4698705d16de4f3128ca567cea50d134da669abf82a97357df2828be072ec25c"
     }
   ],
   "revisions": [
@@ -91,7 +103,8 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:462d5422eb67e2c1d9f645b0194934fd382a96946ebb3ae67e51e54494d39f24"
+        "sha256:462d5422eb67e2c1d9f645b0194934fd382a96946ebb3ae67e51e54494d39f24",
+        "sha256:4698705d16de4f3128ca567cea50d134da669abf82a97357df2828be072ec25c"
       ],
       "patch": []
     }

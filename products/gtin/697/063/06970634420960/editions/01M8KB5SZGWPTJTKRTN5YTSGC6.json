@@ -140,13 +140,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "other",
-      "cropped_sha256": "a68539438066f779270a2bb12b61854f03e502110b4fe2db93f2069944014af9",
-      "media_ref": "opf-media://sha256/a68539438066f779270a2bb12b61854f03e502110b4fe2db93f2069944014af9",
+      "cropped_sha256": "1d2d53e2f152ca9db4eafedfc8f0e25b2b21dcf794eee39d2a932e4a71fdf91a",
+      "media_ref": "opf-media://sha256/1d2d53e2f152ca9db4eafedfc8f0e25b2b21dcf794eee39d2a932e4a71fdf91a",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "vintage_month": "2026-10",
       "specimen_id": "sp-teemful-organic-millet-1500g",
-      "evidence_id": "sha256:a68539438066f779270a2bb12b61854f03e502110b4fe2db93f2069944014af9"
+      "evidence_id": "sha256:1d2d53e2f152ca9db4eafedfc8f0e25b2b21dcf794eee39d2a932e4a71fdf91a"
     }
   ],
   "revisions": [
@@ -158,7 +158,7 @@
       "provenance": "maintainer",
       "evidence_refs": [
         "sha256:02f2f7ff47d3076ea664db5ac4483ee037a3df107c4fa73ccded64e889cc5808",
-        "sha256:a68539438066f779270a2bb12b61854f03e502110b4fe2db93f2069944014af9"
+        "sha256:1d2d53e2f152ca9db4eafedfc8f0e25b2b21dcf794eee39d2a932e4a71fdf91a"
       ],
       "patch": []
     }

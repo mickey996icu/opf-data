@@ -53,16 +53,12 @@
         "name": "天虹数科商业股份有限公司"
       }
     ],
-    "lot_code_rule": "GS1-128 (01)02120004309201 (3103)<克重>",
+    "lot_code_rule": "GS1 QR (01)02120004309201 (3103)<克重>",
     "in_store_barcodes": [
       {
         "retailer": "天虹",
         "code": "02120004309201"
       }
-    ],
-    "claims_text": [
-      "规格: 约500g",
-      "重量:506g"
     ],
     "storage_text": "常温",
     "usage_text": "加工后食用",
@@ -73,13 +69,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "d876bdb6303123eaf67d881c302d453155374a98cd1e504f57fe74307965d3ce",
-      "media_ref": "opf-media://sha256/d876bdb6303123eaf67d881c302d453155374a98cd1e504f57fe74307965d3ce",
+      "cropped_sha256": "cfb887f6bf3ef784f49a342b723436d820df2d7d9790462f2acb009323f0e2d0",
+      "media_ref": "opf-media://sha256/cfb887f6bf3ef784f49a342b723436d820df2d7d9790462f2acb009323f0e2d0",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "vintage_month": "2026-11",
       "specimen_id": "sp-0510-carrot",
-      "evidence_id": "sha256:d876bdb6303123eaf67d881c302d453155374a98cd1e504f57fe74307965d3ce"
+      "evidence_id": "sha256:cfb887f6bf3ef784f49a342b723436d820df2d7d9790462f2acb009323f0e2d0"
     }
   ],
   "revisions": [
@@ -90,7 +86,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:d876bdb6303123eaf67d881c302d453155374a98cd1e504f57fe74307965d3ce"
+        "sha256:cfb887f6bf3ef784f49a342b723436d820df2d7d9790462f2acb009323f0e2d0"
       ],
       "patch": []
     }

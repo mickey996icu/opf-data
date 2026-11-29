@@ -57,16 +57,12 @@
         "name": "大连兴业源供应链管理有限公司"
       }
     ],
-    "lot_code_rule": "GS1-128 (01)02120019174207 (3103)<克重>",
+    "lot_code_rule": "GS1 QR (01)02120019174207 (3103)<克重>",
     "in_store_barcodes": [
       {
         "retailer": "天虹",
         "code": "02120019174207"
       }
-    ],
-    "claims_text": [
-      "规格: 约1200g",
-      "重量:1084g"
     ],
     "storage_text": "常温"
   },
@@ -75,13 +71,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "3d913e79f8870f2de1fe810b47ad16fe42be7e5912de1a1e02e0ec9f86e0ae00",
-      "media_ref": "opf-media://sha256/3d913e79f8870f2de1fe810b47ad16fe42be7e5912de1a1e02e0ec9f86e0ae00",
+      "cropped_sha256": "0fb8ea4266867ccc36235496fa14cb8c685fec169616a3c58410390994087cc7",
+      "media_ref": "opf-media://sha256/0fb8ea4266867ccc36235496fa14cb8c685fec169616a3c58410390994087cc7",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "vintage_month": "2026-11",
       "specimen_id": "sp-0545-qincui-apple",
-      "evidence_id": "sha256:3d913e79f8870f2de1fe810b47ad16fe42be7e5912de1a1e02e0ec9f86e0ae00"
+      "evidence_id": "sha256:0fb8ea4266867ccc36235496fa14cb8c685fec169616a3c58410390994087cc7"
     }
   ],
   "revisions": [
@@ -92,7 +88,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:3d913e79f8870f2de1fe810b47ad16fe42be7e5912de1a1e02e0ec9f86e0ae00"
+        "sha256:0fb8ea4266867ccc36235496fa14cb8c685fec169616a3c58410390994087cc7"
       ],
       "patch": []
     }

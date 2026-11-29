@@ -128,12 +128,8 @@
             "is_additive": true
           },
           {
-            "name": "天门冬酰苯丙氨酸甲酯乙酰磺胺酸",
-            "children": [
-              {
-                "name": "含苯丙氨酸"
-              }
-            ]
+            "name": "天门冬酰苯丙氨酸甲酯乙酰磺胺酸(含苯丙氨酸)",
+            "is_additive": true
           },
           {
             "name": "磷脂",
@@ -252,13 +248,37 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "other",
-      "cropped_sha256": "effab7dbddaf1a6cae6e280e60009279bd6c3c2638a9df3fc8f92b545339ee71",
-      "media_ref": "opf-media://sha256/effab7dbddaf1a6cae6e280e60009279bd6c3c2638a9df3fc8f92b545339ee71",
+      "cropped_sha256": "9ecd4c38aa4280a34e53ab9050e011ff9ffa56fb56f7ac83bbfa30bf0b486681",
+      "media_ref": "opf-media://sha256/9ecd4c38aa4280a34e53ab9050e011ff9ffa56fb56f7ac83bbfa30bf0b486681",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "vintage_month": "2026-07",
       "specimen_id": "sp-extra-identityv-melon-56g",
-      "evidence_id": "sha256:effab7dbddaf1a6cae6e280e60009279bd6c3c2638a9df3fc8f92b545339ee71"
+      "evidence_id": "sha256:9ecd4c38aa4280a34e53ab9050e011ff9ffa56fb56f7ac83bbfa30bf0b486681"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "75d82fa84080d40a313408ecbf306ca4314961a59b8cd54008f4cca875b635a6",
+      "media_ref": "opf-media://sha256/75d82fa84080d40a313408ecbf306ca4314961a59b8cd54008f4cca875b635a6",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-07",
+      "specimen_id": "sp-extra-identityv-melon-56g",
+      "evidence_id": "sha256:75d82fa84080d40a313408ecbf306ca4314961a59b8cd54008f4cca875b635a6"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "e4ebb7020372bd5d53af046f97e828a164978ca2c77337d7f40743d48f1eb8fb",
+      "media_ref": "opf-media://sha256/e4ebb7020372bd5d53af046f97e828a164978ca2c77337d7f40743d48f1eb8fb",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-07",
+      "specimen_id": "sp-extra-identityv-melon-56g",
+      "evidence_id": "sha256:e4ebb7020372bd5d53af046f97e828a164978ca2c77337d7f40743d48f1eb8fb"
     }
   ],
   "revisions": [
@@ -272,7 +292,9 @@
         "sha256:1f1199de43b9254f933423361bf2e813eec35d9818313c84211cfd396402ce04",
         "sha256:1d0e185fe263fa8de22d16df33db25fca37c0227a2da958a9786ef5df34c137a",
         "sha256:d1ff64dedbf19e6b5cd4d9f21198c6cc446d437f69ac5a7187f1c9f2cf4876ba",
-        "sha256:effab7dbddaf1a6cae6e280e60009279bd6c3c2638a9df3fc8f92b545339ee71"
+        "sha256:9ecd4c38aa4280a34e53ab9050e011ff9ffa56fb56f7ac83bbfa30bf0b486681",
+        "sha256:75d82fa84080d40a313408ecbf306ca4314961a59b8cd54008f4cca875b635a6",
+        "sha256:e4ebb7020372bd5d53af046f97e828a164978ca2c77337d7f40743d48f1eb8fb"
       ],
       "patch": []
     }
@@ -449,6 +471,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:315316ad4eeb02fb571cf8f73db1d28bd4d1942cf352c36864685d01326853aa",
-  "label_fingerprint": "sha256:b063c8145aaaf0ca77276e7ce3b3bfd4f2a42b69f9bbdb01e4d6159949287453"
+  "core_fingerprint": "sha256:bbe5142bc908ffcffbc637b4fc48bda740cc4ad0187fd7e740649ebaa8812e01",
+  "label_fingerprint": "sha256:47c5783c7435986263f68e3825a50431033000c3b6b5738053096990462f8574"
 }

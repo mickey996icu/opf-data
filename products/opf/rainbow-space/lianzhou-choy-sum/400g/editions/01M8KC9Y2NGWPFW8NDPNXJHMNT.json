@@ -81,6 +81,18 @@
       "vintage_month": "2026-11",
       "specimen_id": "sp-0524-lianzhou-choy-400g",
       "evidence_id": "sha256:891966c006f5706d1855941173dfd59ec295d8a0d0700059fc81f87c8cc87bda"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "07a2eb8ebc65c1f04c88d6688f5d446a953b3584427598230775642082904adc",
+      "media_ref": "opf-media://sha256/07a2eb8ebc65c1f04c88d6688f5d446a953b3584427598230775642082904adc",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0524-lianzhou-choy-400g",
+      "evidence_id": "sha256:07a2eb8ebc65c1f04c88d6688f5d446a953b3584427598230775642082904adc"
     }
   ],
   "revisions": [
@@ -91,7 +103,8 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:891966c006f5706d1855941173dfd59ec295d8a0d0700059fc81f87c8cc87bda"
+        "sha256:891966c006f5706d1855941173dfd59ec295d8a0d0700059fc81f87c8cc87bda",
+        "sha256:07a2eb8ebc65c1f04c88d6688f5d446a953b3584427598230775642082904adc"
       ],
       "patch": []
     }

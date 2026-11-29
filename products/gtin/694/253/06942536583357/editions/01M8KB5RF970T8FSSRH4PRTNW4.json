@@ -137,7 +137,7 @@
       {
         "role": "manufacturer",
         "name": "云梦壹号食品有限公司安陆分公司",
-        "address": "湖北省孝感市安陆市南城街道办事处万石路88号2栋、4栋",
+        "address": "湖北省安陆市南城街道办事处万石路88号2栋、4栋",
         "plant_code": "C"
       },
       {
@@ -168,13 +168,49 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "cc9a54ad84daccd7f701a29289dcded26458fa01647a9fbf2c28cf9925a7d495",
-      "media_ref": "opf-media://sha256/cc9a54ad84daccd7f701a29289dcded26458fa01647a9fbf2c28cf9925a7d495",
+      "cropped_sha256": "526efa9fa08018b64425674ff18bc55751e434dc2df4d3260f49b497a71bda46",
+      "media_ref": "opf-media://sha256/526efa9fa08018b64425674ff18bc55751e434dc2df4d3260f49b497a71bda46",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "vintage_month": "2026-11",
       "specimen_id": "sp-rainbow-fuxi-eggs-1800g",
-      "evidence_id": "sha256:cc9a54ad84daccd7f701a29289dcded26458fa01647a9fbf2c28cf9925a7d495"
+      "evidence_id": "sha256:526efa9fa08018b64425674ff18bc55751e434dc2df4d3260f49b497a71bda46"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "e71fe8b58e93ddf98264faa1b2c2acc48b7c1baf4f9267e680a131de8e67e9a1",
+      "media_ref": "opf-media://sha256/e71fe8b58e93ddf98264faa1b2c2acc48b7c1baf4f9267e680a131de8e67e9a1",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-rainbow-fuxi-eggs-1800g",
+      "evidence_id": "sha256:e71fe8b58e93ddf98264faa1b2c2acc48b7c1baf4f9267e680a131de8e67e9a1"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "b440a21a4d15320991e8452f289c9babc399497e215979fa51727d34c546eaa0",
+      "media_ref": "opf-media://sha256/b440a21a4d15320991e8452f289c9babc399497e215979fa51727d34c546eaa0",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-rainbow-fuxi-eggs-1800g",
+      "evidence_id": "sha256:b440a21a4d15320991e8452f289c9babc399497e215979fa51727d34c546eaa0"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "0dad9bb81dd81cfc9a52cc95495e1e5b581cf0340735286b3959b6430b27dea3",
+      "media_ref": "opf-media://sha256/0dad9bb81dd81cfc9a52cc95495e1e5b581cf0340735286b3959b6430b27dea3",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-rainbow-fuxi-eggs-1800g",
+      "evidence_id": "sha256:0dad9bb81dd81cfc9a52cc95495e1e5b581cf0340735286b3959b6430b27dea3"
     }
   ],
   "revisions": [
@@ -185,7 +221,10 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:cc9a54ad84daccd7f701a29289dcded26458fa01647a9fbf2c28cf9925a7d495"
+        "sha256:526efa9fa08018b64425674ff18bc55751e434dc2df4d3260f49b497a71bda46",
+        "sha256:e71fe8b58e93ddf98264faa1b2c2acc48b7c1baf4f9267e680a131de8e67e9a1",
+        "sha256:b440a21a4d15320991e8452f289c9babc399497e215979fa51727d34c546eaa0",
+        "sha256:0dad9bb81dd81cfc9a52cc95495e1e5b581cf0340735286b3959b6430b27dea3"
       ],
       "patch": []
     }

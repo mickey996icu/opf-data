@@ -140,6 +140,14 @@
           }
         ]
       }
+    ],
+    "special_indicators": [
+      {
+        "name": "果汁添加量",
+        "qualifier": ">=",
+        "value": "70",
+        "unit": "%"
+      }
     ]
   },
   "attributes": {
@@ -383,6 +391,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:455cdc4e32899396cfbfe8da8a87a7feb0a7bf448469c7f4e71b4365da4263ea",
-  "label_fingerprint": "sha256:7ca5da27f0bb209dc1ea9c9930d2969af5b0d127dd3776d6688868fb92baeb17"
+  "core_fingerprint": "sha256:ea974259d9134f97d1a3d24e6e5ac2df0e05d434d0305788a3c6284de22f583c",
+  "label_fingerprint": "sha256:6758ef78718227e18719f545c590c5be8cbe770dd21d74d17539b7dd16cb40e4"
 }

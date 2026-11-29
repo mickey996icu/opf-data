@@ -53,16 +53,12 @@
         "name": "天虹数科商业股份有限公司"
       }
     ],
-    "lot_code_rule": "GS1-128 (01)02120020040201 (3103)<克重>",
+    "lot_code_rule": "GS1 QR (01)02120020040201 (3103)<克重>",
     "in_store_barcodes": [
       {
         "retailer": "天虹",
         "code": "02120020040201"
       }
-    ],
-    "claims_text": [
-      "规格: 约300g",
-      "重量:288g"
     ],
     "storage_text": "常温"
   },
@@ -71,13 +67,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "75f2945ca2ed9e792aa24d2ebc631a482e15f2f0eb16a43deb7abe493ff2507e",
-      "media_ref": "opf-media://sha256/75f2945ca2ed9e792aa24d2ebc631a482e15f2f0eb16a43deb7abe493ff2507e",
+      "cropped_sha256": "075fb08275b63ee7babe566b4c9f18335c632e150e7ca71ee84ebd7578fe332d",
+      "media_ref": "opf-media://sha256/075fb08275b63ee7babe566b4c9f18335c632e150e7ca71ee84ebd7578fe332d",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "vintage_month": "2026-11",
       "specimen_id": "sp-0531-hongcaitai",
-      "evidence_id": "sha256:75f2945ca2ed9e792aa24d2ebc631a482e15f2f0eb16a43deb7abe493ff2507e"
+      "evidence_id": "sha256:075fb08275b63ee7babe566b4c9f18335c632e150e7ca71ee84ebd7578fe332d"
     }
   ],
   "revisions": [
@@ -88,7 +84,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:75f2945ca2ed9e792aa24d2ebc631a482e15f2f0eb16a43deb7abe493ff2507e"
+        "sha256:075fb08275b63ee7babe566b4c9f18335c632e150e7ca71ee84ebd7578fe332d"
       ],
       "patch": []
     }

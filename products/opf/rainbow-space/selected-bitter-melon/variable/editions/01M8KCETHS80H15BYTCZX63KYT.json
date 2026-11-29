@@ -53,16 +53,12 @@
         "name": "天虹数科商业股份有限公司"
       }
     ],
-    "lot_code_rule": "GS1-128 (01)02120008604203 (3103)<克重>",
+    "lot_code_rule": "GS1 QR (01)02120008604203 (3103)<克重>",
     "in_store_barcodes": [
       {
         "retailer": "天虹",
         "code": "02120008604203"
       }
-    ],
-    "claims_text": [
-      "规格: 约600g",
-      "重量:650g"
     ],
     "storage_text": "常温",
     "usage_text": "加工后食用"
@@ -72,13 +68,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "88e8b0289be31703cb56e95e7c6101f50ddd9274203ee6419d4ce95c6572a48f",
-      "media_ref": "opf-media://sha256/88e8b0289be31703cb56e95e7c6101f50ddd9274203ee6419d4ce95c6572a48f",
+      "cropped_sha256": "675b2d35a751cf79ba7342d3ea42b8affc0119dacf3d235031b050414c2bc38e",
+      "media_ref": "opf-media://sha256/675b2d35a751cf79ba7342d3ea42b8affc0119dacf3d235031b050414c2bc38e",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "vintage_month": "2026-11",
       "specimen_id": "sp-0537-kugua",
-      "evidence_id": "sha256:88e8b0289be31703cb56e95e7c6101f50ddd9274203ee6419d4ce95c6572a48f"
+      "evidence_id": "sha256:675b2d35a751cf79ba7342d3ea42b8affc0119dacf3d235031b050414c2bc38e"
     }
   ],
   "revisions": [
@@ -89,7 +85,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:88e8b0289be31703cb56e95e7c6101f50ddd9274203ee6419d4ce95c6572a48f"
+        "sha256:675b2d35a751cf79ba7342d3ea42b8affc0119dacf3d235031b050414c2bc38e"
       ],
       "patch": []
     }

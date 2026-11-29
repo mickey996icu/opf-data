@@ -155,10 +155,6 @@
       {
         "lang": "zh-Hans",
         "text": "上好佳 鲜虾片"
-      },
-      {
-        "lang": "en",
-        "text": "Oishi SHRIMP FLAKES"
       }
     ],
     "brand": "上好佳",
@@ -290,6 +286,30 @@
       "vintage_month": "2026-06",
       "specimen_id": "sp-oishi-shrimp-flakes-5g",
       "evidence_id": "sha256:87a3c940245f7414e252c36dfbc4512f35a2eed1a05b890728f1f7abc3936d56"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "4bbd17c7be17a949dd85c5a38704904c0f13d302013a8a5c5b243449d1e09b66",
+      "media_ref": "opf-media://sha256/4bbd17c7be17a949dd85c5a38704904c0f13d302013a8a5c5b243449d1e09b66",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-06",
+      "specimen_id": "sp-oishi-shrimp-flakes-5g",
+      "evidence_id": "sha256:4bbd17c7be17a949dd85c5a38704904c0f13d302013a8a5c5b243449d1e09b66"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "084721b5276131c9bfc1b694b2f1f6fe9e2ba1a4af7c2afdd995825c9fdf9a44",
+      "media_ref": "opf-media://sha256/084721b5276131c9bfc1b694b2f1f6fe9e2ba1a4af7c2afdd995825c9fdf9a44",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-06",
+      "specimen_id": "sp-oishi-shrimp-flakes-5g",
+      "evidence_id": "sha256:084721b5276131c9bfc1b694b2f1f6fe9e2ba1a4af7c2afdd995825c9fdf9a44"
     }
   ],
   "revisions": [
@@ -303,7 +323,9 @@
         "sha256:b989e5af56a75dfad83a5a9e30c76eb36ef92b2fd55a377316890b4e67ecf07d",
         "sha256:5a800be7dbbc40069fc9f3a85813aa65d554794a0897f51c59732c636ec74b37",
         "sha256:f3ed074422b415ae6903771b8902a1fd3828b8a0d2dd9ee8fa96614900d4c1d2",
-        "sha256:87a3c940245f7414e252c36dfbc4512f35a2eed1a05b890728f1f7abc3936d56"
+        "sha256:87a3c940245f7414e252c36dfbc4512f35a2eed1a05b890728f1f7abc3936d56",
+        "sha256:4bbd17c7be17a949dd85c5a38704904c0f13d302013a8a5c5b243449d1e09b66",
+        "sha256:084721b5276131c9bfc1b694b2f1f6fe9e2ba1a4af7c2afdd995825c9fdf9a44"
       ],
       "patch": []
     }

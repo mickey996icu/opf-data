@@ -53,16 +53,12 @@
         "name": "天虹数科商业股份有限公司"
       }
     ],
-    "lot_code_rule": "GS1-128 (01)02120021009207 (3103)<克重>",
+    "lot_code_rule": "GS1 QR (01)02120021009207 (3103)<克重>",
     "in_store_barcodes": [
       {
         "retailer": "天虹",
         "code": "02120021009207"
       }
-    ],
-    "claims_text": [
-      "规格: 约600g",
-      "重量:464g"
     ],
     "storage_text": "常温",
     "usage_text": "加工后食用"
@@ -72,13 +68,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "cb6ff2922756a586ac39a52a362fe7a3f2181202c9d32b441dc68e28abe926d5",
-      "media_ref": "opf-media://sha256/cb6ff2922756a586ac39a52a362fe7a3f2181202c9d32b441dc68e28abe926d5",
+      "cropped_sha256": "76c32315022a84ba429e50d7295db7f50648d7c640d8c0a91936c425e184b859",
+      "media_ref": "opf-media://sha256/76c32315022a84ba429e50d7295db7f50648d7c640d8c0a91936c425e184b859",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "vintage_month": "2026-11",
       "specimen_id": "sp-0533-qingluobo",
-      "evidence_id": "sha256:cb6ff2922756a586ac39a52a362fe7a3f2181202c9d32b441dc68e28abe926d5"
+      "evidence_id": "sha256:76c32315022a84ba429e50d7295db7f50648d7c640d8c0a91936c425e184b859"
     }
   ],
   "revisions": [
@@ -89,7 +85,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:cb6ff2922756a586ac39a52a362fe7a3f2181202c9d32b441dc68e28abe926d5"
+        "sha256:76c32315022a84ba429e50d7295db7f50648d7c640d8c0a91936c425e184b859"
       ],
       "patch": []
     }
