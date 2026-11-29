@@ -1,0 +1,388 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06928831292033",
+  "edition_id": "01M8KB3Z8DYGCH42MN2JB4HJ94",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "280",
+        "unit": "g"
+      }
+    ],
+    "serving_size": {
+      "value": "70",
+      "unit": "g"
+    },
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "228",
+          "unit": "kJ",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "13.4",
+          "unit": "g",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "8.5",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "5",
+          "unit": "mg",
+          "nrv_pct": "0"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": [
+        "eggs",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "soybeans",
+        "tree_nuts"
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "脱酸脱色苹果原汁",
+            "qualifier": "≥46%"
+          },
+          {
+            "name": "HPP 红石榴汁",
+            "qualifier": "≥26%"
+          },
+          {
+            "name": "无花果果粒果酱",
+            "qualifier": "≥8%",
+            "children": [
+              {
+                "name": "无花果",
+                "functional_class": "其中",
+                "qualifier": "添加量≥70%"
+              }
+            ]
+          },
+          {
+            "name": "结晶海藻糖"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "HPP 无花果汁",
+            "qualifier": "≥4.5%"
+          },
+          {
+            "name": "麦芽糊精"
+          },
+          {
+            "name": "石榴浓缩液",
+            "qualifier": "≥0.4%"
+          },
+          {
+            "name": "食用玉米淀粉"
+          },
+          {
+            "name": "红甜菜浓缩汁"
+          },
+          {
+            "name": "海藻酸钠",
+            "ins": "401",
+            "is_additive": true
+          },
+          {
+            "name": "瓜尔胶",
+            "ins": "412",
+            "is_additive": true
+          },
+          {
+            "name": "黄原胶",
+            "ins": "415",
+            "is_additive": true
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "石榴无花果汁棒冰"
+      }
+    ],
+    "brand": "沃集鲜",
+    "declared_category": "组合型冰棍",
+    "net_content_label": "280克(70克×4支)",
+    "serving_size_label": "每份为一支,每支为70克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "脱酸脱色苹果原汁≥46%、HPP 红石榴汁≥26%、无花果果粒果酱≥8%(其中无花果添加量≥70%)、结晶海藻糖、白砂糖、HPP 无花果汁≥4.5%、麦芽糊精、石榴浓缩液≥0.4%、食用玉米淀粉、红甜菜浓缩汁、海藻酸钠、瓜尔胶、黄原胶。"
+      }
+    ],
+    "allergens_raw_text": "该生产设备还加工含有乳及乳制品、含麸质的谷物及其制品、蛋类及蛋制品、大豆制品、花生制品、坚果及其果仁类制品的产品。",
+    "origin": {
+      "country": "CN",
+      "region": "江西省宜春市",
+      "raw_text": "江西省宜春市"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
+        "role": "manufacturer",
+        "name": "江西康怡食品有限公司",
+        "address": "江西省宜春市樟树市药都科技产业园兴业路56号",
+        "license": "SC11036098210156"
+      }
+    ],
+    "product_standard": [
+      "QB/T 8020"
+    ],
+    "shelf_life": {
+      "value": "18",
+      "unit": "month"
+    },
+    "storage_text": "-18℃及以下冷冻保存",
+    "claims_text": [
+      "HPP 指超高压冷杀菌技术",
+      "HPP突尼斯软籽石榴汁 HPP无花果汁 嚼得到的无花果果粒",
+      "果汁添加量≥70% 甄选真果果汁"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "67c53bdde9b3e1eb36522d62558baf07b17d575580c1726da19782fa479db6b7",
+      "media_ref": "opf-media://sha256/67c53bdde9b3e1eb36522d62558baf07b17d575580c1726da19782fa479db6b7",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "specimen_id": "sp-marketside-pom-fig-280g",
+      "evidence_id": "sha256:67c53bdde9b3e1eb36522d62558baf07b17d575580c1726da19782fa479db6b7"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "818218cb2460687d695a0e60e8f1effa4d3f250426c598da312dfa4204cfc6b5",
+      "media_ref": "opf-media://sha256/818218cb2460687d695a0e60e8f1effa4d3f250426c598da312dfa4204cfc6b5",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "specimen_id": "sp-marketside-pom-fig-280g",
+      "evidence_id": "sha256:818218cb2460687d695a0e60e8f1effa4d3f250426c598da312dfa4204cfc6b5"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T09:45:28Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:67c53bdde9b3e1eb36522d62558baf07b17d575580c1726da19782fa479db6b7",
+        "sha256:818218cb2460687d695a0e60e8f1effa4d3f250426c598da312dfa4204cfc6b5"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "325.7",
+        "unit": "kJ",
+        "basis": "derived"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "19.1",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sugars_total": {
+        "value": "12.1",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sodium": {
+        "value": "7.1",
+        "unit": "mg",
+        "basis": "derived"
+      },
+      "energy_kcal": {
+        "value": "77.8",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.02",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "401",
+      "412",
+      "415"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": [
+        "eggs",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "soybeans",
+        "tree_nuts"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "70",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "228",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "0.35",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "0.35",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "0.35",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "13.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "8.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "5",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "54.5",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.01",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "DERIVED_FROM_SERVING_BASIS",
+      "field": "nutrition_declared.basis",
+      "detail": "Normalized to 100g from declared basis 1 serving (70g)"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_saturated",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:455cdc4e32899396cfbfe8da8a87a7feb0a7bf448469c7f4e71b4365da4263ea",
+  "label_fingerprint": "sha256:7ca5da27f0bb209dc1ea9c9930d2969af5b0d127dd3776d6688868fb92baeb17"
+}

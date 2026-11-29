@@ -1,0 +1,119 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:rainbow-space/lianzhou-choy-sum/400g",
+  "edition_id": "01M8KC9Y2NGWPFW8NDPNXJHMNT",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "400",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬果）豁免强制标示营养成分表"
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "菜心"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "连州菜心"
+      }
+    ],
+    "brand": "天虹",
+    "net_content_label": "400g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "菜心"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "广东省清远市连州市",
+      "raw_text": "广东省清远市连州市"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "深圳市永佳农产品有限公司",
+        "address": "深圳市龙岗区南湾街道吉厦早禾坑工业区15号"
+      }
+    ],
+    "lot_code_rule": "店内条码:2010404061248",
+    "in_store_barcodes": [
+      {
+        "retailer": "天虹",
+        "code": "2010404061248"
+      }
+    ],
+    "storage_text": "常温储存,冷藏更佳"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "891966c006f5706d1855941173dfd59ec295d8a0d0700059fc81f87c8cc87bda",
+      "media_ref": "opf-media://sha256/891966c006f5706d1855941173dfd59ec295d8a0d0700059fc81f87c8cc87bda",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0524-lianzhou-choy-400g",
+      "evidence_id": "sha256:891966c006f5706d1855941173dfd59ec295d8a0d0700059fc81f87c8cc87bda"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T10:06:12Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:891966c006f5706d1855941173dfd59ec295d8a0d0700059fc81f87c8cc87bda"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬果）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:47316ef005ded52a56690c5054c28d39327ea71c1ef59b9d725fbd35bde86f59",
+  "label_fingerprint": "sha256:96abb61cb2ea5c808d61e7520a2a992a770a276872374e4794cfb43e9500b940"
+}

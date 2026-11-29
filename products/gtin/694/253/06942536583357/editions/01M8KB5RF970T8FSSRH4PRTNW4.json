@@ -1,0 +1,325 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06942536583357",
+  "edition_id": "01M8KB5RF970T8FSSRH4PRTNW4",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "1.8",
+        "unit": "kg"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "605",
+          "unit": "kJ",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "protein",
+          "value": "12.2",
+          "unit": "g",
+          "nrv_pct": "20"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "10.1",
+          "unit": "g",
+          "nrv_pct": "17"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "3.2",
+          "unit": "g",
+          "nrv_pct": "16"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "1.4",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "137",
+          "unit": "mg",
+          "nrv_pct": "7"
+        }
+      ]
+    },
+    "special_indicators": [
+      {
+        "name": "硒(每100克)",
+        "value": "34.9",
+        "unit": "ug"
+      },
+      {
+        "name": "硒含量",
+        "qualifier": ">",
+        "value": "0.3",
+        "unit": "mg/kg"
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "eggs"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "鲜鸡蛋",
+            "allergens": [
+              "eggs"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "富硒大码鲜鸡蛋"
+      }
+    ],
+    "brand": "天口味",
+    "net_content_label": "1.8kg(规格:30枚)",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "鲜鸡蛋"
+      }
+    ],
+    "allergens_raw_text": "鸡蛋",
+    "origin": {
+      "country": "CN",
+      "region": "广东省广州市从化区/江苏省南通市海安市/湖北省孝感市安陆市/山东省德州市临邑县",
+      "raw_text": "具体生产商见生产日期末端字母(A/B/C/D)"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "天虹数科商业股份有限公司",
+        "address": "深圳市南山区中心路(深圳湾段)3019号天虹大厦9-14楼、17-20楼"
+      },
+      {
+        "role": "manufacturer",
+        "name": "广东壹号食品股份有限公司从化分公司",
+        "address": "广州市从化区鳌头镇城鳌大道东路770号",
+        "plant_code": "A"
+      },
+      {
+        "role": "manufacturer",
+        "name": "南通壹号食品有限公司海安分公司",
+        "address": "江苏省海安市孙庄街道通学桥村达尔文路24组209号",
+        "plant_code": "B"
+      },
+      {
+        "role": "manufacturer",
+        "name": "云梦壹号食品有限公司安陆分公司",
+        "address": "湖北省孝感市安陆市南城街道办事处万石路88号2栋、4栋",
+        "plant_code": "C"
+      },
+      {
+        "role": "manufacturer",
+        "name": "德州壹号食品有限公司",
+        "address": "山东省德州市临邑县德平镇花王村南",
+        "plant_code": "D"
+      }
+    ],
+    "product_standard": [
+      "GB 2749"
+    ],
+    "lot_code_rule": "具体生产商见生产日期末端字母(A/B/C/D)",
+    "shelf_life": {
+      "value": "30",
+      "unit": "day"
+    },
+    "storage_text": "存放在阴凉、干燥、清洁卫生、无异味、无有毒有害物品处,4℃-7℃冷藏效果更佳",
+    "claims_text": [
+      "通过37项检测",
+      "精选大码 平均枚重≥60g",
+      "硒>0.3mg/kg 喂食含硒植物",
+      "天口味商标系天虹数科商业股份有限公司持有"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "cc9a54ad84daccd7f701a29289dcded26458fa01647a9fbf2c28cf9925a7d495",
+      "media_ref": "opf-media://sha256/cc9a54ad84daccd7f701a29289dcded26458fa01647a9fbf2c28cf9925a7d495",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-rainbow-fuxi-eggs-1800g",
+      "evidence_id": "sha256:cc9a54ad84daccd7f701a29289dcded26458fa01647a9fbf2c28cf9925a7d495"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T09:46:27Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:cc9a54ad84daccd7f701a29289dcded26458fa01647a9fbf2c28cf9925a7d495"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "605",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "12.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "10.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "3.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "1.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "137",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "144.6",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.34",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "eggs"
+      ],
+      "declared_contains": [
+        "eggs"
+      ],
+      "inferred_from_ingredients": [
+        "eggs"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "1.8",
+        "unit": "kg"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "10890",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "219.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "181.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "57.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "25.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "9",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "2466",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "2602.8",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "6.12",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:612a2abfd2bd2412102794f6f1bd64347f6ed1f3c05d753799c01c5c751cdc88",
+  "label_fingerprint": "sha256:69ef0ec78425ad152d0812e4206777ee4c7b9925fd02a5317bfabaaa92b9851a"
+}

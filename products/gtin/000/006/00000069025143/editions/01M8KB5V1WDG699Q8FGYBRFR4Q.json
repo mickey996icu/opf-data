@@ -1,0 +1,454 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:00000069025143",
+  "edition_id": "01M8KB5V1WDG699Q8FGYBRFR4Q",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "56",
+        "unit": "g"
+      }
+    ],
+    "serving_size": {
+      "value": "2.8",
+      "unit": "g"
+    },
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "21",
+          "unit": "kJ",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "2.1",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sugar_alcohols",
+          "value": "2.1",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "1",
+          "unit": "mg",
+          "nrv_pct": "0"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "山梨糖醇",
+            "ins": "420",
+            "is_additive": true
+          },
+          {
+            "name": "麦芽糖醇",
+            "ins": "965",
+            "is_additive": true
+          },
+          {
+            "name": "胶基"
+          },
+          {
+            "name": "木糖醇",
+            "qualifier": "添加量2%",
+            "ins": "967",
+            "is_additive": true
+          },
+          {
+            "name": "甘油",
+            "ins": "422",
+            "is_additive": true
+          },
+          {
+            "name": "食用香精香料"
+          },
+          {
+            "name": "麦芽糊精"
+          },
+          {
+            "name": "柠檬酸",
+            "ins": "330",
+            "is_additive": true
+          },
+          {
+            "name": "阿拉伯胶",
+            "ins": "414",
+            "is_additive": true
+          },
+          {
+            "name": "辛癸酸甘油酯"
+          },
+          {
+            "name": "阿斯巴甜(含苯丙氨酸)",
+            "ins": "951",
+            "is_additive": true
+          },
+          {
+            "name": "天门冬酰苯丙氨酸甲酯乙酰磺胺酸",
+            "children": [
+              {
+                "name": "含苯丙氨酸"
+              }
+            ]
+          },
+          {
+            "name": "磷脂",
+            "ins": "322",
+            "is_additive": true
+          },
+          {
+            "name": "羧甲基纤维素钠",
+            "ins": "466",
+            "is_additive": true
+          },
+          {
+            "name": "巴西棕榈蜡",
+            "ins": "903",
+            "is_additive": true
+          },
+          {
+            "name": "草莓粉",
+            "qualifier": "添加量0.01%"
+          },
+          {
+            "name": "柠檬黄铝色淀"
+          },
+          {
+            "name": "安赛蜜",
+            "ins": "950",
+            "is_additive": true
+          },
+          {
+            "name": "日落黄铝色淀"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "益达 无糖口香糖(清爽蜜瓜味)"
+      }
+    ],
+    "brand": "益达",
+    "declared_category": "固态咀嚼型胶基糖果",
+    "net_content_label": "56克(约40粒)",
+    "serving_size_label": "2.8克/2粒",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "山梨糖醇,麦芽糖醇,胶基,木糖醇(添加量2%),甘油,食用香精香料,麦芽糊精,柠檬酸,阿拉伯胶,辛癸酸甘油酯,阿斯巴甜(含苯丙氨酸),天门冬酰苯丙氨酸甲酯乙酰磺胺酸(含苯丙氨酸),磷脂,羧甲基纤维素钠,巴西棕榈蜡,草莓粉(添加量0.01%),柠檬黄铝色淀,安赛蜜,日落黄铝色淀."
+      }
+    ],
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "玛氏箭牌糖果(中国)有限公司",
+        "address": "广州市黄埔区永岗路8号"
+      },
+      {
+        "role": "manufacturer",
+        "name": "箭牌糖类(上海)有限公司",
+        "address": "上海市松江工业区松胜路888号",
+        "license": "SC11331011701079"
+      }
+    ],
+    "product_standard": [
+      "SB/T 10023"
+    ],
+    "shelf_life": {
+      "value": "15",
+      "unit": "month"
+    },
+    "storage_text": "贮于阴凉干爽处,开启后注意防潮。",
+    "claims_text": [
+      "糖醇含量为2.1克/每份。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "1f1199de43b9254f933423361bf2e813eec35d9818313c84211cfd396402ce04",
+      "media_ref": "opf-media://sha256/1f1199de43b9254f933423361bf2e813eec35d9818313c84211cfd396402ce04",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-07",
+      "specimen_id": "sp-extra-identityv-melon-56g",
+      "evidence_id": "sha256:1f1199de43b9254f933423361bf2e813eec35d9818313c84211cfd396402ce04"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "1d0e185fe263fa8de22d16df33db25fca37c0227a2da958a9786ef5df34c137a",
+      "media_ref": "opf-media://sha256/1d0e185fe263fa8de22d16df33db25fca37c0227a2da958a9786ef5df34c137a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-07",
+      "specimen_id": "sp-extra-identityv-melon-56g",
+      "evidence_id": "sha256:1d0e185fe263fa8de22d16df33db25fca37c0227a2da958a9786ef5df34c137a"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "d1ff64dedbf19e6b5cd4d9f21198c6cc446d437f69ac5a7187f1c9f2cf4876ba",
+      "media_ref": "opf-media://sha256/d1ff64dedbf19e6b5cd4d9f21198c6cc446d437f69ac5a7187f1c9f2cf4876ba",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-07",
+      "specimen_id": "sp-extra-identityv-melon-56g",
+      "evidence_id": "sha256:d1ff64dedbf19e6b5cd4d9f21198c6cc446d437f69ac5a7187f1c9f2cf4876ba"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "effab7dbddaf1a6cae6e280e60009279bd6c3c2638a9df3fc8f92b545339ee71",
+      "media_ref": "opf-media://sha256/effab7dbddaf1a6cae6e280e60009279bd6c3c2638a9df3fc8f92b545339ee71",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-07",
+      "specimen_id": "sp-extra-identityv-melon-56g",
+      "evidence_id": "sha256:effab7dbddaf1a6cae6e280e60009279bd6c3c2638a9df3fc8f92b545339ee71"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T09:46:29Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:1f1199de43b9254f933423361bf2e813eec35d9818313c84211cfd396402ce04",
+        "sha256:1d0e185fe263fa8de22d16df33db25fca37c0227a2da958a9786ef5df34c137a",
+        "sha256:d1ff64dedbf19e6b5cd4d9f21198c6cc446d437f69ac5a7187f1c9f2cf4876ba",
+        "sha256:effab7dbddaf1a6cae6e280e60009279bd6c3c2638a9df3fc8f92b545339ee71"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "750",
+        "unit": "kJ",
+        "basis": "derived"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "75",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sugar_alcohols": {
+        "value": "75",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sodium": {
+        "value": "35.7",
+        "unit": "mg",
+        "basis": "derived"
+      },
+      "energy_kcal": {
+        "value": "179.3",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.09",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "322",
+      "330",
+      "414",
+      "420",
+      "422",
+      "466",
+      "903",
+      "950",
+      "951",
+      "965",
+      "967"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "2.8",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "21",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "0.01",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "0.01",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "0.01",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "2.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "0.01",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sugar_alcohols": {
+          "value": "2.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "1",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "5",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.003",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "DERIVED_FROM_SERVING_BASIS",
+      "field": "nutrition_declared.basis",
+      "detail": "Normalized to 100g from declared basis 1 serving (2.8g)"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_saturated",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:315316ad4eeb02fb571cf8f73db1d28bd4d1942cf352c36864685d01326853aa",
+  "label_fingerprint": "sha256:b063c8145aaaf0ca77276e7ce3b3bfd4f2a42b69f9bbdb01e4d6159949287453"
+}

@@ -1,0 +1,119 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:rainbow-space/indian-lettuce-seedlings/250g",
+  "edition_id": "01M8KC9WS1X3AGEC1M2VD4SFBC",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "250",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬果）豁免强制标示营养成分表"
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "油麦菜香苗"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "油麦菜香苗"
+      }
+    ],
+    "brand": "天虹",
+    "net_content_label": "250g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "油麦菜香苗"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "云南省曲靖市陆良县",
+      "raw_text": "云南省曲靖市陆良县"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "深圳市永佳农产品有限公司",
+        "address": "深圳市龙岗区南湾街道吉厦早禾坑工业区15号"
+      }
+    ],
+    "lot_code_rule": "店内条码:2010301003820",
+    "in_store_barcodes": [
+      {
+        "retailer": "天虹",
+        "code": "2010301003820"
+      }
+    ],
+    "storage_text": "常温储存,冷藏更佳"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "24aa29b91c14123a4bc5945ebaf8ac7d9b6bfa0239d22f22da7e93e24448e658",
+      "media_ref": "opf-media://sha256/24aa29b91c14123a4bc5945ebaf8ac7d9b6bfa0239d22f22da7e93e24448e658",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0521-youmaicai-miao-250g",
+      "evidence_id": "sha256:24aa29b91c14123a4bc5945ebaf8ac7d9b6bfa0239d22f22da7e93e24448e658"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T10:06:11Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:24aa29b91c14123a4bc5945ebaf8ac7d9b6bfa0239d22f22da7e93e24448e658"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬果）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:a9d8ddd14e18e04876c3c12d54e5d2da6b147d26d1a7553728ed61b7b40d000a",
+  "label_fingerprint": "sha256:308d7c74ca495d2e3a31d58a6f13875ec5dda512e7a0a3720b31caf0d13fb91c"
+}

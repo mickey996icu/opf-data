@@ -1,0 +1,468 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06926265339386",
+  "edition_id": "01M8KCHMD9BQ39PPQWH5A9NRDZ",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "5",
+        "unit": "g"
+      }
+    ],
+    "serving_size": {
+      "value": "30",
+      "unit": "g"
+    },
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "598",
+          "unit": "kJ",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "protein",
+          "value": "2.1",
+          "unit": "g",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "6.4",
+          "unit": "g",
+          "nrv_pct": "11"
+        },
+        {
+          "nutrient": "fat_trans",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "18.8",
+          "unit": "g",
+          "nrv_pct": "6"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "1.6",
+          "unit": "g"
+        },
+        {
+          "nutrient": "dietary_fiber",
+          "value": "0.7",
+          "unit": "g",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "280",
+          "unit": "mg",
+          "nrv_pct": "14"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "crustaceans",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "小麦粉",
+            "allergens": [
+              "gluten_cereals"
+            ]
+          },
+          {
+            "name": "植物油"
+          },
+          {
+            "name": "食用小麦淀粉",
+            "allergens": [
+              "gluten_cereals"
+            ]
+          },
+          {
+            "name": "虾",
+            "qualifier": "6.2%",
+            "allergens": [
+              "crustaceans"
+            ]
+          },
+          {
+            "name": "复合调味料",
+            "children": [
+              {
+                "name": "食用香精",
+                "functional_class": "含"
+              },
+              {
+                "name": "5'-呈味核苷酸二钠",
+                "ins": "635",
+                "is_additive": true
+              },
+              {
+                "name": "琥珀酸二钠"
+              }
+            ]
+          },
+          {
+            "name": "食用玉米淀粉"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "味精",
+            "ins": "621",
+            "is_additive": true
+          },
+          {
+            "name": "单,双甘油脂肪酸酯",
+            "ins": "471",
+            "is_additive": true
+          },
+          {
+            "name": "辣椒红",
+            "ins": "160c",
+            "is_additive": true
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "上好佳 鲜虾片"
+      },
+      {
+        "lang": "en",
+        "text": "Oishi SHRIMP FLAKES"
+      }
+    ],
+    "brand": "上好佳",
+    "declared_category": "膨化食品",
+    "net_content_label": "5克",
+    "serving_size_label": "每份30g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "小麦粉、植物油、食用小麦淀粉、虾(6.2%)、复合调味料(含食用香精、5'-呈味核苷酸二钠、琥珀酸二钠)、食用玉米淀粉、白砂糖、食用盐、味精、单,双甘油脂肪酸酯、辣椒红。"
+      }
+    ],
+    "allergens_raw_text": "含有小麦，甲壳类（虾）和大豆成分。",
+    "origin": {
+      "country": "CN",
+      "region": "上海市/黑龙江省哈尔滨市/湖北省黄冈市/江西省九江市/云南省昆明市/新疆昌吉/山东省济南市",
+      "raw_text": "具体生产地以生产日期旁的字母标识为准"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "上好佳(中国)有限公司",
+        "address": "上海市沪青平公路2277号",
+        "plant_code": "S",
+        "license": "SC11231011800261"
+      },
+      {
+        "role": "manufacturer",
+        "name": "上好佳食品工业有限公司",
+        "address": "哈尔滨经开区威海路8号",
+        "plant_code": "H",
+        "license": "SC11223011000505"
+      },
+      {
+        "role": "manufacturer",
+        "name": "湖北上好佳食品工业有限公司",
+        "address": "湖北省红安县城关镇城南大道",
+        "plant_code": "R",
+        "license": "SC10342112200015"
+      },
+      {
+        "role": "manufacturer",
+        "name": "江西上好佳食品工业有限公司",
+        "address": "江西省德安县宝塔工业园西区",
+        "plant_code": "D",
+        "license": "SC11236042610140"
+      },
+      {
+        "role": "manufacturer",
+        "name": "昆明上好佳食品工业有限公司",
+        "address": "昆明市经开区经海路8号",
+        "plant_code": "K",
+        "license": "SC11253011100814"
+      },
+      {
+        "role": "manufacturer",
+        "name": "新疆上好佳食品工业有限公司",
+        "address": "新疆昌吉高新技术产业开发区光明路1号",
+        "plant_code": "U",
+        "license": "SC11265230100027"
+      },
+      {
+        "role": "manufacturer",
+        "name": "山东上好佳食品工业有限公司",
+        "address": "济南市济阳区上好佳路1号",
+        "plant_code": "Y",
+        "license": "SC11237012500094"
+      }
+    ],
+    "product_standard": [
+      "GB 17401"
+    ],
+    "lot_code_rule": "具体生产地以生产日期旁的字母标识为准(S/H/R/D/K/U/Y)",
+    "shelf_life": {
+      "value": "9",
+      "unit": "month"
+    },
+    "storage_text": "放置和保存在干燥的地方,避免阳光直射和高温。",
+    "claims_text": [
+      "无反式脂肪 0g TRANS FAT",
+      "感受天然鲜虾"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "b989e5af56a75dfad83a5a9e30c76eb36ef92b2fd55a377316890b4e67ecf07d",
+      "media_ref": "opf-media://sha256/b989e5af56a75dfad83a5a9e30c76eb36ef92b2fd55a377316890b4e67ecf07d",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-06",
+      "specimen_id": "sp-oishi-shrimp-flakes-5g",
+      "evidence_id": "sha256:b989e5af56a75dfad83a5a9e30c76eb36ef92b2fd55a377316890b4e67ecf07d"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "5a800be7dbbc40069fc9f3a85813aa65d554794a0897f51c59732c636ec74b37",
+      "media_ref": "opf-media://sha256/5a800be7dbbc40069fc9f3a85813aa65d554794a0897f51c59732c636ec74b37",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-06",
+      "specimen_id": "sp-oishi-shrimp-flakes-5g",
+      "evidence_id": "sha256:5a800be7dbbc40069fc9f3a85813aa65d554794a0897f51c59732c636ec74b37"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "f3ed074422b415ae6903771b8902a1fd3828b8a0d2dd9ee8fa96614900d4c1d2",
+      "media_ref": "opf-media://sha256/f3ed074422b415ae6903771b8902a1fd3828b8a0d2dd9ee8fa96614900d4c1d2",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-06",
+      "specimen_id": "sp-oishi-shrimp-flakes-5g",
+      "evidence_id": "sha256:f3ed074422b415ae6903771b8902a1fd3828b8a0d2dd9ee8fa96614900d4c1d2"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "87a3c940245f7414e252c36dfbc4512f35a2eed1a05b890728f1f7abc3936d56",
+      "media_ref": "opf-media://sha256/87a3c940245f7414e252c36dfbc4512f35a2eed1a05b890728f1f7abc3936d56",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-06",
+      "specimen_id": "sp-oishi-shrimp-flakes-5g",
+      "evidence_id": "sha256:87a3c940245f7414e252c36dfbc4512f35a2eed1a05b890728f1f7abc3936d56"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T10:10:24Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:b989e5af56a75dfad83a5a9e30c76eb36ef92b2fd55a377316890b4e67ecf07d",
+        "sha256:5a800be7dbbc40069fc9f3a85813aa65d554794a0897f51c59732c636ec74b37",
+        "sha256:f3ed074422b415ae6903771b8902a1fd3828b8a0d2dd9ee8fa96614900d4c1d2",
+        "sha256:87a3c940245f7414e252c36dfbc4512f35a2eed1a05b890728f1f7abc3936d56"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1993.3",
+        "unit": "kJ",
+        "basis": "derived"
+      },
+      "protein": {
+        "value": "7",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "fat_total": {
+        "value": "21.3",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "fat_trans": {
+        "qualifier": "<",
+        "value": "0.3",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "62.7",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sugars_total": {
+        "value": "5.3",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "dietary_fiber": {
+        "value": "2.3",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sodium": {
+        "value": "933.3",
+        "unit": "mg",
+        "basis": "derived"
+      },
+      "energy_kcal": {
+        "value": "476.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "2.33",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "160c",
+      "471",
+      "621",
+      "635"
+    ],
+    "allergens": {
+      "contains": [
+        "crustaceans",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "crustaceans",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "crustaceans",
+        "gluten_cereals"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "30",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "598",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "2.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "6.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_trans": {
+          "value": "0.09",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "18.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "1.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "dietary_fiber": {
+          "value": "0.7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "280",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "142.9",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.7",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "DERIVED_FROM_SERVING_BASIS",
+      "field": "nutrition_declared.basis",
+      "detail": "Normalized to 100g from declared basis 1 serving (30g)"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_trans",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.3 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:622373cee94b1abcb2449d8f7bcb6b7a7f03fc466c2d62bc9661304714b0f275",
+  "label_fingerprint": "sha256:51a8d254cb95626489e188fe9384fc947233c6a7bd3df93a551000a709261dbe"
+}
