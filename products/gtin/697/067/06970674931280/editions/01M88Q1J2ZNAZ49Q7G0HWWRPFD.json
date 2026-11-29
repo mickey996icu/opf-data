@@ -2,7 +2,7 @@
   "opf_schema": "0.3",
   "id": "gtin:06970674931280",
   "edition_id": "01M88Q1J2ZNAZ49Q7G0HWWRPFD",
-  "rev": 1,
+  "rev": 2,
   "track": "CN/default",
   "supersedes": [],
   "core": {
@@ -168,7 +168,7 @@
         "text": "新奥尔良鸡腿扒"
       }
     ],
-    "declared_category": "冷藏调制食品(生制品、非即食)",
+    "declared_category": "冷藏预制调理肉制品（生制品、非即食）",
     "net_content_label": "200克",
     "ingredients_text": [
       {
@@ -190,7 +190,7 @@
       }
     ],
     "product_standard": [
-      "SB/T 10648"
+      "Q/SHC 0001S"
     ],
     "storage_text": "冷藏保存(0-4℃)"
   },
@@ -206,6 +206,18 @@
       "vintage_month": "2026-10",
       "specimen_id": "sp-yihao-orleans-chicken-202610",
       "evidence_id": "sha256:43100eb28e284ec17a8d122a8b349d69162d178cb228016ce38380dc97bbe4d7"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "a6971f0eb5d1b3fecb964978e6db89fd0bcd5f5408699ab4a5fb2abb63895800",
+      "media_ref": "opf-media://sha256/a6971f0eb5d1b3fecb964978e6db89fd0bcd5f5408699ab4a5fb2abb63895800",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-yihao-orleans-chicken-202611",
+      "evidence_id": "sha256:a6971f0eb5d1b3fecb964978e6db89fd0bcd5f5408699ab4a5fb2abb63895800"
     }
   ],
   "revisions": [
@@ -219,6 +231,41 @@
         "sha256:43100eb28e284ec17a8d122a8b349d69162d178cb228016ce38380dc97bbe4d7"
       ],
       "patch": []
+    },
+    {
+      "rev": 2,
+      "kind": "errata",
+      "created_at": "2026-11-29T13:13:53Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:a6971f0eb5d1b3fecb964978e6db89fd0bcd5f5408699ab4a5fb2abb63895800"
+      ],
+      "patch": [
+        {
+          "op": "replace",
+          "path": "/attributes/declared_category",
+          "value": "冷藏预制调理肉制品（生制品、非即食）"
+        },
+        {
+          "op": "replace",
+          "path": "/attributes/product_standard/0",
+          "value": "Q/SHC 0001S"
+        }
+      ],
+      "reverse_patch": [
+        {
+          "op": "replace",
+          "path": "/attributes/product_standard/0",
+          "value": "SB/T 10648"
+        },
+        {
+          "op": "replace",
+          "path": "/attributes/declared_category",
+          "value": "冷藏调制食品(生制品、非即食)"
+        }
+      ],
+      "reason": "2026-11 batch: product standard changed from SB/T 10648 to enterprise standard Q/SHC 0001S and declared_category updated"
     }
   ],
   "normalized": {
@@ -334,5 +381,5 @@
     }
   ],
   "core_fingerprint": "sha256:6297eb41dd2db7b2931c1d0272e9dec2c8083c1f3b5a01a415b1621555e9c196",
-  "label_fingerprint": "sha256:c7b3ccd7c0c5979cfbb0628edaeaa973d5dd9893cab9eed83a1f478200e39839"
+  "label_fingerprint": "sha256:11bbdf6f894c28352b21ed0e47c24c4ec280023eac0b2457dc8460836c73e83d"
 }
