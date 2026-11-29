@@ -1,0 +1,400 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06936255408169",
+  "edition_id": "01M8HJ0CT30MHZMW2SZ2B7KZXT",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "168",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "2257",
+          "unit": "kJ",
+          "nrv_pct": "27"
+        },
+        {
+          "nutrient": "protein",
+          "value": "11.2",
+          "unit": "g",
+          "nrv_pct": "19"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "29.9",
+          "unit": "g",
+          "nrv_pct": "50"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "12.6",
+          "unit": "g",
+          "nrv_pct": "63"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "56.5",
+          "unit": "g",
+          "nrv_pct": "19"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "30.7",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "157",
+          "unit": "mg",
+          "nrv_pct": "8"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "小麦粉",
+            "allergens": [
+              "gluten_cereals"
+            ]
+          },
+          {
+            "name": "黄油",
+            "qualifier": "添加量≥20%",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "糖霜"
+          },
+          {
+            "name": "扁桃仁",
+            "qualifier": "添加量≥10%",
+            "allergens": [
+              "tree_nuts"
+            ]
+          },
+          {
+            "name": "巴氏杀菌蛋白液",
+            "allergens": [
+              "eggs"
+            ]
+          },
+          {
+            "name": "可可粉"
+          },
+          {
+            "name": "黑巧克力",
+            "qualifier": "添加量≥4%"
+          },
+          {
+            "name": "花生",
+            "allergens": [
+              "peanuts"
+            ]
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "碳酸氢钠",
+            "ins": "500(ii)",
+            "is_additive": true
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "eggs",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "tree_nuts"
+      ],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "沃集鲜",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "黑巧坚果脆曲奇饼干"
+      }
+    ],
+    "declared_category": "曲奇饼干",
+    "net_content_label": "168g(8包)",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "小麦粉、黄油(添加量≥20%)、糖霜、扁桃仁(添加量≥10%)、巴氏杀菌蛋白液、可可粉、黑巧克力(添加量≥4%)、花生、食用盐、碳酸氢钠。"
+      }
+    ],
+    "allergens_raw_text": "致敏物质提示: 本品含有含麸质的谷物及其制品、蛋类及其制品、乳及乳制品、坚果及其果仁类制品、花生及其制品。",
+    "origin": {
+      "country": "CN",
+      "raw_text": "上海市 / 广东省东莞市"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
+        "role": "commissioner",
+        "name": "上海新麦食品工业有限公司",
+        "address": "上海市宝山区沪太路5008弄78号",
+        "plant_code": "SH",
+        "license": "SC12431011306604"
+      },
+      {
+        "role": "manufacturer",
+        "name": "上海新麦食品工业有限公司",
+        "address": "上海市宝山区沪太路5008弄78号",
+        "plant_code": "SH",
+        "license": "SC12431011306604"
+      },
+      {
+        "role": "manufacturer",
+        "name": "广东新麦食品科技有限公司",
+        "address": "广东省东莞市厚街镇厚街新塘二路81号",
+        "plant_code": "GD",
+        "license": "SC12444190021393"
+      }
+    ],
+    "product_standard": [
+      "GB/T 20980"
+    ],
+    "lot_code_rule": "具体受托方详见日期处的代码",
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "6个月"
+    },
+    "storage_text": "请存放于阴凉干燥处，避免阳光直射及高温",
+    "usage_text": "食用方式: 开袋即食",
+    "claims_text": [
+      "沃尔玛自有品牌",
+      "纯可脂黑巧",
+      "澳大利亚进口扁桃仁",
+      "≥4% 黑巧克力添加量",
+      "≥10% 扁桃仁添加量",
+      "≥20% 黄油添加量",
+      "儿童青少年应避免过量摄入盐油糖。"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "MARKETSIDE",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "ingredients_box",
+      "cropped_sha256": "15136a50724ee17fb9880a0588aea3c4b0469aae569680a3f19f974f82baae54",
+      "media_ref": "opf-media://sha256/15136a50724ee17fb9880a0588aea3c4b0469aae569680a3f19f974f82baae54",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-28",
+      "specimen_id": "sp-marketside-choc-nut-cookies-168g",
+      "evidence_id": "sha256:15136a50724ee17fb9880a0588aea3c4b0469aae569680a3f19f974f82baae54"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "74172ac48716a35d278b25e9e5f0643bf47c000f6d83abb16ec0168b2283eb1d",
+      "media_ref": "opf-media://sha256/74172ac48716a35d278b25e9e5f0643bf47c000f6d83abb16ec0168b2283eb1d",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-28",
+      "specimen_id": "sp-marketside-choc-nut-cookies-168g",
+      "evidence_id": "sha256:74172ac48716a35d278b25e9e5f0643bf47c000f6d83abb16ec0168b2283eb1d"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "214ca37fd58dc98c4f59ab4ab94b033abe30aba5ea70d178b4ddd0ac4b3bf381",
+      "media_ref": "opf-media://sha256/214ca37fd58dc98c4f59ab4ab94b033abe30aba5ea70d178b4ddd0ac4b3bf381",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-28",
+      "specimen_id": "sp-marketside-choc-nut-cookies-168g",
+      "evidence_id": "sha256:214ca37fd58dc98c4f59ab4ab94b033abe30aba5ea70d178b4ddd0ac4b3bf381"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-28T17:07:22Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:15136a50724ee17fb9880a0588aea3c4b0469aae569680a3f19f974f82baae54",
+        "sha256:74172ac48716a35d278b25e9e5f0643bf47c000f6d83abb16ec0168b2283eb1d",
+        "sha256:214ca37fd58dc98c4f59ab4ab94b033abe30aba5ea70d178b4ddd0ac4b3bf381"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "2257",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "11.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "29.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "12.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "56.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "30.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "157",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "539.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.39",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "500(ii)"
+    ],
+    "allergens": {
+      "contains": [
+        "eggs",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "tree_nuts"
+      ],
+      "declared_contains": [
+        "eggs",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "tree_nuts"
+      ],
+      "inferred_from_ingredients": [
+        "eggs",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "tree_nuts"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "168",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "3791.8",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "18.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "50.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "21.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "94.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "51.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "263.8",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "906.2",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.66",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:6ee04ff8fdaa78e8ad1a5fc2afca89f1420ab32d72c48b44711338deb2d548c7",
+  "label_fingerprint": "sha256:630247ea2da4ae7b88c21ee4415da8e132325c85c6c440161714479731443e41"
+}

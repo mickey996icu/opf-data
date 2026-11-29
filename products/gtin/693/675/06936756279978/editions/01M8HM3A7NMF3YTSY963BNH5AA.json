@@ -1,0 +1,452 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06936756279978",
+  "edition_id": "01M8HM3A7NMF3YTSY963BNH5AA",
+  "rev": 1,
+  "track": "BR/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "BR/ANVISA-429",
+    "net_content": [
+      {
+        "value": "72",
+        "unit": "g"
+      }
+    ],
+    "serving_size": {
+      "value": "20",
+      "unit": "g"
+    },
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "313",
+          "unit": "kcal"
+        },
+        {
+          "nutrient": "protein",
+          "value": "6.8",
+          "unit": "g"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0.2",
+          "unit": "g"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0.2",
+          "unit": "g"
+        },
+        {
+          "nutrient": "fat_trans",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_total",
+          "value": "71",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "52",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sugars_added",
+          "value": "52",
+          "unit": "g"
+        },
+        {
+          "nutrient": "dietary_fiber",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "30",
+          "unit": "mg"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "pt",
+        "nodes": [
+          {
+            "name": "Xarope de glicose"
+          },
+          {
+            "name": "açúcar"
+          },
+          {
+            "name": "água"
+          },
+          {
+            "name": "suco de maçã concentrado"
+          },
+          {
+            "name": "óleo vegetal de coco"
+          },
+          {
+            "functional_class": "gelificante",
+            "name": "gelatina"
+          },
+          {
+            "functional_class": "umectante",
+            "name": "glicerol",
+            "ins": "422",
+            "is_additive": true
+          },
+          {
+            "name": "reguladores de acidez",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "ácido cítrico",
+                "ins": "330",
+                "is_additive": true
+              },
+              {
+                "name": "ácido málico",
+                "ins": "296",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "aromatizante",
+            "is_additive": true
+          },
+          {
+            "functional_class": "espessante",
+            "name": "pectina",
+            "ins": "440",
+            "is_additive": true
+          },
+          {
+            "functional_class": "glaceante",
+            "name": "cera de carnaúba",
+            "ins": "903",
+            "is_additive": true
+          },
+          {
+            "name": "corantes artificiais",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "tartrazina",
+                "ins": "102",
+                "is_additive": true
+              },
+              {
+                "name": "vermelho Allura AC",
+                "ins": "129",
+                "is_additive": true
+              },
+              {
+                "name": "azul brilhante FCF",
+                "ins": "133",
+                "is_additive": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": [
+        "milk",
+        "soybeans"
+      ]
+    }
+  },
+  "attributes": {
+    "brand": "AMOS",
+    "product_name": [
+      {
+        "lang": "pt",
+        "text": "4D Gummy BLOCKS"
+      }
+    ],
+    "net_content_label": "Peso líq. 72g",
+    "ingredients_text": [
+      {
+        "lang": "pt",
+        "text": "Ingredientes: Xarope de glicose, açúcar, água, suco de maçã concentrado, óleo vegetal de coco, gelificante gelatina, umectante glicerol, reguladores de acidez ácido cítrico e ácido málico, aromatizante, espessante pectina, glaceante cera de carnaúba, corantes artificiais tartrazina, vermelho Allura AC e azul brilhante FCF."
+      }
+    ],
+    "allergens_raw_text": "ALÉRGICOS: PODE CONTER SOJA E LEITE. NÃO CONTÉM GLÚTEN.",
+    "origin": {
+      "country": "CN",
+      "region": "广东省深圳市",
+      "raw_text": "Fabricado na China."
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "AMOS SWEETS CO., LTD.",
+        "address": "No.1&3, Jingye Road, Yanchuan, Yanluo Subdistrict, Bao'an, Shenzhen, Guangdong, China"
+      },
+      {
+        "role": "importer",
+        "name": "BERTOLUCCI E CIA LTDA (CNPJ 06.923.561/0002-20)",
+        "address": "Rodovia Antônio Heil, 1001, Km 01, Galpão 14, Módulo 07, Bairro Itaipava, Itajaí-SC / Brasil - CEP: 88316-000"
+      }
+    ],
+    "storage_text": "Conservar em local seco e fresco.",
+    "usage_text": "Este produto não é um brinquedo e não é adequado para crianças menores de 4 anos. Como com todos os alimentos, as crianças devem ser supervisionadas por um adulto para evitar risco de asfixia.",
+    "claims_text": [
+      "ALTO EM AÇÚCAR ADICIONADO"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "67f955ec9d3681a09be682aef1f0bc14b6f1d0e5f38e819af49ef8a453d78e02",
+      "media_ref": "opf-media://sha256/67f955ec9d3681a09be682aef1f0bc14b6f1d0e5f38e819af49ef8a453d78e02",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-28",
+      "specimen_id": "sp-amos-4d-blocks-br-72g",
+      "evidence_id": "sha256:67f955ec9d3681a09be682aef1f0bc14b6f1d0e5f38e819af49ef8a453d78e02"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "148c47b2987e49a67c6935c95bad12fc547d7b66236716950fc6422cd53d8dcb",
+      "media_ref": "opf-media://sha256/148c47b2987e49a67c6935c95bad12fc547d7b66236716950fc6422cd53d8dcb",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-28",
+      "specimen_id": "sp-amos-4d-blocks-br-72g",
+      "evidence_id": "sha256:148c47b2987e49a67c6935c95bad12fc547d7b66236716950fc6422cd53d8dcb"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "7ad4ef156b00bfa6aa60fa427f93c32e0f4efe15538220248f89b4668985f785",
+      "media_ref": "opf-media://sha256/7ad4ef156b00bfa6aa60fa427f93c32e0f4efe15538220248f89b4668985f785",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-28",
+      "specimen_id": "sp-amos-4d-blocks-br-72g",
+      "evidence_id": "sha256:7ad4ef156b00bfa6aa60fa427f93c32e0f4efe15538220248f89b4668985f785"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "87e1ab2a596660cf85caba891f4e814394522dcc304e4d9682f6236b408bfefe",
+      "media_ref": "opf-media://sha256/87e1ab2a596660cf85caba891f4e814394522dcc304e4d9682f6236b408bfefe",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-28",
+      "specimen_id": "sp-amos-4d-blocks-br-72g",
+      "evidence_id": "sha256:87e1ab2a596660cf85caba891f4e814394522dcc304e4d9682f6236b408bfefe"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-28T17:43:55Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:67f955ec9d3681a09be682aef1f0bc14b6f1d0e5f38e819af49ef8a453d78e02",
+        "sha256:148c47b2987e49a67c6935c95bad12fc547d7b66236716950fc6422cd53d8dcb",
+        "sha256:7ad4ef156b00bfa6aa60fa427f93c32e0f4efe15538220248f89b4668985f785",
+        "sha256:87e1ab2a596660cf85caba891f4e814394522dcc304e4d9682f6236b408bfefe"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kcal": {
+        "value": "313",
+        "unit": "kcal",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "6.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "0.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "0.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_trans": {
+        "qualifier": "<",
+        "value": "0.1",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_total": {
+        "value": "71",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "52",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_added": {
+        "value": "52",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "dietary_fiber": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "30",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kj": {
+        "value": "1309.6",
+        "unit": "kJ",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.08",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "102",
+      "129",
+      "133",
+      "296",
+      "330",
+      "422",
+      "440",
+      "903"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": [
+        "milk",
+        "soybeans"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "20",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kcal": {
+          "value": "62.6",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "1.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "0",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "0",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_trans": {
+          "value": "0.02",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_total": {
+          "value": "14.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "10.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_added": {
+          "value": "10.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "dietary_fiber": {
+          "value": "0.1",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "6",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kj": {
+          "value": "261.9",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.02",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_trans",
+      "detail": "Declared 0 g under BR/ANVISA-429 zero-threshold rule implies <0.1 g/100g"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "dietary_fiber",
+      "detail": "Declared 0 g under BR/ANVISA-429 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    },
+    {
+      "code": "CARBS_TOTAL_INCLUDES_FIBER",
+      "field": "carbs_total",
+      "detail": "BR/ANVISA-429 declares total carbohydrates including dietary fiber"
+    }
+  ],
+  "core_fingerprint": "sha256:895f33db39d2e717b76632dbdc0fd8309b6056acb5f356b09a4286956027b02e",
+  "label_fingerprint": "sha256:7804b39542058237db7ddfb81499960a4e5b50a02453e6417d56ecd6a62dd53c"
+}
