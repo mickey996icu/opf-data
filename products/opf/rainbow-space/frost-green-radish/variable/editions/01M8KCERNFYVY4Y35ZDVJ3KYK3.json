@@ -68,13 +68,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "76c32315022a84ba429e50d7295db7f50648d7c640d8c0a91936c425e184b859",
-      "media_ref": "opf-media://sha256/76c32315022a84ba429e50d7295db7f50648d7c640d8c0a91936c425e184b859",
+      "cropped_sha256": "7efa150e93acc54152a8cc7d7f2958efef3daf793773732d4c9c1ae13fffff46",
+      "media_ref": "opf-media://sha256/7efa150e93acc54152a8cc7d7f2958efef3daf793773732d4c9c1ae13fffff46",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-29",
       "vintage_month": "2026-11",
       "specimen_id": "sp-0533-qingluobo",
-      "evidence_id": "sha256:76c32315022a84ba429e50d7295db7f50648d7c640d8c0a91936c425e184b859"
+      "evidence_id": "sha256:7efa150e93acc54152a8cc7d7f2958efef3daf793773732d4c9c1ae13fffff46"
     }
   ],
   "revisions": [
@@ -85,7 +85,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:76c32315022a84ba429e50d7295db7f50648d7c640d8c0a91936c425e184b859"
+        "sha256:7efa150e93acc54152a8cc7d7f2958efef3daf793773732d4c9c1ae13fffff46"
       ],
       "patch": []
     }
