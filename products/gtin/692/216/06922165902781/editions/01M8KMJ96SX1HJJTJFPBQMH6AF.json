@@ -1,0 +1,198 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06922165902781",
+  "edition_id": "01M8KMJ96SX1HJJTJFPBQMH6AF",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "300",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "salt_vinegar_spices",
+      "legal_basis": "GB 28050 食醋（长期保存发酵食醋）豁免强制标示营养成分表"
+    },
+    "special_indicators": [
+      {
+        "name": "总酸",
+        "qualifier": ">=",
+        "value": "5",
+        "unit": "g/100mL"
+      },
+      {
+        "name": "总黄酮",
+        "qualifier": ">=",
+        "value": "60",
+        "unit": "mg/100g"
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "gluten_cereals"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "生活饮用水"
+          },
+          {
+            "name": "有机高粱",
+            "qualifier": "≥12%"
+          },
+          {
+            "name": "有机麸皮",
+            "qualifier": "≥12%"
+          },
+          {
+            "name": "有机大麦",
+            "qualifier": "≥2%",
+            "allergens": [
+              "gluten_cereals"
+            ]
+          },
+          {
+            "name": "有机豌豆",
+            "qualifier": "≥1%"
+          },
+          {
+            "name": "食用盐"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "沃集鲜有机山西陈醋"
+      }
+    ],
+    "brand": "沃集鲜",
+    "declared_category": "食醋",
+    "net_content_label": "300mL",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "生活饮用水、有机高粱(≥12%)、有机麸皮(≥12%)、有机大麦(≥2%)、有机豌豆(≥1%)、食用盐"
+      }
+    ],
+    "allergens_raw_text": "本产品含有麸质谷物,对麸质过敏者请谨慎食用",
+    "origin": {
+      "country": "CN",
+      "region": "山西省太原市清徐县",
+      "raw_text": "山西省太原市清徐县"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
+        "role": "manufacturer",
+        "name": "山西紫林调味食品股份有限公司",
+        "address": "山西省清徐县太茅路高花段550号",
+        "license": "SC10314012101087"
+      }
+    ],
+    "product_standard": [
+      "DBS 14/008"
+    ],
+    "storage_text": "阴凉通风干燥处保存,酿造醋会有少量沉淀,不影响食用;开封后请密封冷藏",
+    "usage_text": "适用于烹调、凉拌、蘸食,可直接用于日常烹饪调味",
+    "claims_text": [
+      "保质期: 长期保存",
+      "甄选有机纯粮酿造",
+      "中国有机认证机构: 北京五洲恒通认证有限公司"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "03c8471a436843b7c19fd6bd76055fee167f705447c6eafae84459a9f0e7166a",
+      "media_ref": "opf-media://sha256/03c8471a436843b7c19fd6bd76055fee167f705447c6eafae84459a9f0e7166a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-08",
+      "specimen_id": "sp-marketside-organic-shanxi-vinegar-300ml",
+      "evidence_id": "sha256:03c8471a436843b7c19fd6bd76055fee167f705447c6eafae84459a9f0e7166a"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "ffbb4bc05ff76644fb00594a2c196b908d28adf1cb4fade59c04f1130b7ae7e2",
+      "media_ref": "opf-media://sha256/ffbb4bc05ff76644fb00594a2c196b908d28adf1cb4fade59c04f1130b7ae7e2",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-08",
+      "specimen_id": "sp-marketside-organic-shanxi-vinegar-300ml",
+      "evidence_id": "sha256:ffbb4bc05ff76644fb00594a2c196b908d28adf1cb4fade59c04f1130b7ae7e2"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "66892889ad925307fa5ed3fb39e046e072d5172b7384b87781908a5ca694215f",
+      "media_ref": "opf-media://sha256/66892889ad925307fa5ed3fb39e046e072d5172b7384b87781908a5ca694215f",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-08",
+      "specimen_id": "sp-marketside-organic-shanxi-vinegar-300ml",
+      "evidence_id": "sha256:66892889ad925307fa5ed3fb39e046e072d5172b7384b87781908a5ca694215f"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T12:30:34Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:03c8471a436843b7c19fd6bd76055fee167f705447c6eafae84459a9f0e7166a",
+        "sha256:ffbb4bc05ff76644fb00594a2c196b908d28adf1cb4fade59c04f1130b7ae7e2",
+        "sha256:66892889ad925307fa5ed3fb39e046e072d5172b7384b87781908a5ca694215f"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "gluten_cereals"
+      ],
+      "declared_contains": [
+        "gluten_cereals"
+      ],
+      "inferred_from_ingredients": [
+        "gluten_cereals"
+      ],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'salt_vinegar_spices' (GB 28050 食醋（长期保存发酵食醋）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:2fb43606044caac222441c4805ea0354cd111409988aa87f638344c80542071d",
+  "label_fingerprint": "sha256:9f3d9f653d1069a8cb894c6740ecd1327d76b27351c375b5c384c6fe4fd6056f"
+}
