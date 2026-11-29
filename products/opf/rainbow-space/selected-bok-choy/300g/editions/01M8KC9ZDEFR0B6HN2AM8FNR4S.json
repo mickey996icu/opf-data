@@ -1,0 +1,132 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:rainbow-space/selected-bok-choy/300g",
+  "edition_id": "01M8KC9ZDEFR0B6HN2AM8FNR4S",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "300",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬果）豁免强制标示营养成分表"
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "小白菜"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "精选小白菜"
+      }
+    ],
+    "brand": "天虹",
+    "net_content_label": "300g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "小白菜"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "江西省赣州市",
+      "raw_text": "江西省赣州市"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "广东永锋农产品发展有限公司",
+        "address": "广州市白云区钟落潭镇龙塘村东成东街12号101厂"
+      }
+    ],
+    "lot_code_rule": "店内条码:2010404060663",
+    "in_store_barcodes": [
+      {
+        "retailer": "天虹",
+        "code": "2010404060663"
+      }
+    ],
+    "storage_text": "常温,冷藏更佳"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "f3270d32c0c07541acdf18ae03c382b48e8ba2aec31d6844009cb2aa624c39d5",
+      "media_ref": "opf-media://sha256/f3270d32c0c07541acdf18ae03c382b48e8ba2aec31d6844009cb2aa624c39d5",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0527-xiaobaicai-300g",
+      "evidence_id": "sha256:f3270d32c0c07541acdf18ae03c382b48e8ba2aec31d6844009cb2aa624c39d5"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "199c2eaf2317ec5788d9d754dc0bf8617d84d4d3762ebd696e41a4f05e13a884",
+      "media_ref": "opf-media://sha256/199c2eaf2317ec5788d9d754dc0bf8617d84d4d3762ebd696e41a4f05e13a884",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0527-xiaobaicai-300g",
+      "evidence_id": "sha256:199c2eaf2317ec5788d9d754dc0bf8617d84d4d3762ebd696e41a4f05e13a884"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T10:06:13Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:f3270d32c0c07541acdf18ae03c382b48e8ba2aec31d6844009cb2aa624c39d5",
+        "sha256:199c2eaf2317ec5788d9d754dc0bf8617d84d4d3762ebd696e41a4f05e13a884"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬果）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:d38f8905e25b702758723f2e724384a9486defe45aaeccd6452311ea7ef0dab7",
+  "label_fingerprint": "sha256:2528a7a72d724143942e87bb5cc6b89146c7427c26353c2afba69848092d3278"
+}

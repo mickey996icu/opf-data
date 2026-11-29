@@ -1,0 +1,163 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06926208801598",
+  "edition_id": "01M8KB408Z73ADTEB5T1N9X04N",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "900",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 鲜鸡蛋（单一未加工初级农产品）豁免强制标示营养成分表"
+    },
+    "allergens_declared": {
+      "contains": [
+        "eggs"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "鸡蛋",
+            "allergens": [
+              "eggs"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "壹号粗粮蛋"
+      }
+    ],
+    "brand": "壹号食品",
+    "net_content_label": "900g(20枚装)",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "鸡蛋"
+      }
+    ],
+    "allergens_raw_text": "鸡蛋",
+    "origin": {
+      "country": "CN",
+      "region": "广东省广州市从化区/江苏省南通市海安市/湖北省孝感市安陆市/山东省德州市临邑县",
+      "raw_text": "具体被委托方见生产日期末端字母"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "广东壹号食品股份有限公司",
+        "address": "湛江经济技术开发区人民大道中71号欢乐家大厦21层02-03、07-12单元",
+        "license": "JY14408010031587"
+      },
+      {
+        "role": "manufacturer",
+        "name": "广东壹号食品股份有限公司从化分公司",
+        "address": "广州市从化区鳌头镇城鳌大道东路770号",
+        "plant_code": "A"
+      },
+      {
+        "role": "manufacturer",
+        "name": "南通壹号食品有限公司海安分公司",
+        "address": "江苏省海安市孙庄街道通学桥村达尔文路24组209号",
+        "plant_code": "B"
+      },
+      {
+        "role": "manufacturer",
+        "name": "云梦壹号食品有限公司安陆分公司",
+        "address": "湖北省安陆市南城街道办事处万石路88号2栋、4栋",
+        "plant_code": "C"
+      },
+      {
+        "role": "manufacturer",
+        "name": "德州壹号食品有限公司",
+        "address": "山东省德州市临邑县德平镇花王村南",
+        "plant_code": "D"
+      }
+    ],
+    "product_standard": [
+      "GB 2749"
+    ],
+    "lot_code_rule": "具体被委托方见生产日期末端字母(A/B/C/D)",
+    "shelf_life": {
+      "value": "30",
+      "unit": "day"
+    },
+    "storage_text": "存放在阴凉、干燥、清洁卫生、无异味、无有毒有害物品处,4℃-7℃冷藏效果更佳",
+    "usage_text": "蒸、煮、煎、炒皆可,以煮为佳",
+    "claims_text": [
+      "精选粗粮喂养",
+      "多道清洁工序",
+      "入口蛋香浓郁"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "1d4adbe647977b6159cb54e758006ae05712aebdce611f5e6ab849a91c5cfb10",
+      "media_ref": "opf-media://sha256/1d4adbe647977b6159cb54e758006ae05712aebdce611f5e6ab849a91c5cfb10",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-yihao-cuxiangdan-900g",
+      "evidence_id": "sha256:1d4adbe647977b6159cb54e758006ae05712aebdce611f5e6ab849a91c5cfb10"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T09:45:29Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:1d4adbe647977b6159cb54e758006ae05712aebdce611f5e6ab849a91c5cfb10"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "eggs"
+      ],
+      "declared_contains": [
+        "eggs"
+      ],
+      "inferred_from_ingredients": [
+        "eggs"
+      ],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 鲜鸡蛋（单一未加工初级农产品）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:efde05a4ec7df964d1d61cebb759659e440c4fd46a767c4b3febfd3c2e141f41",
+  "label_fingerprint": "sha256:88f48740d5fbd06e464a43b11a8ca131e8676e7bd0f0c6877250287a2d9899ab"
+}

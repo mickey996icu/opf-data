@@ -1,0 +1,132 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:rainbow-space/angled-luffa/600g",
+  "edition_id": "01M8KCA0W5B06MSREEP728SHB7",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "600",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬果）豁免强制标示营养成分表"
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "八角丝瓜"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "八角丝瓜"
+      }
+    ],
+    "brand": "天虹",
+    "net_content_label": "600g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "八角丝瓜"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "广东省韶关市翁源县",
+      "raw_text": "广东省韶关市翁源县"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "深圳市茂雄万家农副产品有限公司",
+        "address": "深圳市龙岗区平湖街道白泥坑社区良白路26号"
+      }
+    ],
+    "lot_code_rule": "店内条码:2010404061636",
+    "in_store_barcodes": [
+      {
+        "retailer": "天虹",
+        "code": "2010404061636"
+      }
+    ],
+    "storage_text": "常温,冷藏更佳"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "069f2f5f782085a14df2b67159b99853c65c6d135ea9f06ac4a931b9d81f19da",
+      "media_ref": "opf-media://sha256/069f2f5f782085a14df2b67159b99853c65c6d135ea9f06ac4a931b9d81f19da",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0535-bajiaosigua-600g",
+      "evidence_id": "sha256:069f2f5f782085a14df2b67159b99853c65c6d135ea9f06ac4a931b9d81f19da"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "a3e950d0ea379819000f5aad752a1e340f03dab255d6342355a9748fdbcce8fd",
+      "media_ref": "opf-media://sha256/a3e950d0ea379819000f5aad752a1e340f03dab255d6342355a9748fdbcce8fd",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-0535-bajiaosigua-600g",
+      "evidence_id": "sha256:a3e950d0ea379819000f5aad752a1e340f03dab255d6342355a9748fdbcce8fd"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T10:06:15Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:069f2f5f782085a14df2b67159b99853c65c6d135ea9f06ac4a931b9d81f19da",
+        "sha256:a3e950d0ea379819000f5aad752a1e340f03dab255d6342355a9748fdbcce8fd"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬果）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:033e75bf76b8fd0d08dfda0bd294e867bfb2709dd71f47684e1d3c26345ae1a8",
+  "label_fingerprint": "sha256:3e401b80071d6d363ca1a57b7fe4b5b4a9d1ab6a68485e7f68ffb6367009bf6b"
+}

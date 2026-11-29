@@ -1,0 +1,313 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:04902720162562",
+  "edition_id": "01M8KB3YEYYHAVRK5HNTTR79B1",
+  "rev": 1,
+  "track": "JP/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "JP/CAA-2015",
+    "net_content": [
+      {
+        "value": "140",
+        "unit": "ml"
+      }
+    ],
+    "serving_size": {
+      "value": "140",
+      "unit": "ml"
+    },
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "203",
+          "unit": "kcal"
+        },
+        {
+          "nutrient": "protein",
+          "value": "3.4",
+          "unit": "g"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "9.6",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_total",
+          "value": "25.8",
+          "unit": "g"
+        },
+        {
+          "nutrient": "salt_equivalent",
+          "value": "0.09",
+          "unit": "g"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "eggs",
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "ja",
+        "nodes": [
+          {
+            "name": "乳製品",
+            "qualifier": "国内製造、ニュージーランド製造",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "水あめ"
+          },
+          {
+            "name": "砂糖"
+          },
+          {
+            "name": "植物油脂"
+          },
+          {
+            "name": "加糖卵黄",
+            "allergens": [
+              "eggs"
+            ],
+            "children": [
+              {
+                "name": "卵黄",
+                "allergens": [
+                  "eggs"
+                ]
+              },
+              {
+                "name": "砂糖"
+              }
+            ]
+          },
+          {
+            "name": "ジャスミン茶粉末"
+          },
+          {
+            "name": "ジャスミン茶エキス"
+          },
+          {
+            "name": "香料",
+            "qualifier": "一部に卵・乳成分を含む",
+            "is_additive": true,
+            "allergens": [
+              "eggs",
+              "milk"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "ja",
+        "text": "MOW (モウ) 華やぐジャスミンミルクティー"
+      }
+    ],
+    "brand": "森永乳業",
+    "declared_category": "アイスミルク",
+    "net_content_label": "140ml",
+    "serving_size_label": "1カップ(140ml)当たり",
+    "ingredients_text": [
+      {
+        "lang": "ja",
+        "text": "乳製品(国内製造、ニュージーランド製造)、水あめ、砂糖、植物油脂、加糖卵黄(卵黄、砂糖)、ジャスミン茶粉末、ジャスミン茶エキス／香料(一部に卵・乳成分を含む)"
+      }
+    ],
+    "allergens_raw_text": "卵・乳成分",
+    "origin": {
+      "country": "JP",
+      "region": "静岡県駿東郡長泉町納米里18",
+      "raw_text": "静岡県駿東郡長泉町納米里18"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "森永乳業株式会社",
+        "address": "東京都港区東新橋1-5-2"
+      },
+      {
+        "role": "manufacturer",
+        "name": "富士森永乳業株式会社",
+        "address": "静岡県駿東郡長泉町納米里18"
+      }
+    ],
+    "storage_text": "要冷凍(-18℃以下)",
+    "claims_text": [
+      "無脂乳固形分 7.0% 乳脂肪分 3.0% 植物性脂肪分 5.0% 卵脂肪分 0.3%",
+      "この表示値は、目安です。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "35c7b3f2c18a6b636b33ed06015afde02a90e0954613453b249486f7361a45e4",
+      "media_ref": "opf-media://sha256/35c7b3f2c18a6b636b33ed06015afde02a90e0954613453b249486f7361a45e4",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "specimen_id": "sp-mow-jasmine-140ml-jp",
+      "evidence_id": "sha256:35c7b3f2c18a6b636b33ed06015afde02a90e0954613453b249486f7361a45e4"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "db9191b4f3f9e951ed7f5e7455a38c538587f7a5c4304950bd45b54682197b62",
+      "media_ref": "opf-media://sha256/db9191b4f3f9e951ed7f5e7455a38c538587f7a5c4304950bd45b54682197b62",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "specimen_id": "sp-mow-jasmine-140ml-jp",
+      "evidence_id": "sha256:db9191b4f3f9e951ed7f5e7455a38c538587f7a5c4304950bd45b54682197b62"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T09:45:27Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:35c7b3f2c18a6b636b33ed06015afde02a90e0954613453b249486f7361a45e4",
+        "sha256:db9191b4f3f9e951ed7f5e7455a38c538587f7a5c4304950bd45b54682197b62"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kcal": {
+        "value": "145",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "protein": {
+        "value": "2.4",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "fat_total": {
+        "value": "6.9",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "carbs_total": {
+        "value": "18.4",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.06",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "energy_kj": {
+        "value": "606.7",
+        "unit": "kJ",
+        "basis": "derived"
+      },
+      "sodium": {
+        "value": "23.6",
+        "unit": "mg",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "eggs",
+        "milk"
+      ],
+      "declared_contains": [
+        "eggs",
+        "milk"
+      ],
+      "inferred_from_ingredients": [
+        "eggs",
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "140",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kcal": {
+          "value": "203",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "3.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "9.7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_total": {
+          "value": "25.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.08",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "energy_kj": {
+          "value": "849.4",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "33",
+          "unit": "mg",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "DERIVED_FROM_SERVING_BASIS",
+      "field": "nutrition_declared.basis",
+      "detail": "Normalized to 100ml from declared basis 1 serving (140ml)"
+    },
+    {
+      "code": "SODIUM_DERIVED_FROM_SALT",
+      "field": "sodium",
+      "detail": "Derived from salt_equivalent using ratio 2.54"
+    },
+    {
+      "code": "CARBS_TOTAL_INCLUDES_FIBER",
+      "field": "carbs_total",
+      "detail": "JP/CAA-2015 declares total carbohydrates including dietary fiber"
+    }
+  ],
+  "core_fingerprint": "sha256:814852022c61c6918a5126d66a4ba6e0f5670bd5798e24b4da24a80b915bad2c",
+  "label_fingerprint": "sha256:0f3b4bba6b0f0eb0592ea0133021acd12d8d349cd6427b3e70d85f19f145e645"
+}

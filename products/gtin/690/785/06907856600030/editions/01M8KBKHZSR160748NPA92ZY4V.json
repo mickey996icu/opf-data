@@ -1,0 +1,212 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06907856600030",
+  "edition_id": "01M8KBKHZSR160748NPA92ZY4V",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "560",
+          "unit": "kJ",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "protein",
+          "value": "23.5",
+          "unit": "g",
+          "nrv_pct": "39"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "2",
+          "unit": "g",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "5.1",
+          "unit": "g",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "985",
+          "unit": "mg",
+          "nrv_pct": "49"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "牛肉",
+            "allergens": [
+              "beef"
+            ]
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "食品添加剂",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "亚硝酸钠",
+                "ins": "250",
+                "is_additive": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "平遥牛肉(原味)"
+      }
+    ],
+    "brand": "冠云",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "牛肉、食用盐、食品添加剂(亚硝酸钠)"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "山西省晋中市平遥县",
+      "raw_text": "山西省 晋中市 平遥县"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "山西省平遥牛肉集团有限公司",
+        "address": "山西省晋中市平遥县中都路23号",
+        "license": "SC10914072800120"
+      }
+    ],
+    "product_standard": [
+      "GB/T 19694"
+    ],
+    "quality_grade": "一等品",
+    "shelf_life": {
+      "value": "12",
+      "unit": "month"
+    },
+    "storage_text": "避免阳光直射或高温、潮湿、挤压。",
+    "usage_text": "开袋即食(冷藏后食用风味更佳)",
+    "claims_text": [
+      "中华人民共和国地理标志保护产品",
+      "本产品不得开袋销售",
+      "郑重提示: 若发现漏气胀袋,禁止食用。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "49f60db55780f4bdbed85bfc7037df483f3f4b2af99229f2b5a0b1527d9cff01",
+      "media_ref": "opf-media://sha256/49f60db55780f4bdbed85bfc7037df483f3f4b2af99229f2b5a0b1527d9cff01",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "specimen_id": "sp-guanyun-pingyao-beef-original",
+      "evidence_id": "sha256:49f60db55780f4bdbed85bfc7037df483f3f4b2af99229f2b5a0b1527d9cff01"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T09:53:59Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:49f60db55780f4bdbed85bfc7037df483f3f4b2af99229f2b5a0b1527d9cff01"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "560",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "23.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "5.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "985",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "133.8",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "2.46",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "250"
+    ],
+    "allergens": {
+      "contains": [
+        "beef"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "beef"
+      ],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:f611e948e0d5aefae2a85acdf1458e8786f16bc177cf6aed2099e9022bb86431",
+  "label_fingerprint": "sha256:88c6cb3cdd6694f688cbb8c886236186e42a4f2cb77e7a7594fc2e84d98bcc24"
+}

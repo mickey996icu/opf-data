@@ -1,0 +1,300 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06942536566275",
+  "edition_id": "01M8KB3ZS2VZTX00H62ZD97T78",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "500",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "73",
+          "unit": "kJ",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0.9",
+          "unit": "g",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "3.4",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "839",
+          "unit": "mg",
+          "nrv_pct": "42"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "白菜"
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "食品添加剂",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "苯甲酸钠",
+                "ins": "211",
+                "is_additive": true
+              },
+              {
+                "name": "D-异抗坏血酸钠",
+                "ins": "316",
+                "is_additive": true
+              },
+              {
+                "name": "低亚硫酸钠",
+                "is_additive": true
+              },
+              {
+                "name": "柠檬酸",
+                "ins": "330",
+                "is_additive": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "酸菜"
+      }
+    ],
+    "brand": "天口味",
+    "declared_category": "酱腌菜(盐渍菜)",
+    "net_content_label": "500克（固形物：不低于400克）",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "白菜、水、食用盐、食品添加剂(苯甲酸钠、D-异抗坏血酸钠、低亚硫酸钠、柠檬酸)"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "浙江省杭州市",
+      "raw_text": "浙江省杭州市"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "天虹数科商业股份有限公司"
+      },
+      {
+        "role": "distributor",
+        "name": "天虹数科商业股份有限公司",
+        "address": "深圳市南山区中心路(深圳湾段)3019号天虹大厦9-14楼17-20楼"
+      },
+      {
+        "role": "manufacturer",
+        "name": "杭州富阳大自然食品有限公司",
+        "address": "浙江省杭州市富阳区新登镇昌东村",
+        "license": "SC10933011109067"
+      }
+    ],
+    "product_standard": [
+      "GB 2714"
+    ],
+    "shelf_life": {
+      "value": "12",
+      "unit": "month"
+    },
+    "storage_text": "常温存放、低温保鲜最佳,切勿冷冻",
+    "usage_text": "本品适用于各种烹饪、以煨汤、炒肉、做馅、涮火锅为佳。",
+    "claims_text": [
+      "固形物: 不低于400克",
+      "温馨提示: 如发现胀袋、漏气请勿食用,请到当地经销商处退货调换。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "9fbabf7c26725eb83ec71a24b6b13c4127af3e8d0a7e3908b06dc64778fc388b",
+      "media_ref": "opf-media://sha256/9fbabf7c26725eb83ec71a24b6b13c4127af3e8d0a7e3908b06dc64778fc388b",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "specimen_id": "sp-rainbow-suancai-500g",
+      "evidence_id": "sha256:9fbabf7c26725eb83ec71a24b6b13c4127af3e8d0a7e3908b06dc64778fc388b"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "ec5163f3e3171f412727ea5803395afe89d85e00d753010388e7f2a4d2f5397b",
+      "media_ref": "opf-media://sha256/ec5163f3e3171f412727ea5803395afe89d85e00d753010388e7f2a4d2f5397b",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "specimen_id": "sp-rainbow-suancai-500g",
+      "evidence_id": "sha256:ec5163f3e3171f412727ea5803395afe89d85e00d753010388e7f2a4d2f5397b"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T09:45:29Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:9fbabf7c26725eb83ec71a24b6b13c4127af3e8d0a7e3908b06dc64778fc388b",
+        "sha256:ec5163f3e3171f412727ea5803395afe89d85e00d753010388e7f2a4d2f5397b"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "73",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "0.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "3.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "839",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "17.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "2.1",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "211",
+      "316",
+      "330"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "500",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "365",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "4.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "17",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "4195",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "87",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "10.5",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:520998efadeab27dc8f2ec08e2d8f9a2a5b00920eea80d5c90232979e36e151f",
+  "label_fingerprint": "sha256:3dff20510e0f4657495cbfa2753b60d98c746183d3db149e62695df3bbd86198"
+}

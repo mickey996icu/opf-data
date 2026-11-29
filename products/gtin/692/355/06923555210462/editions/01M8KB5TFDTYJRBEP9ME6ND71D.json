@@ -1,0 +1,332 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06923555210462",
+  "edition_id": "01M8KB5TFDTYJRBEP9ME6ND71D",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "1",
+        "unit": "l"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "173",
+          "unit": "kJ",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "10.2",
+          "unit": "g",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "8.9",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "11",
+          "unit": "mg",
+          "nrv_pct": "1"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "苹果浓缩汁"
+          }
+        ]
+      }
+    ],
+    "special_indicators": [
+      {
+        "name": "苹果汁含量",
+        "value": "100",
+        "unit": "%"
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "汇源 100%苹果汁"
+      }
+    ],
+    "brand": "汇源",
+    "declared_category": "复原果汁",
+    "net_content_label": "1L",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、苹果浓缩汁"
+      }
+    ],
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "北京汇源食品饮料有限公司",
+        "address": "北京市顺义区北小营镇"
+      },
+      {
+        "role": "manufacturer",
+        "name": "滁州华冠饮料有限公司",
+        "address": "安徽省滁州市徽州北路199号",
+        "plant_code": "CZ",
+        "license": "SC10634110105035"
+      },
+      {
+        "role": "manufacturer",
+        "name": "华洋饮品(遂平)有限公司",
+        "address": "河南省驻马店市遂平县北环路与经六路交叉口东南角6号",
+        "plant_code": "ZM",
+        "license": "SC10641172811095"
+      }
+    ],
+    "product_standard": [
+      "GB/T 31121"
+    ],
+    "lot_code_rule": "生产地见生产日期前端工厂代码(CZ/ZM)",
+    "shelf_life": {
+      "value": "12",
+      "unit": "month"
+    },
+    "storage_text": "常温贮存于干燥处,避免阳光直射。",
+    "usage_text": "饮用须知:沉淀为果肉成分,饮用前请摇匀,冷藏口味更佳。包装密封被破坏会引起微生物污染,敬请轻拿轻放,开启后请在5℃以下冷藏,并在12小时内饮用完;如发现胀包或渗漏,请勿打开饮用。",
+    "claims_text": [
+      "苹果汁含量:100%",
+      "1L≈7个苹果(★1个苹果的质量约等于190g)"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "51f05ec7e87c5b90ef4588331cd9f1f79208eb218565308e536411575cc6cd7d",
+      "media_ref": "opf-media://sha256/51f05ec7e87c5b90ef4588331cd9f1f79208eb218565308e536411575cc6cd7d",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "specimen_id": "sp-huiyuan-apple-juice-1l",
+      "evidence_id": "sha256:51f05ec7e87c5b90ef4588331cd9f1f79208eb218565308e536411575cc6cd7d"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "54b7f04e17e5f70be9340ee88f573190adf498cf59b2f1d50ab4b2a4eddf6b89",
+      "media_ref": "opf-media://sha256/54b7f04e17e5f70be9340ee88f573190adf498cf59b2f1d50ab4b2a4eddf6b89",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "specimen_id": "sp-huiyuan-apple-juice-1l",
+      "evidence_id": "sha256:54b7f04e17e5f70be9340ee88f573190adf498cf59b2f1d50ab4b2a4eddf6b89"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "9d638a5fced3b26ebdd825cfccb1519c411eff731ea3239422f3652cfd211a1e",
+      "media_ref": "opf-media://sha256/9d638a5fced3b26ebdd825cfccb1519c411eff731ea3239422f3652cfd211a1e",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "specimen_id": "sp-huiyuan-apple-juice-1l",
+      "evidence_id": "sha256:9d638a5fced3b26ebdd825cfccb1519c411eff731ea3239422f3652cfd211a1e"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T09:46:29Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:51f05ec7e87c5b90ef4588331cd9f1f79208eb218565308e536411575cc6cd7d",
+        "sha256:54b7f04e17e5f70be9340ee88f573190adf498cf59b2f1d50ab4b2a4eddf6b89",
+        "sha256:9d638a5fced3b26ebdd825cfccb1519c411eff731ea3239422f3652cfd211a1e"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "value": "173",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "10.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "8.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "11",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "41.3",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.03",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "1",
+        "unit": "l"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "1730",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "102",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "89",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "110",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "413",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.3",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_saturated",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:ae90ee9628ced0d2a614dd001fc569e32f2ed24789f9a34a6344e073049b523f",
+  "label_fingerprint": "sha256:e57b1cb9ca2998fe800a772234910056559a7f9654f565640937a941ae32835a"
+}

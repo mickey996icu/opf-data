@@ -1,0 +1,112 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06942536547342",
+  "edition_id": "01M8KB5RXNTMJ1QG8BF375PB18",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "600",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表"
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "娃娃菜"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "高原娃娃菜"
+      }
+    ],
+    "brand": "天口味",
+    "net_content_label": "600g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "娃娃菜"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "云南省曲靖市麒麟区",
+      "raw_text": "云南省曲靖市麒麟区"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "深圳市茂雄万家农副产品有限公司",
+        "address": "深圳市龙岗区平湖街道白泥坑社区良白路26号"
+      }
+    ],
+    "storage_text": "常温,冷藏更佳"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "62e4c0492875cca76a8b97435fdd4536e62e2b41d509419c5f1a9f531539a9c5",
+      "media_ref": "opf-media://sha256/62e4c0492875cca76a8b97435fdd4536e62e2b41d509419c5f1a9f531539a9c5",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-29",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-rainbow-wawacai-600g",
+      "evidence_id": "sha256:62e4c0492875cca76a8b97435fdd4536e62e2b41d509419c5f1a9f531539a9c5"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-29T09:46:27Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:62e4c0492875cca76a8b97435fdd4536e62e2b41d509419c5f1a9f531539a9c5"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:c116cbcd2a0f74f837465870e00642d297cf6d8c80e026fd49e0b170a7333b93",
+  "label_fingerprint": "sha256:937d0d0fbcbef6d82e21e4ba94d8a787f99a2d0b8dd48f907068fe977aa5e323"
+}
