@@ -1,0 +1,118 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:cp-zhengda/frost-dwarf-bok-choy/300g",
+  "edition_id": "01M8NVMR2KYSVS0TK07AW3V2EC",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "300",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表"
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "矮脚青"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "正大景瑞",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "霜打矮脚青"
+      }
+    ],
+    "net_content_label": "300g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "矮脚青"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "云南省德宏傣族景颇族自治州芒市",
+      "raw_text": "云南省德宏傣族景颇族自治州芒市"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "正大景瑞农业科技发展(上海)有限公司"
+      }
+    ],
+    "lot_code_rule": "店内条码:2400005827431",
+    "in_store_barcodes": [
+      {
+        "retailer": "沃尔玛",
+        "code": "2400005827431"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "0c80f4fc442973c90d450f19801812c4bdaae70f45852bff5d0dcf982a3d95f9",
+      "media_ref": "opf-media://sha256/0c80f4fc442973c90d450f19801812c4bdaae70f45852bff5d0dcf982a3d95f9",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-cp-frost-dwarf-bok-choy-300g",
+      "evidence_id": "sha256:0c80f4fc442973c90d450f19801812c4bdaae70f45852bff5d0dcf982a3d95f9"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T09:12:44Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:0c80f4fc442973c90d450f19801812c4bdaae70f45852bff5d0dcf982a3d95f9"
+      ],
+      "patch": [],
+      "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:af18b49658012ffb7b3d97b631d053e72fd8af01580022953488b92251183d8f",
+  "label_fingerprint": "sha256:d749fc83dba7f23d49b40232faace136c8c71c3b1bb0198a75c250b91fdb2353"
+}

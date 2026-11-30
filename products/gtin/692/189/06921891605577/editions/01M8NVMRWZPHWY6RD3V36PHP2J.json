@@ -1,0 +1,340 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06921891605577",
+  "edition_id": "01M8NVMRWZPHWY6RD3V36PHP2J",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "240",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "2320",
+          "unit": "kJ",
+          "nrv_pct": "28"
+        },
+        {
+          "nutrient": "protein",
+          "value": "29.4",
+          "unit": "g",
+          "nrv_pct": "49"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "40.5",
+          "unit": "g",
+          "nrv_pct": "68"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "4.7",
+          "unit": "g",
+          "nrv_pct": "24"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "13.5",
+          "unit": "g",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "1.7",
+          "unit": "g"
+        },
+        {
+          "nutrient": "dietary_fiber",
+          "value": "11.5",
+          "unit": "g",
+          "nrv_pct": "46"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "0",
+          "unit": "mg",
+          "nrv_pct": "0"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "葵花籽",
+            "qualifier": "≥99%"
+          },
+          {
+            "name": "食用盐"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "沃集鲜",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "原味瓜子"
+      }
+    ],
+    "declared_category": "熟制葵花籽",
+    "net_content_label": "240克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "葵花籽(≥99%)、食用盐"
+      }
+    ],
+    "allergens_raw_text": "本品含有葵花籽仁",
+    "origin": {
+      "country": "CN",
+      "region": "浙江省金华市",
+      "raw_text": "浙江省金华市"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
+        "role": "manufacturer",
+        "name": "金华口口福食品有限公司",
+        "address": "中国(浙江)自由贸易试验区金华市金东区孝顺镇朝晖西路239号",
+        "license": "SC11433070301494"
+      }
+    ],
+    "product_standard": [
+      "GB 19300"
+    ],
+    "shelf_life": {
+      "value": "240",
+      "unit": "day",
+      "label": "240天"
+    },
+    "storage_text": "请置于阴凉干燥处，密封保存",
+    "usage_text": "去壳即食",
+    "claims_text": [
+      "甄选内蒙古赤峰葵花籽",
+      "温馨提示:1.产品如因包装破损或贮存不当，导致霉变等质量问题，请勿食用，请到当地零售商或经销商处进行更换。 2.儿童请在家长监护下食用。 3.若包装内发现除氧剂，请勿食用。"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "MARKETSIDE",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "f04bf29dac615f4fffcd2f089fad165cd76938a3961b2e48b63710327ea73faa",
+      "media_ref": "opf-media://sha256/f04bf29dac615f4fffcd2f089fad165cd76938a3961b2e48b63710327ea73faa",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-ms-sunflower-seeds-240g",
+      "evidence_id": "sha256:f04bf29dac615f4fffcd2f089fad165cd76938a3961b2e48b63710327ea73faa"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "50a47a7a26d90b38f79c87d2f208333628bb8986ec21fe91adeae285523e1f34",
+      "media_ref": "opf-media://sha256/50a47a7a26d90b38f79c87d2f208333628bb8986ec21fe91adeae285523e1f34",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-ms-sunflower-seeds-240g",
+      "evidence_id": "sha256:50a47a7a26d90b38f79c87d2f208333628bb8986ec21fe91adeae285523e1f34"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "21d6a527c8582a26d6e761020fabde3d7047528254f10696a1268668fd658133",
+      "media_ref": "opf-media://sha256/21d6a527c8582a26d6e761020fabde3d7047528254f10696a1268668fd658133",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-ms-sunflower-seeds-240g",
+      "evidence_id": "sha256:21d6a527c8582a26d6e761020fabde3d7047528254f10696a1268668fd658133"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T09:12:45Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:f04bf29dac615f4fffcd2f089fad165cd76938a3961b2e48b63710327ea73faa",
+        "sha256:50a47a7a26d90b38f79c87d2f208333628bb8986ec21fe91adeae285523e1f34",
+        "sha256:21d6a527c8582a26d6e761020fabde3d7047528254f10696a1268668fd658133"
+      ],
+      "patch": [],
+      "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "2320",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "29.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "40.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "4.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "13.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "1.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "dietary_fiber": {
+        "value": "11.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "qualifier": "<",
+        "value": "5",
+        "unit": "mg",
+        "basis": "regulatory_upper_bound"
+      },
+      "energy_kcal": {
+        "value": "554.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.01",
+        "unit": "g",
+        "basis": "regulatory_upper_bound",
+        "qualifier": "<"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "240",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "5568",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "70.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "97.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "11.3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "32.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "4.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "dietary_fiber": {
+          "value": "27.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "12",
+          "unit": "mg",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "energy_kcal": {
+          "value": "1330.8",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.02",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sodium",
+      "detail": "Declared 0 mg under CN/GB28050-2025 zero-threshold rule implies <5 mg/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:62c2210d6e68d856f493e587e0eea4ec45add64355efd912084e6fb5ef9a6f05",
+  "label_fingerprint": "sha256:2da45ab385fffe6aeefbade6e4984ff513615283884a0abd3267aeddef8d7979"
+}

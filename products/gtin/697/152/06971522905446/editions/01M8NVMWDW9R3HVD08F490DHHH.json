@@ -1,0 +1,351 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06971522905446",
+  "edition_id": "01M8NVMWDW9R3HVD08F490DHHH",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "250",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1004",
+          "unit": "kJ",
+          "nrv_pct": "12"
+        },
+        {
+          "nutrient": "protein",
+          "value": "9.5",
+          "unit": "g",
+          "nrv_pct": "16"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "21.3",
+          "unit": "g",
+          "nrv_pct": "36"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "9.2",
+          "unit": "g",
+          "nrv_pct": "46"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "3.2",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "279",
+          "unit": "mg",
+          "nrv_pct": "14"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "黑猪后腿肉",
+            "qualifier": ">50%",
+            "allergens": [
+              "pork"
+            ]
+          },
+          {
+            "name": "辣椒",
+            "qualifier": ">40%"
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "大豆油",
+            "allergens": [
+              "soybeans"
+            ]
+          },
+          {
+            "name": "食用玉米淀粉"
+          },
+          {
+            "name": "薄盐生抽",
+            "qualifier": "酿造酱油",
+            "allergens": [
+              "gluten_cereals",
+              "soybeans"
+            ]
+          },
+          {
+            "name": "蚝油",
+            "allergens": [
+              "molluscs"
+            ]
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "味精",
+            "is_additive": true,
+            "ins": "621"
+          },
+          {
+            "name": "鸡鲜粉调味料",
+            "qualifier": "复合调味料"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "生姜"
+          },
+          {
+            "name": "洋葱"
+          },
+          {
+            "name": "大葱"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "联众",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "黑猪肉酿青椒(方便菜肴)"
+      }
+    ],
+    "declared_category": "冷藏方便菜肴(非即食)",
+    "net_content_label": "250g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "黑猪后腿肉(>50%)、辣椒(>40%)、水、大豆油、食用玉米淀粉、薄盐生抽(酿造酱油)、蚝油、食用盐、味精、鸡鲜粉调味料(复合调味料)、白砂糖、生姜、洋葱、大葱"
+      }
+    ],
+    "allergens_raw_text": "本产品含有大豆及其制品、麸质的谷物及其制品。",
+    "origin": {
+      "country": "CN",
+      "region": "广东省深圳市",
+      "raw_text": "广东省深圳市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "深圳市联众食品有限公司",
+        "address": "深圳市宝安区石岩街道水田社区长城路石岩食品站厂房1号201"
+      },
+      {
+        "role": "manufacturer",
+        "name": "深圳市红井和食品有限公司",
+        "address": "广东省深圳市宝安区石岩街道水田社区长城路石岩食品站厂房1号A栋201、B栋",
+        "license": "SC10344030608191"
+      }
+    ],
+    "product_standard": [
+      "QB/T 5471"
+    ],
+    "storage_text": "0~4℃冷藏保存",
+    "usage_text": "推荐食用方法:锅内放油,酿菜肉馅面朝下,小火煎至表面微黄,根据个人口味加入芡汁,中小火收汁,焖至汤汁浓稠即可出锅。"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "8946f79e01bed7f348a0115640386730fbdf281d6611d6c76942c40b2ed9392e",
+      "media_ref": "opf-media://sha256/8946f79e01bed7f348a0115640386730fbdf281d6611d6c76942c40b2ed9392e",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-lianzhong-stuffed-green-pepper-250g",
+      "evidence_id": "sha256:8946f79e01bed7f348a0115640386730fbdf281d6611d6c76942c40b2ed9392e"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T09:12:48Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:8946f79e01bed7f348a0115640386730fbdf281d6611d6c76942c40b2ed9392e"
+      ],
+      "patch": [],
+      "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1004",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "9.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "21.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "9.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "3.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "279",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "240",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.7",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "621"
+    ],
+    "allergens": {
+      "contains": [
+        "gluten_cereals",
+        "molluscs",
+        "pork",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "gluten_cereals",
+        "molluscs",
+        "pork",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "250",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "2510",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "23.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "53.3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "23",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "1.25",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "697.5",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "600",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "1.75",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:9483bde4d9bec24c811314a4548ec46173374c45274ccf4d18c5d916b6ec51e3",
+  "label_fingerprint": "sha256:eeede912e7832df81aad402354f1ab40263bfc02cbc1db81f28bae0a98680bcd"
+}

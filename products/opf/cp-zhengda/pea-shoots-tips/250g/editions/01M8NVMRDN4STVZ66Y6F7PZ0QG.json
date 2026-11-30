@@ -1,0 +1,136 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:cp-zhengda/pea-shoots-tips/250g",
+  "edition_id": "01M8NVMRDN4STVZ66Y6F7PZ0QG",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "250",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表"
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "豌豆尖嫩尖"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "正大景瑞",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "苗苗菜 豌豆尖嫩尖"
+      }
+    ],
+    "net_content_label": "250g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "豌豆尖嫩尖"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "云南省红河哈尼族彝族自治州泸西县",
+      "raw_text": "云南省红河哈尼族彝族自治州泸西县"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "正大景瑞农业科技发展(上海)有限公司"
+      }
+    ],
+    "lot_code_rule": "店内条码:2400005740815",
+    "usage_text": "•清炒 •白灼 •涮锅",
+    "claims_text": [
+      "不要粗枝烂叶，只要脆嫩部位",
+      "普通蔬菜生长周期30-60天，苗苗菜是生长15-30天的幼苗嫩叶"
+    ],
+    "in_store_barcodes": [
+      {
+        "retailer": "沃尔玛",
+        "code": "2400005740815"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "b8821881ca46b41ad0132a45dfe43bf18144f845ab330db03e6132b4809fbd29",
+      "media_ref": "opf-media://sha256/b8821881ca46b41ad0132a45dfe43bf18144f845ab330db03e6132b4809fbd29",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-cp-pea-shoots-tips-250g",
+      "evidence_id": "sha256:b8821881ca46b41ad0132a45dfe43bf18144f845ab330db03e6132b4809fbd29"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "7c0cecb0455311ddcceee198bbf0f9904cdfb0511a316ed678d655b81c3ea87f",
+      "media_ref": "opf-media://sha256/7c0cecb0455311ddcceee198bbf0f9904cdfb0511a316ed678d655b81c3ea87f",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-cp-pea-shoots-tips-250g",
+      "evidence_id": "sha256:7c0cecb0455311ddcceee198bbf0f9904cdfb0511a316ed678d655b81c3ea87f"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T09:12:44Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:b8821881ca46b41ad0132a45dfe43bf18144f845ab330db03e6132b4809fbd29",
+        "sha256:7c0cecb0455311ddcceee198bbf0f9904cdfb0511a316ed678d655b81c3ea87f"
+      ],
+      "patch": [],
+      "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:bdc160dac6ded98e300ae0505b2c9d81c8cf9e09c49512fe2b008ae1cadac09c",
+  "label_fingerprint": "sha256:766630c6cabfd6e9dd844e52e2f6197bb0ff1341c39bf95baf97b4b9b56da41d"
+}

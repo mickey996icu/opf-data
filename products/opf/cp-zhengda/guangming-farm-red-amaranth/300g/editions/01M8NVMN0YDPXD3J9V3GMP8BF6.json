@@ -1,0 +1,118 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:cp-zhengda/guangming-farm-red-amaranth/300g",
+  "edition_id": "01M8NVMN0YDPXD3J9V3GMP8BF6",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "300",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表"
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "红苋菜"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "正大景瑞",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "光明农场-红苋菜"
+      }
+    ],
+    "net_content_label": "300g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "红苋菜"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "广东省深圳市光明区",
+      "raw_text": "广东省深圳市光明区"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "正大景瑞农业科技发展(上海)有限公司"
+      }
+    ],
+    "lot_code_rule": "店内条码:2400005729698",
+    "in_store_barcodes": [
+      {
+        "retailer": "沃尔玛",
+        "code": "2400005729698"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "17aad9cb11fd77cbd3be21bd6af4566baf5f610949f97e1d796cd366c5532ffb",
+      "media_ref": "opf-media://sha256/17aad9cb11fd77cbd3be21bd6af4566baf5f610949f97e1d796cd366c5532ffb",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-cp-gm-red-amaranth-300g",
+      "evidence_id": "sha256:17aad9cb11fd77cbd3be21bd6af4566baf5f610949f97e1d796cd366c5532ffb"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T09:12:41Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:17aad9cb11fd77cbd3be21bd6af4566baf5f610949f97e1d796cd366c5532ffb"
+      ],
+      "patch": [],
+      "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:5e05ffeadf78d2dc8807180da1ca78833d2cc5a319b4bb90dd3b1c50959ebaf7",
+  "label_fingerprint": "sha256:692aa041cd713e6e624835feb85fa97341c9c5e3c77975dc161432b0ebe60963"
+}

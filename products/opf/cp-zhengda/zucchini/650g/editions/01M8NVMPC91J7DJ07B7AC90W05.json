@@ -1,0 +1,118 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:cp-zhengda/zucchini/650g",
+  "edition_id": "01M8NVMPC91J7DJ07B7AC90W05",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "650",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表"
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "西葫芦"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "正大景瑞",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "西葫芦"
+      }
+    ],
+    "net_content_label": "650g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "西葫芦"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "山东省潍坊市寿光市",
+      "raw_text": "山东省潍坊市寿光市"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "正大景瑞农业科技发展(上海)有限公司"
+      }
+    ],
+    "lot_code_rule": "店内条码:2400005250024",
+    "in_store_barcodes": [
+      {
+        "retailer": "沃尔玛",
+        "code": "2400005250024"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "76197df4d496ebf85872673aee957a4e22c3f498c601da3f15635e60ef0a6473",
+      "media_ref": "opf-media://sha256/76197df4d496ebf85872673aee957a4e22c3f498c601da3f15635e60ef0a6473",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-cp-zucchini-650g",
+      "evidence_id": "sha256:76197df4d496ebf85872673aee957a4e22c3f498c601da3f15635e60ef0a6473"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T09:12:42Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:76197df4d496ebf85872673aee957a4e22c3f498c601da3f15635e60ef0a6473"
+      ],
+      "patch": [],
+      "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:616c4080ec7073d56af624e2f0ca0f4a05e7ac1b24624cba0d1e0c1e79a7823e",
+  "label_fingerprint": "sha256:104cf5ec21426d643eaa60a5c5777606960f6417fa57fbc1af7f743b9d82a888"
+}
