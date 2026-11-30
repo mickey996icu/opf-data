@@ -1,0 +1,126 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:walmart-marketside/organic-milk-cabbage/250g",
+  "edition_id": "01M8NVMQGHSG9MZ00GVMGCX892",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "250",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表"
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "有机奶白菜"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "沃集鲜",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "MS有机奶白菜"
+      }
+    ],
+    "net_content_label": "250g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "有机奶白菜"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "广东省广州市从化区",
+      "raw_text": "广东省广州市从化区"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "广州东升农场有限公司",
+        "address": "广州市南沙区大岗镇庙贝村"
+      },
+      {
+        "role": "distributor",
+        "name": "沃尔玛购物广场"
+      }
+    ],
+    "lot_code_rule": "店内条码:2400005838543",
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "MARKETSIDE",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "28c2a3667d386f3b8d5706e03fcd57b62e50bd1dd879a43b5dba292e41af5262",
+      "media_ref": "opf-media://sha256/28c2a3667d386f3b8d5706e03fcd57b62e50bd1dd879a43b5dba292e41af5262",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-ms-organic-milk-cabbage-250g",
+      "evidence_id": "sha256:28c2a3667d386f3b8d5706e03fcd57b62e50bd1dd879a43b5dba292e41af5262"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T09:12:43Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:28c2a3667d386f3b8d5706e03fcd57b62e50bd1dd879a43b5dba292e41af5262"
+      ],
+      "patch": [],
+      "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:1e57f8540aea0f117deac6f36c5b80d36e1b3e656e5eeab9b815445bca50c8fa",
+  "label_fingerprint": "sha256:d90481c4fea2427d3aa3cfc347c5841cd8fb9d8babbf0d5e7b713faf1e65b953"
+}

@@ -1,0 +1,112 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:cp-zhengda/guangming-farm-hangzhou-cabbage/200g",
+  "edition_id": "01M8NVMNK1A8VCBJPC8Q3F26X1",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "200",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表"
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "杭白菜"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "正大景瑞",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "光明农场-杭白菜"
+      }
+    ],
+    "net_content_label": "200g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "杭白菜"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "广东省深圳市光明区",
+      "raw_text": "广东省深圳市光明区"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "正大景瑞农业科技发展(上海)有限公司"
+      }
+    ],
+    "lot_code_rule": "店内条码:2400005803619"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "d367e89c7e898bcc2f281902d5f4c8bfa6c3f6b5e25870a294e6a623b162cdfb",
+      "media_ref": "opf-media://sha256/d367e89c7e898bcc2f281902d5f4c8bfa6c3f6b5e25870a294e6a623b162cdfb",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-cp-gm-hangzhou-cabbage-200g",
+      "evidence_id": "sha256:d367e89c7e898bcc2f281902d5f4c8bfa6c3f6b5e25870a294e6a623b162cdfb"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T09:12:41Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:d367e89c7e898bcc2f281902d5f4c8bfa6c3f6b5e25870a294e6a623b162cdfb"
+      ],
+      "patch": [],
+      "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:4dc61e0e867aa73c76532a4dc56900fcaaa0dd2288f5d2574c9d76530d9f6cc4",
+  "label_fingerprint": "sha256:cc5562d59ff68e1dde1be67d1b7e619d8fbad58973a2698494ca35f955c71c3b"
+}
