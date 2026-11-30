@@ -1,0 +1,282 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06975588991047",
+  "edition_id": "01M8PJT3XWYH97BYE3KRFP0866",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "24",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1527",
+          "unit": "kJ",
+          "nrv_pct": "18"
+        },
+        {
+          "nutrient": "protein",
+          "value": "19.5",
+          "unit": "g",
+          "nrv_pct": "33"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "2.4",
+          "unit": "g",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "65.1",
+          "unit": "g",
+          "nrv_pct": "22"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "66",
+          "unit": "mg",
+          "nrv_pct": "3"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "冻干咖啡粉"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "沃集鲜",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "沃集鲜5号甘醇冻干咖啡"
+      }
+    ],
+    "declared_category": "咖啡固体饮料",
+    "net_content_label": "24克(3克×8)",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "冻干咖啡粉"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "山东省青岛市",
+      "raw_text": "山东省青岛市"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
+        "role": "manufacturer",
+        "name": "魔饮萃取科技（青岛）有限公司",
+        "address": "山东省青岛市即墨区段泊岚镇朴木路18号内2户科技大楼",
+        "license": "SC12037028203397"
+      }
+    ],
+    "product_standard": [
+      "GB/T 29602"
+    ],
+    "shelf_life": {
+      "value": "18",
+      "unit": "month",
+      "label": "18个月"
+    },
+    "storage_text": "置于阴凉、干燥、通风、洁净、无异味处",
+    "usage_text": "将一颗咖啡粉倒入240-300ml水、牛奶或气泡水中，搅拌均匀即可饮用",
+    "claims_text": [
+      "5号中深烘焙 带来柑橘茶感尾韵",
+      "FD冻干锁鲜 平衡甜感美式",
+      "风味描述:柑橘 烤坚果 茶感尾韵",
+      "咖啡豆处理法:哥伦比亚 水洗 中国云南 水洗 埃塞俄比亚 日晒/水洗",
+      "烘焙度中深烘焙 5 中深"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "MARKETSIDE",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "1fbf39941df08867e4671adb612094b1186b5802bd89237171439a058135d892",
+      "media_ref": "opf-media://sha256/1fbf39941df08867e4671adb612094b1186b5802bd89237171439a058135d892",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-ms-coffee-no5-24g",
+      "evidence_id": "sha256:1fbf39941df08867e4671adb612094b1186b5802bd89237171439a058135d892"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "f03b72c25686362d8f4babca7c45df08b987609a8cefdf128c90a3f2b11fc610",
+      "media_ref": "opf-media://sha256/f03b72c25686362d8f4babca7c45df08b987609a8cefdf128c90a3f2b11fc610",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-ms-coffee-no5-24g",
+      "evidence_id": "sha256:f03b72c25686362d8f4babca7c45df08b987609a8cefdf128c90a3f2b11fc610"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "06f8173ab939d7a74226a18f7d36d6271ea3e10a6dbc0ce9a7390e59ca864db8",
+      "media_ref": "opf-media://sha256/06f8173ab939d7a74226a18f7d36d6271ea3e10a6dbc0ce9a7390e59ca864db8",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-ms-coffee-no5-24g",
+      "evidence_id": "sha256:06f8173ab939d7a74226a18f7d36d6271ea3e10a6dbc0ce9a7390e59ca864db8"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T15:57:37Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:1fbf39941df08867e4671adb612094b1186b5802bd89237171439a058135d892",
+        "sha256:f03b72c25686362d8f4babca7c45df08b987609a8cefdf128c90a3f2b11fc610",
+        "sha256:06f8173ab939d7a74226a18f7d36d6271ea3e10a6dbc0ce9a7390e59ca864db8"
+      ],
+      "patch": [],
+      "reason": "Batch 17 Marketside freeze-dried coffee and 5.0 protein milk"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1527",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "19.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "2.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "65.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "66",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "365",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.17",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "24",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "366.5",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "4.7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "0.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "15.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "15.8",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "87.6",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.04",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:c9256965d7cc6d9e425e63b60010f194adbef3a673a31d099928e411b2e9ff08",
+  "label_fingerprint": "sha256:2a6a6b25238f4f68f53cff6981785223e42c5d84a7ea064147d466f4f84e6f22"
+}
