@@ -75,7 +75,15 @@
         "milk"
       ],
       "may_contain": []
-    }
+    },
+    "special_indicators": [
+      {
+        "name": "非脂乳固体",
+        "qualifier": ">=",
+        "value": "9.5",
+        "unit": "%"
+      }
+    ]
   },
   "attributes": {
     "brand": "沃集鲜",
@@ -141,10 +149,9 @@
       "*指微生物、体细胞指标优于欧盟标准",
       "5.0g/100mL 优质乳蛋白",
       "150mg/100mL 原生高钙",
-      "非脂乳固体≥9.5%",
       "100%采用被保护森林的纸板，承诺新增或恢复65万公顷森林",
       "温室气体排放量减少78%",
-      "温馨提示:如发现胀包、漏包、异味等现象，请勿饮用;请勿带包装置于微波炉加热。"
+      "温馨提示: 如发现胀包、漏包、异味等现象，请勿饮用!请勿带包装置于微波炉加热。"
     ],
     "translations": [
       {
@@ -173,13 +180,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "other",
-      "cropped_sha256": "de4b68ac7c6efc8af8b1a95508d68bc50a81f97871d7f470fb14300b2c075cbf",
-      "media_ref": "opf-media://sha256/de4b68ac7c6efc8af8b1a95508d68bc50a81f97871d7f470fb14300b2c075cbf",
+      "cropped_sha256": "1701ac30410b66812f21c61fcba9bd3c4685b25943e2eb58360845e52f321ea2",
+      "media_ref": "opf-media://sha256/1701ac30410b66812f21c61fcba9bd3c4685b25943e2eb58360845e52f321ea2",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-milk-50-950ml",
-      "evidence_id": "sha256:de4b68ac7c6efc8af8b1a95508d68bc50a81f97871d7f470fb14300b2c075cbf"
+      "evidence_id": "sha256:1701ac30410b66812f21c61fcba9bd3c4685b25943e2eb58360845e52f321ea2"
     },
     {
       "type": "label_photo",
@@ -203,7 +210,7 @@
       "provenance": "maintainer",
       "evidence_refs": [
         "sha256:d09169452d8828009223dbe692acaed095f45f543b96338c5d09611f4f650de8",
-        "sha256:de4b68ac7c6efc8af8b1a95508d68bc50a81f97871d7f470fb14300b2c075cbf",
+        "sha256:1701ac30410b66812f21c61fcba9bd3c4685b25943e2eb58360845e52f321ea2",
         "sha256:da801a7dcfcd1ad9b14445965373d71c8adec8a6cf3c5fac5fbd62a499a10e84"
       ],
       "patch": [],
@@ -323,6 +330,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:ba20decdd28c31bd49839abe81f7206e070c3bf5dfeca3240fb23fd831a5221d",
-  "label_fingerprint": "sha256:578265ab5fd08e86e16630f8e917879e491060eb5f4120a98b138fae6f84dd07"
+  "core_fingerprint": "sha256:19d3b971ddad0c226b8508f64d651913bcf94dfcd253ce327dd87972008af9be",
+  "label_fingerprint": "sha256:51f549aeded2df89aa6854ab3b8005c95be432f09ec4909cba4147f0e2e17423"
 }
