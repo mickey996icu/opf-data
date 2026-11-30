@@ -1,0 +1,321 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06970061621503",
+  "edition_id": "01M8MZAZY081H9A7NAQDJ5FBS7",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1501",
+          "unit": "kJ",
+          "nrv_pct": "18"
+        },
+        {
+          "nutrient": "protein",
+          "value": "9.3",
+          "unit": "g",
+          "nrv_pct": "16"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "8.5",
+          "unit": "g",
+          "nrv_pct": "14"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "1.4",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "60.5",
+          "unit": "g",
+          "nrv_pct": "20"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "1.4",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "2730",
+          "unit": "mg",
+          "nrv_pct": "137"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "小麦粉",
+            "allergens": [
+              "gluten_cereals"
+            ]
+          },
+          {
+            "name": "植物油"
+          },
+          {
+            "name": "饮用水"
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "谷氨酸钠",
+            "ins": "621",
+            "is_additive": true
+          },
+          {
+            "name": "辣椒"
+          },
+          {
+            "name": "香辛料"
+          },
+          {
+            "name": "丙三醇",
+            "ins": "422",
+            "is_additive": true
+          },
+          {
+            "name": "单,双甘油脂肪酸酯",
+            "ins": "471",
+            "is_additive": true
+          },
+          {
+            "name": "辣椒红",
+            "ins": "160c",
+            "is_additive": true
+          },
+          {
+            "name": "5'-呈味核苷酸二钠",
+            "ins": "635",
+            "is_additive": true
+          },
+          {
+            "name": "环己基氨基磺酸钠",
+            "ins": "952",
+            "is_additive": true
+          },
+          {
+            "name": "纽甜",
+            "ins": "961",
+            "is_additive": true
+          },
+          {
+            "name": "三氯蔗糖",
+            "ins": "955",
+            "is_additive": true
+          },
+          {
+            "name": "红曲红",
+            "is_additive": true
+          },
+          {
+            "name": "D-异抗坏血酸钠",
+            "ins": "316",
+            "is_additive": true
+          },
+          {
+            "name": "特丁基对苯二酚",
+            "ins": "319",
+            "is_additive": true
+          },
+          {
+            "name": "食用香精香料"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "老辣棍",
+    "declared_category": "调味面制品",
+    "allergens_raw_text": "含有麸质的谷物及其制品、大豆及其制品。",
+    "origin": {
+      "country": "CN",
+      "region": "河南省许昌市",
+      "raw_text": "河南·许昌"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "许昌市建安区振宇食品厂",
+        "address": "河南省许昌市建安区蒋李集镇西村",
+        "license": "SC10741102300110"
+      }
+    ],
+    "product_standard": [
+      "Q/XJZS 0001S"
+    ],
+    "shelf_life": {
+      "value": "6",
+      "unit": "month"
+    },
+    "storage_text": "放置于阴凉避光处",
+    "usage_text": "开袋即食",
+    "claims_text": [
+      "辐照信息:本产品中香辛料经辐照处理。",
+      "温馨提示:如发现漏气或破包，请勿食用，请至经销商处调换。"
+    ],
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "火鸡味牛筋"
+      }
+    ],
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "小麦粉、植物油、饮用水、食用盐、谷氨酸钠、辣椒、香辛料、丙三醇、单,双甘油脂肪酸酯、辣椒红、5'-呈味核苷酸二钠、环己基氨基磺酸钠、纽甜、三氯蔗糖、红曲红、D-异抗坏血酸钠、特丁基对苯二酚、食用香精香料。"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "27eb07b60cb7628a1c17d2c71e98f803857980f9010153ef6b05469d288e7f56",
+      "media_ref": "opf-media://sha256/27eb07b60cb7628a1c17d2c71e98f803857980f9010153ef6b05469d288e7f56",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-laolagun-turkey-tendon",
+      "evidence_id": "sha256:27eb07b60cb7628a1c17d2c71e98f803857980f9010153ef6b05469d288e7f56"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "c152ccc73eb13309dd792430705178be5d71f92b2c389cc80f0e3327367576b8",
+      "media_ref": "opf-media://sha256/c152ccc73eb13309dd792430705178be5d71f92b2c389cc80f0e3327367576b8",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-laolagun-turkey-tendon",
+      "evidence_id": "sha256:c152ccc73eb13309dd792430705178be5d71f92b2c389cc80f0e3327367576b8"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T00:58:04Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:27eb07b60cb7628a1c17d2c71e98f803857980f9010153ef6b05469d288e7f56",
+        "sha256:c152ccc73eb13309dd792430705178be5d71f92b2c389cc80f0e3327367576b8"
+      ],
+      "patch": []
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1501",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "9.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "8.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "1.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "60.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "1.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "2730",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "358.7",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "6.83",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "160c",
+      "316",
+      "319",
+      "422",
+      "471",
+      "621",
+      "635",
+      "952",
+      "955",
+      "961"
+    ],
+    "allergens": {
+      "contains": [
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "gluten_cereals"
+      ],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:535661e4155ebc6a8da59f08134b97e7483c02f212841d500d519884ee390a30",
+  "label_fingerprint": "sha256:8382a053cadab80ca9b23cece61ad27f4907dc24f7285c6e942cab06c0ef9f29"
+}
