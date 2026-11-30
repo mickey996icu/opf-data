@@ -1,0 +1,323 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06924686504154",
+  "edition_id": "01M8PR7YZWA4XDW3DPMSAYBHP9",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "950",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "284",
+          "unit": "kJ",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "protein",
+          "value": "3.2",
+          "unit": "g",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "4",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "4.8",
+          "unit": "g",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "60",
+          "unit": "mg",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "100",
+          "unit": "mg",
+          "nrv_pct": "13"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "生牛乳",
+            "allergens": [
+              "milk"
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "milk"
+      ],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "沃集鲜",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "鲜牛奶"
+      }
+    ],
+    "declared_category": "全脂巴氏杀菌乳",
+    "net_content_label": "950mL",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "生牛乳"
+      }
+    ],
+    "allergens_raw_text": "本产品含有牛乳成分",
+    "origin": {
+      "country": "CN",
+      "region": "广东省深圳市",
+      "raw_text": "广东省深圳市"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
+        "role": "manufacturer",
+        "name": "深圳市晨光乳业有限公司",
+        "address": "深圳市光明区光明街道华夏路48号",
+        "license": "SC10644030900047"
+      }
+    ],
+    "product_standard": [
+      "GB 19645"
+    ],
+    "shelf_life": {
+      "value": "10",
+      "unit": "day",
+      "label": "10天"
+    },
+    "storage_text": "2℃-6℃冷藏，并贮存于清洁处",
+    "usage_text": "开封即饮",
+    "claims_text": [
+      "生牛乳达到欧盟标准*",
+      "3.2g/100mL 优质乳蛋白",
+      "100mg/100mL 原生钙",
+      "*欧盟标准是指欧盟生牛乳标准里的菌落总数和体细胞数。欧盟生牛乳标准为菌落总数≤10万CFU/mL，体细胞数≤40万个/mL。本品生牛乳标准为菌落总数≤10万CFU/mL，体细胞数≤40万个/mL，达到欧盟标准。",
+      "温馨提示：少量蛋白质沉淀和乳脂肪上浮，属于正常现象，饮用前请摇匀。请勿带包装在微波炉中加热。开启后2-6℃冷藏，请尽快饮用！"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "MARKETSIDE",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "06961e509fc2f9a48a13d59a45bf030ab56177201452b65a42953773f774fb1d",
+      "media_ref": "opf-media://sha256/06961e509fc2f9a48a13d59a45bf030ab56177201452b65a42953773f774fb1d",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:06961e509fc2f9a48a13d59a45bf030ab56177201452b65a42953773f774fb1d",
+      "specimen_id": "sp-01m8pr7yzw"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "fe667557f70b4663aa2391b8c602edbf336f9f7638a46e96b79d69f4d195b99c",
+      "media_ref": "opf-media://sha256/fe667557f70b4663aa2391b8c602edbf336f9f7638a46e96b79d69f4d195b99c",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:fe667557f70b4663aa2391b8c602edbf336f9f7638a46e96b79d69f4d195b99c",
+      "specimen_id": "sp-01m8pr7yzw"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "9faa5b7713505e40f41c28ea8ea4d4908bacc157ad9934158c2305a1721df8f8",
+      "media_ref": "opf-media://sha256/9faa5b7713505e40f41c28ea8ea4d4908bacc157ad9934158c2305a1721df8f8",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:9faa5b7713505e40f41c28ea8ea4d4908bacc157ad9934158c2305a1721df8f8",
+      "specimen_id": "sp-01m8pr7yzw"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "8e2a135ce8641fb54e71d7793c4312a6381786538928a30fe2a35131b3711097",
+      "media_ref": "opf-media://sha256/8e2a135ce8641fb54e71d7793c4312a6381786538928a30fe2a35131b3711097",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:8e2a135ce8641fb54e71d7793c4312a6381786538928a30fe2a35131b3711097",
+      "specimen_id": "sp-01m8pr7yzw"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T17:32:34Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:06961e509fc2f9a48a13d59a45bf030ab56177201452b65a42953773f774fb1d",
+        "sha256:fe667557f70b4663aa2391b8c602edbf336f9f7638a46e96b79d69f4d195b99c",
+        "sha256:9faa5b7713505e40f41c28ea8ea4d4908bacc157ad9934158c2305a1721df8f8",
+        "sha256:8e2a135ce8641fb54e71d7793c4312a6381786538928a30fe2a35131b3711097"
+      ],
+      "patch": [],
+      "reason": "Batch 18 add Marketside fresh milk 950mL"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "value": "284",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "3.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "4.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "60",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "100",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "67.9",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.15",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "declared_contains": [
+        "milk"
+      ],
+      "inferred_from_ingredients": [
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "950",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "2698",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "30.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "38",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "45.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "570",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "calcium": {
+          "value": "950",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "645.1",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "1.43",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:b29441cdeb338aee5e549084eaaf167aea85e15351c90495b09899cd9e697bf2",
+  "label_fingerprint": "sha256:0dc2dedac0431d100b37e83743fae6c1ad25000564f27c9f286fa9c24c196ae4"
+}

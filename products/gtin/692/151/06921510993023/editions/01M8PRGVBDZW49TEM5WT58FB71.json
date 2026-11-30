@@ -1,0 +1,379 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06921510993023",
+  "edition_id": "01M8PRGVBDZW49TEM5WT58FB71",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "115",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "391",
+          "unit": "kJ",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "protein",
+          "value": "2.2",
+          "unit": "g",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "4.5",
+          "unit": "g",
+          "nrv_pct": "8"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "11",
+          "unit": "g",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "100",
+          "unit": "mg",
+          "nrv_pct": "5"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "生牛乳",
+            "qualifier": "≥52%",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "加糖炼乳",
+            "qualifier": "4.5%",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "黄油",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "食品添加剂",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "羟丙基二淀粉磷酸酯",
+                "ins": "1442",
+                "is_additive": true
+              },
+              {
+                "name": "卡拉胶",
+                "ins": "407",
+                "is_additive": true
+              },
+              {
+                "name": "瓜尔胶",
+                "ins": "412",
+                "is_additive": true
+              },
+              {
+                "name": "黄原胶",
+                "ins": "415",
+                "is_additive": true
+              },
+              {
+                "name": "刺槐豆胶",
+                "ins": "410",
+                "is_additive": true
+              },
+              {
+                "name": "琼脂",
+                "ins": "406",
+                "is_additive": true
+              },
+              {
+                "name": "乳酸钙",
+                "ins": "327",
+                "is_additive": true
+              },
+              {
+                "name": "双乙酰酒石酸单双甘油酯",
+                "ins": "472e",
+                "is_additive": true
+              },
+              {
+                "name": "六偏磷酸钠",
+                "ins": "452(i)",
+                "is_additive": true
+              },
+              {
+                "name": "碳酸氢钠",
+                "ins": "500(ii)",
+                "is_additive": true
+              },
+              {
+                "name": "β-胡萝卜素",
+                "ins": "160a",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "魔芋粉"
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "食品用香精"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "milk",
+        "soybeans"
+      ],
+      "may_contain": [
+        "eggs"
+      ]
+    }
+  },
+  "attributes": {
+    "brand": "旺仔",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "旺仔法式鲜布蕾含乳果冻(旺仔牛奶味)"
+      }
+    ],
+    "declared_category": "含乳果冻",
+    "net_content_label": "115g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "生牛乳(≥52%)、水、白砂糖、加糖炼乳(4.5%)、黄油、食品添加剂(羟丙基二淀粉磷酸酯、卡拉胶、瓜尔胶、黄原胶、刺槐豆胶、琼脂、乳酸钙、双乙酰酒石酸单双甘油酯、六偏磷酸钠、碳酸氢钠、β-胡萝卜素)、魔芋粉、食用盐、食品用香精"
+      }
+    ],
+    "allergens_raw_text": "本产品含有乳制品、大豆制品，此生产线也生产含有蛋类制品的产品",
+    "origin": {
+      "country": "CN",
+      "region": "江苏省南京市",
+      "raw_text": "江苏省南京市空港枢纽经济区苍穹路1号"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "南京大旺食品有限公司",
+        "address": "江苏省南京市江宁经济技术开发区董村路112号"
+      },
+      {
+        "role": "manufacturer",
+        "name": "南京森旺乳业有限公司",
+        "address": "江苏省南京市空港枢纽经济区苍穹路1号",
+        "license": "SC10532011500664"
+      }
+    ],
+    "product_standard": [
+      "GB 19299"
+    ],
+    "packaging_code": "15015200070023/01",
+    "shelf_life": {
+      "value": "90",
+      "unit": "day",
+      "label": "90天"
+    },
+    "storage_text": "2℃-8℃冷藏保存",
+    "usage_text": "请勿剧烈晃动，开盖即食。侧摆会造成产品中水分析出，请向上放置。若产品表面出现少量乳白液体为产品中水分析出或脂肪凝聚，属自然现象，可正常食用。",
+    "claims_text": [
+      "勿一口吞食;三岁以下儿童不宜食用,老人儿童须监护下食用。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "bce3358a89dbb344a95af7ed996ea2561b352a241f311f6f833b89ec3ab5808a",
+      "media_ref": "opf-media://sha256/bce3358a89dbb344a95af7ed996ea2561b352a241f311f6f833b89ec3ab5808a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:bce3358a89dbb344a95af7ed996ea2561b352a241f311f6f833b89ec3ab5808a",
+      "specimen_id": "sp-01m8prgvbd"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "9b68a8d734a0f1128b09acd07d260c912e186ff473d62306ff2030a3fb847f8d",
+      "media_ref": "opf-media://sha256/9b68a8d734a0f1128b09acd07d260c912e186ff473d62306ff2030a3fb847f8d",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-11-30",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:9b68a8d734a0f1128b09acd07d260c912e186ff473d62306ff2030a3fb847f8d",
+      "specimen_id": "sp-01m8prgvbd"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-11-30T17:37:25Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:bce3358a89dbb344a95af7ed996ea2561b352a241f311f6f833b89ec3ab5808a",
+        "sha256:9b68a8d734a0f1128b09acd07d260c912e186ff473d62306ff2030a3fb847f8d"
+      ],
+      "patch": [],
+      "reason": "Batch 18 add WantWant French fresh pudding 115g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "391",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "2.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "4.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "11",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "100",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "93.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.25",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "1442",
+      "160a",
+      "327",
+      "406",
+      "407",
+      "410",
+      "412",
+      "415",
+      "452(i)",
+      "472e",
+      "500(ii)"
+    ],
+    "allergens": {
+      "contains": [
+        "milk",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "milk",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "milk"
+      ],
+      "may_contain": [
+        "eggs"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "115",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "449.7",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "5.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "12.7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "115",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "107.5",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.29",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:cd2298bfbc11cefe71ec01e3572f3ad66c3dd4e1b0d98318d87ae7764926e04f",
+  "label_fingerprint": "sha256:dd4d2d061044707c4a5ae50c53dbe4779a952596ce2d8cf6acfeca533f1effe9"
+}
