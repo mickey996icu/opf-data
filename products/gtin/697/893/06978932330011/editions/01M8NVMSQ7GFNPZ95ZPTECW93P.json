@@ -52,15 +52,24 @@
       }
     ],
     "origin": {
-      "country": "CN",
-      "region": "广东省东莞市塘厦镇",
-      "raw_text": "分装产地:广东省 东莞市 塘厦镇; 原料产地:澳大利亚 昆士兰州 宾利市"
+      "country": "AU",
+      "region": "澳大利亚 昆士兰州 宾利市",
+      "raw_text": "原产国(原料):澳大利亚; 原产地:澳大利亚 昆士兰州 宾利市; 分装产地:广东省 东莞市 塘厦镇"
     },
     "parties": [
+      {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
       {
         "role": "manufacturer",
         "name": "广东肉掌盟食品科技有限公司",
         "address": "广东省东莞市塘厦镇凤宝路8号2栋2单元201室"
+      },
+      {
+        "role": "manufacturer",
+        "name": "泰氏澳洲宾利市有限公司 (注册号:294)",
+        "address": "澳大利亚 昆士兰州 宾利市"
       },
       {
         "role": "commissioner",
@@ -72,11 +81,6 @@
       "GB 2707"
     ],
     "storage_text": "温度: 0-4℃需冷藏保存",
-    "claims_text": [
-      "原产国(原料):澳大利亚",
-      "生产企业名称(原料):泰氏澳洲宾利市有限公司 (注册号:294)",
-      "保质期(原料):120天"
-    ],
     "translations": [
       {
         "lang": "en",
@@ -92,13 +96,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "eb5afbf059308c370bf6791c3f87bcec4451b371ac93905f8c439a9ab4050de1",
-      "media_ref": "opf-media://sha256/eb5afbf059308c370bf6791c3f87bcec4451b371ac93905f8c439a9ab4050de1",
+      "cropped_sha256": "91f8504f69a47490b3e53b0678107d23720a27a2a2b859ac98d76e03cbd54c57",
+      "media_ref": "opf-media://sha256/91f8504f69a47490b3e53b0678107d23720a27a2a2b859ac98d76e03cbd54c57",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-aus-beef-brisket-slices-300g",
-      "evidence_id": "sha256:eb5afbf059308c370bf6791c3f87bcec4451b371ac93905f8c439a9ab4050de1"
+      "evidence_id": "sha256:91f8504f69a47490b3e53b0678107d23720a27a2a2b859ac98d76e03cbd54c57"
     }
   ],
   "revisions": [
@@ -109,7 +113,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:eb5afbf059308c370bf6791c3f87bcec4451b371ac93905f8c439a9ab4050de1"
+        "sha256:91f8504f69a47490b3e53b0678107d23720a27a2a2b859ac98d76e03cbd54c57"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
@@ -138,5 +142,5 @@
     }
   ],
   "core_fingerprint": "sha256:44e316328425ceff85ab0aad9b4b917294189e87a0f98a4057e8a02322f90061",
-  "label_fingerprint": "sha256:5b348752ef48420466d7b3b9453f839d596c6ef3a2a5cc2b3e31334a79181682"
+  "label_fingerprint": "sha256:bd3bfebd0b82a5d1dfbce8f8b9daba81495f177c40a260502388e7cd37f4f3b0"
 }

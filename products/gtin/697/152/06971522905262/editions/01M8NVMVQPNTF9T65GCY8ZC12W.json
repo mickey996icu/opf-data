@@ -58,6 +58,10 @@
     },
     "parties": [
       {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
         "role": "manufacturer",
         "name": "深圳市联众食品有限公司",
         "address": "深圳市宝安区石岩街道水田社区长城路石岩食品站厂房1号201"
@@ -82,13 +86,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "e757aa2ff598e49465a742f03023d5bbbfa9bd840b54f44be551dca132db580a",
-      "media_ref": "opf-media://sha256/e757aa2ff598e49465a742f03023d5bbbfa9bd840b54f44be551dca132db580a",
+      "cropped_sha256": "98f766071476d2d94eb149797ce2085b676c848597d6a2c19f1ba34d0307d282",
+      "media_ref": "opf-media://sha256/98f766071476d2d94eb149797ce2085b676c848597d6a2c19f1ba34d0307d282",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-black-pork-lean-mince-300g",
-      "evidence_id": "sha256:e757aa2ff598e49465a742f03023d5bbbfa9bd840b54f44be551dca132db580a"
+      "evidence_id": "sha256:98f766071476d2d94eb149797ce2085b676c848597d6a2c19f1ba34d0307d282"
     }
   ],
   "revisions": [
@@ -99,7 +103,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:e757aa2ff598e49465a742f03023d5bbbfa9bd840b54f44be551dca132db580a"
+        "sha256:98f766071476d2d94eb149797ce2085b676c848597d6a2c19f1ba34d0307d282"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
@@ -128,5 +132,5 @@
     }
   ],
   "core_fingerprint": "sha256:45a550f8f9072aba519104ba4917515374d58aeec7ce408c55ba0b86c38a0dab",
-  "label_fingerprint": "sha256:114b8f719884c552cbb0cfeaed092e78151e63a4939032998d78a2e334c74eb0"
+  "label_fingerprint": "sha256:e978271ce36d7e6f026f606972d94e4cb48e693fb5b720a10ea45967b9e07617"
 }

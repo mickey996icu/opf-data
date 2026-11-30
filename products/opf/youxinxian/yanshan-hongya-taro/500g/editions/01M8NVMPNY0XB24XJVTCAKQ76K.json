@@ -72,6 +72,12 @@
         "source": "contributor_translated",
         "contributor": "github:mickey996icu"
       }
+    ],
+    "in_store_barcodes": [
+      {
+        "retailer": "沃尔玛",
+        "code": "2400005780415"
+      }
     ]
   },
   "evidence": [

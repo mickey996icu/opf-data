@@ -34,7 +34,7 @@
     }
   },
   "attributes": {
-    "brand": "沃集鲜",
+    "brand": "MARKETSIDE",
     "product_name": [
       {
         "lang": "zh-Hans",
@@ -55,6 +55,10 @@
     },
     "parties": [
       {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
         "role": "manufacturer",
         "name": "广州东升农场有限公司",
         "address": "广州市南沙区大岗镇庙贝村"
@@ -65,13 +69,10 @@
       }
     ],
     "lot_code_rule": "店内条码:2400005838543",
-    "translations": [
+    "in_store_barcodes": [
       {
-        "lang": "en",
-        "field": "brand",
-        "text": "MARKETSIDE",
-        "source": "contributor_translated",
-        "contributor": "github:mickey996icu"
+        "retailer": "沃尔玛",
+        "code": "2400005838543"
       }
     ]
   },
@@ -80,13 +81,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "28c2a3667d386f3b8d5706e03fcd57b62e50bd1dd879a43b5dba292e41af5262",
-      "media_ref": "opf-media://sha256/28c2a3667d386f3b8d5706e03fcd57b62e50bd1dd879a43b5dba292e41af5262",
+      "cropped_sha256": "1058b52529ebc094a6db793a88b3451ad39f826bb3faadbb9d58864e1952d2ff",
+      "media_ref": "opf-media://sha256/1058b52529ebc094a6db793a88b3451ad39f826bb3faadbb9d58864e1952d2ff",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-organic-milk-cabbage-250g",
-      "evidence_id": "sha256:28c2a3667d386f3b8d5706e03fcd57b62e50bd1dd879a43b5dba292e41af5262"
+      "evidence_id": "sha256:1058b52529ebc094a6db793a88b3451ad39f826bb3faadbb9d58864e1952d2ff"
     }
   ],
   "revisions": [
@@ -97,7 +98,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:28c2a3667d386f3b8d5706e03fcd57b62e50bd1dd879a43b5dba292e41af5262"
+        "sha256:1058b52529ebc094a6db793a88b3451ad39f826bb3faadbb9d58864e1952d2ff"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
@@ -122,5 +123,5 @@
     }
   ],
   "core_fingerprint": "sha256:1e57f8540aea0f117deac6f36c5b80d36e1b3e656e5eeab9b815445bca50c8fa",
-  "label_fingerprint": "sha256:d90481c4fea2427d3aa3cfc347c5841cd8fb9d8babbf0d5e7b713faf1e65b953"
+  "label_fingerprint": "sha256:d3ac962d9c5d212f970b19283948c4a7a9a3b9f042bc9e361fc6f95259119aca"
 }

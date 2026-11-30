@@ -58,6 +58,10 @@
     },
     "parties": [
       {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
         "role": "manufacturer",
         "name": "深圳市联众食品有限公司",
         "address": "深圳市宝安区石岩街道水田社区长城路石岩食品站厂房1号201"
@@ -82,13 +86,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "0c53a4dfd6eba631b4b47da93e598ceee2815f8acecd2014e63c6a325d539fec",
-      "media_ref": "opf-media://sha256/0c53a4dfd6eba631b4b47da93e598ceee2815f8acecd2014e63c6a325d539fec",
+      "cropped_sha256": "99a2d1c39be6d8581132ad6de331a723265a04194494197fac60d41bc11f0f5d",
+      "media_ref": "opf-media://sha256/99a2d1c39be6d8581132ad6de331a723265a04194494197fac60d41bc11f0f5d",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-pork-collar-400g",
-      "evidence_id": "sha256:0c53a4dfd6eba631b4b47da93e598ceee2815f8acecd2014e63c6a325d539fec"
+      "evidence_id": "sha256:99a2d1c39be6d8581132ad6de331a723265a04194494197fac60d41bc11f0f5d"
     }
   ],
   "revisions": [
@@ -99,7 +103,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:0c53a4dfd6eba631b4b47da93e598ceee2815f8acecd2014e63c6a325d539fec"
+        "sha256:99a2d1c39be6d8581132ad6de331a723265a04194494197fac60d41bc11f0f5d"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
@@ -128,5 +132,5 @@
     }
   ],
   "core_fingerprint": "sha256:eff23285cca7b51e35f1af0a7d33cd9c736270b6650bc7afb89a4f618e399b1c",
-  "label_fingerprint": "sha256:0f783e40b7634665f8e24544c189baa556b3dffd03b2c324f06b42f2df04bc3f"
+  "label_fingerprint": "sha256:b2e7c5ac28bb2308161e7d6c2658fc86a9ae5e9d18bea59c5ff1493cc76de768"
 }

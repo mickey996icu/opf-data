@@ -58,6 +58,10 @@
     },
     "parties": [
       {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
         "role": "manufacturer",
         "name": "深圳市联众食品有限公司",
         "address": "深圳市宝安区石岩街道水田社区长城路石岩食品站厂房1号201"
@@ -82,13 +86,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "48acfd16713386bb96b237d1a4cb650977ef07831c4a4b49d12e02430d85fb8e",
-      "media_ref": "opf-media://sha256/48acfd16713386bb96b237d1a4cb650977ef07831c4a4b49d12e02430d85fb8e",
+      "cropped_sha256": "62f2eeb373914b90db009669e84e0d8d7b1de623726db18952f1712f635a8419",
+      "media_ref": "opf-media://sha256/62f2eeb373914b90db009669e84e0d8d7b1de623726db18952f1712f635a8419",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-pork-belly-500g",
-      "evidence_id": "sha256:48acfd16713386bb96b237d1a4cb650977ef07831c4a4b49d12e02430d85fb8e"
+      "evidence_id": "sha256:62f2eeb373914b90db009669e84e0d8d7b1de623726db18952f1712f635a8419"
     }
   ],
   "revisions": [
@@ -99,7 +103,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:48acfd16713386bb96b237d1a4cb650977ef07831c4a4b49d12e02430d85fb8e"
+        "sha256:62f2eeb373914b90db009669e84e0d8d7b1de623726db18952f1712f635a8419"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
@@ -128,5 +132,5 @@
     }
   ],
   "core_fingerprint": "sha256:adcbe9f5f1121a58786f35fc60a8eb8ef51f021bf4873a2b4cbaa530022b806b",
-  "label_fingerprint": "sha256:2c775b58a2941250d2841532b46efd3ad49f03eb695f46b9d4bd2fa740fc09d5"
+  "label_fingerprint": "sha256:db131880fb69f7e83c675229a474e536bbbb1c50dbd08efd8e51fffa5f33a0c9"
 }

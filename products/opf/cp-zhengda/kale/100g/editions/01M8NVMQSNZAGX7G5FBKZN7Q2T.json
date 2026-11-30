@@ -59,20 +59,26 @@
         "name": "正大景瑞农业科技发展(上海)有限公司"
       }
     ],
-    "lot_code_rule": "店内条码:2400005826601"
+    "lot_code_rule": "店内条码:2400005826601",
+    "in_store_barcodes": [
+      {
+        "retailer": "沃尔玛",
+        "code": "2400005826601"
+      }
+    ]
   },
   "evidence": [
     {
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "dda9a9ac42d26e589028750b7f3660128ab9865951b8e3a5c2acdc898a11821d",
-      "media_ref": "opf-media://sha256/dda9a9ac42d26e589028750b7f3660128ab9865951b8e3a5c2acdc898a11821d",
+      "cropped_sha256": "28927e7686cc719d999e09e95e4c3ee0dbfffdd50f9355eabd385b989727b246",
+      "media_ref": "opf-media://sha256/28927e7686cc719d999e09e95e4c3ee0dbfffdd50f9355eabd385b989727b246",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-cp-kale-100g",
-      "evidence_id": "sha256:dda9a9ac42d26e589028750b7f3660128ab9865951b8e3a5c2acdc898a11821d"
+      "evidence_id": "sha256:28927e7686cc719d999e09e95e4c3ee0dbfffdd50f9355eabd385b989727b246"
     }
   ],
   "revisions": [
@@ -83,7 +89,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:dda9a9ac42d26e589028750b7f3660128ab9865951b8e3a5c2acdc898a11821d"
+        "sha256:28927e7686cc719d999e09e95e4c3ee0dbfffdd50f9355eabd385b989727b246"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"

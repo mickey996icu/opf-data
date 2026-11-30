@@ -59,20 +59,26 @@
         "name": "正大景瑞农业科技发展(上海)有限公司"
       }
     ],
-    "lot_code_rule": "店内条码:2400005827523"
+    "lot_code_rule": "店内条码:2400005827523",
+    "in_store_barcodes": [
+      {
+        "retailer": "沃尔玛",
+        "code": "2400005827523"
+      }
+    ]
   },
   "evidence": [
     {
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "4b9514c4cff3f7f501ba2e917ea4daaa8059bf0926012bea07d5e1bc691b95b2",
-      "media_ref": "opf-media://sha256/4b9514c4cff3f7f501ba2e917ea4daaa8059bf0926012bea07d5e1bc691b95b2",
+      "cropped_sha256": "ad14610d209732bf2e316ef51899c24bcc09a9dedf45d101ad287d5fcf9db751",
+      "media_ref": "opf-media://sha256/ad14610d209732bf2e316ef51899c24bcc09a9dedf45d101ad287d5fcf9db751",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-cp-frost-choy-sum-300g",
-      "evidence_id": "sha256:4b9514c4cff3f7f501ba2e917ea4daaa8059bf0926012bea07d5e1bc691b95b2"
+      "evidence_id": "sha256:ad14610d209732bf2e316ef51899c24bcc09a9dedf45d101ad287d5fcf9db751"
     }
   ],
   "revisions": [
@@ -83,7 +89,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:4b9514c4cff3f7f501ba2e917ea4daaa8059bf0926012bea07d5e1bc691b95b2"
+        "sha256:ad14610d209732bf2e316ef51899c24bcc09a9dedf45d101ad287d5fcf9db751"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"

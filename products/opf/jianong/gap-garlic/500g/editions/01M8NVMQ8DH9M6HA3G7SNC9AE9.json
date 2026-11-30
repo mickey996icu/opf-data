@@ -60,20 +60,26 @@
         "address": "巨野县凤凰街道金山路与瑞麟大道交汇处东北角山东佳农农业产业园"
       }
     ],
-    "lot_code_rule": "店内条码:2400004583543"
+    "lot_code_rule": "店内条码:2400004583543",
+    "in_store_barcodes": [
+      {
+        "retailer": "沃尔玛",
+        "code": "2400004583543"
+      }
+    ]
   },
   "evidence": [
     {
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "200b749fccbcc366cc97b9324029a8d8c51003ba01ac58c74ff3d1d56f07094a",
-      "media_ref": "opf-media://sha256/200b749fccbcc366cc97b9324029a8d8c51003ba01ac58c74ff3d1d56f07094a",
+      "cropped_sha256": "43dabbfef3252ceff766082a448145f21c1e404a07bc3b9023a8ff200e1430d7",
+      "media_ref": "opf-media://sha256/43dabbfef3252ceff766082a448145f21c1e404a07bc3b9023a8ff200e1430d7",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-jianong-gap-garlic-500g",
-      "evidence_id": "sha256:200b749fccbcc366cc97b9324029a8d8c51003ba01ac58c74ff3d1d56f07094a"
+      "evidence_id": "sha256:43dabbfef3252ceff766082a448145f21c1e404a07bc3b9023a8ff200e1430d7"
     }
   ],
   "revisions": [
@@ -84,7 +90,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:200b749fccbcc366cc97b9324029a8d8c51003ba01ac58c74ff3d1d56f07094a"
+        "sha256:43dabbfef3252ceff766082a448145f21c1e404a07bc3b9023a8ff200e1430d7"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"

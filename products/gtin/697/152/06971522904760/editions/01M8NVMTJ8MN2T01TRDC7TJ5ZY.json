@@ -58,6 +58,10 @@
     },
     "parties": [
       {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
         "role": "manufacturer",
         "name": "深圳市联众食品有限公司",
         "address": "深圳市宝安区石岩街道水田社区长城路石岩食品站厂房1号201"
@@ -82,13 +86,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "4f94c65d25c1ab8a8e9c34e808a9efadc63eec26202a98ba1bb2f3aa1c1a54dc",
-      "media_ref": "opf-media://sha256/4f94c65d25c1ab8a8e9c34e808a9efadc63eec26202a98ba1bb2f3aa1c1a54dc",
+      "cropped_sha256": "88f8c71e9e721e0f5e08937206dd19b01f578929ab23361015b3753f4d4e3ea9",
+      "media_ref": "opf-media://sha256/88f8c71e9e721e0f5e08937206dd19b01f578929ab23361015b3753f4d4e3ea9",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-minced-pork-70-30-300g",
-      "evidence_id": "sha256:4f94c65d25c1ab8a8e9c34e808a9efadc63eec26202a98ba1bb2f3aa1c1a54dc"
+      "evidence_id": "sha256:88f8c71e9e721e0f5e08937206dd19b01f578929ab23361015b3753f4d4e3ea9"
     }
   ],
   "revisions": [
@@ -99,7 +103,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:4f94c65d25c1ab8a8e9c34e808a9efadc63eec26202a98ba1bb2f3aa1c1a54dc"
+        "sha256:88f8c71e9e721e0f5e08937206dd19b01f578929ab23361015b3753f4d4e3ea9"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
@@ -128,5 +132,5 @@
     }
   ],
   "core_fingerprint": "sha256:c711c6274213ba2dc1f668c63ebc02a252f26da0a9f920aea510ebe0b9763171",
-  "label_fingerprint": "sha256:25b5a79b312c1c16ed083f2fd9f7f7f12ef7c03fdaf94df183ae3f039d0ade73"
+  "label_fingerprint": "sha256:e20ffd1be0ba150f663d898cefee9dfc0e6ba5ccd5b6893833efabf458e1c703"
 }

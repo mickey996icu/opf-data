@@ -58,6 +58,10 @@
     },
     "parties": [
       {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
         "role": "manufacturer",
         "name": "广东超美农业发展有限公司",
         "address": "广东省东莞市塘厦镇林英路3号3栋"
@@ -89,13 +93,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "a7d5fe9278d4ecd0a0cbcd4de0d56a0a835fe9482a10c8e9d3e665d0df053701",
-      "media_ref": "opf-media://sha256/a7d5fe9278d4ecd0a0cbcd4de0d56a0a835fe9482a10c8e9d3e665d0df053701",
+      "cropped_sha256": "2c0d9972c4d89e3bf4ce28ee6089597d0b8979469b88cb124e2c6d36984be259",
+      "media_ref": "opf-media://sha256/2c0d9972c4d89e3bf4ce28ee6089597d0b8979469b88cb124e2c6d36984be259",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-free-range-chicken-1kg",
-      "evidence_id": "sha256:a7d5fe9278d4ecd0a0cbcd4de0d56a0a835fe9482a10c8e9d3e665d0df053701"
+      "evidence_id": "sha256:2c0d9972c4d89e3bf4ce28ee6089597d0b8979469b88cb124e2c6d36984be259"
     }
   ],
   "revisions": [
@@ -106,7 +110,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:a7d5fe9278d4ecd0a0cbcd4de0d56a0a835fe9482a10c8e9d3e665d0df053701"
+        "sha256:2c0d9972c4d89e3bf4ce28ee6089597d0b8979469b88cb124e2c6d36984be259"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
@@ -135,5 +139,5 @@
     }
   ],
   "core_fingerprint": "sha256:99c37c310dfa90fa6e0c0e37e49ef6f9fa057e10c3426af1962599bc54c7bbed",
-  "label_fingerprint": "sha256:56924c71f893aa23157767854c1cb1b7f03d4305a6733b70ef520de66f7b0776"
+  "label_fingerprint": "sha256:a5894cebd43fc62b2b01b22cd1867de4c7d71f826e9e6725f6d50f822e8de257"
 }

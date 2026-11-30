@@ -58,6 +58,10 @@
     },
     "parties": [
       {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
         "role": "manufacturer",
         "name": "深圳市联众食品有限公司",
         "address": "深圳市宝安区石岩街道水田社区长城路石岩食品站厂房1号201"
@@ -82,13 +86,13 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "16df79191799c34d522ca63c0029da8e4751a303e628e7afe1667c96f4fec598",
-      "media_ref": "opf-media://sha256/16df79191799c34d522ca63c0029da8e4751a303e628e7afe1667c96f4fec598",
+      "cropped_sha256": "1bc9576253deecb4dd635ae65392d46ec8ab46e6d67acc6e5341e0e0198e6c31",
+      "media_ref": "opf-media://sha256/1bc9576253deecb4dd635ae65392d46ec8ab46e6d67acc6e5341e0e0198e6c31",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-pork-spare-ribs-400g",
-      "evidence_id": "sha256:16df79191799c34d522ca63c0029da8e4751a303e628e7afe1667c96f4fec598"
+      "evidence_id": "sha256:1bc9576253deecb4dd635ae65392d46ec8ab46e6d67acc6e5341e0e0198e6c31"
     }
   ],
   "revisions": [
@@ -99,7 +103,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:16df79191799c34d522ca63c0029da8e4751a303e628e7afe1667c96f4fec598"
+        "sha256:1bc9576253deecb4dd635ae65392d46ec8ab46e6d67acc6e5341e0e0198e6c31"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
@@ -128,5 +132,5 @@
     }
   ],
   "core_fingerprint": "sha256:eff23285cca7b51e35f1af0a7d33cd9c736270b6650bc7afb89a4f618e399b1c",
-  "label_fingerprint": "sha256:0f783e40b7634665f8e24544c189baa556b3dffd03b2c324f06b42f2df04bc3f"
+  "label_fingerprint": "sha256:b2e7c5ac28bb2308161e7d6c2658fc86a9ae5e9d18bea59c5ff1493cc76de768"
 }

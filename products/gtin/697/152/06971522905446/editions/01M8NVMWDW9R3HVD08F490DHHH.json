@@ -177,23 +177,20 @@
       "QB/T 5471"
     ],
     "storage_text": "0~4℃冷藏保存",
-    "usage_text": "推荐食用方法:锅内放油,酿菜肉馅面朝下,小火煎至表面微黄,根据个人口味加入芡汁,中小火收汁,焖至汤汁浓稠即可出锅。",
-    "claims_text": [
-      "儿童青少年应避免过量摄入盐油糖。"
-    ]
+    "usage_text": "推荐食用方法:锅内放油,酿菜肉馅面朝下,小火煎至表面微黄,根据个人口味加入芡汁,中小火收汁,焖至汤汁浓稠即可出锅。"
   },
   "evidence": [
     {
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "d80ea7aee64136c142cea5b926127038c854615f334745f137df18f7af10e2bb",
-      "media_ref": "opf-media://sha256/d80ea7aee64136c142cea5b926127038c854615f334745f137df18f7af10e2bb",
+      "cropped_sha256": "8946f79e01bed7f348a0115640386730fbdf281d6611d6c76942c40b2ed9392e",
+      "media_ref": "opf-media://sha256/8946f79e01bed7f348a0115640386730fbdf281d6611d6c76942c40b2ed9392e",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-lianzhong-stuffed-green-pepper-250g",
-      "evidence_id": "sha256:d80ea7aee64136c142cea5b926127038c854615f334745f137df18f7af10e2bb"
+      "evidence_id": "sha256:8946f79e01bed7f348a0115640386730fbdf281d6611d6c76942c40b2ed9392e"
     }
   ],
   "revisions": [
@@ -204,7 +201,7 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:d80ea7aee64136c142cea5b926127038c854615f334745f137df18f7af10e2bb"
+        "sha256:8946f79e01bed7f348a0115640386730fbdf281d6611d6c76942c40b2ed9392e"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"

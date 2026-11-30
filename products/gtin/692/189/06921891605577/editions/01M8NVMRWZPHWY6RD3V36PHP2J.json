@@ -111,6 +111,10 @@
     },
     "parties": [
       {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
         "role": "manufacturer",
         "name": "金华口口福食品有限公司",
         "address": "中国(浙江)自由贸易试验区金华市金东区孝顺镇朝晖西路239号",
@@ -146,37 +150,37 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "other",
-      "cropped_sha256": "530257edf65834c6b19a85ec091feada51817c0db5b5c6d129137d23280b3f49",
-      "media_ref": "opf-media://sha256/530257edf65834c6b19a85ec091feada51817c0db5b5c6d129137d23280b3f49",
+      "cropped_sha256": "f04bf29dac615f4fffcd2f089fad165cd76938a3961b2e48b63710327ea73faa",
+      "media_ref": "opf-media://sha256/f04bf29dac615f4fffcd2f089fad165cd76938a3961b2e48b63710327ea73faa",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-sunflower-seeds-240g",
-      "evidence_id": "sha256:530257edf65834c6b19a85ec091feada51817c0db5b5c6d129137d23280b3f49"
+      "evidence_id": "sha256:f04bf29dac615f4fffcd2f089fad165cd76938a3961b2e48b63710327ea73faa"
     },
     {
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "nutrition_table",
-      "cropped_sha256": "cbba503fd2a35e7cd339c74986ef82487f6c023ccafed832660333772c2c11d3",
-      "media_ref": "opf-media://sha256/cbba503fd2a35e7cd339c74986ef82487f6c023ccafed832660333772c2c11d3",
+      "cropped_sha256": "50a47a7a26d90b38f79c87d2f208333628bb8986ec21fe91adeae285523e1f34",
+      "media_ref": "opf-media://sha256/50a47a7a26d90b38f79c87d2f208333628bb8986ec21fe91adeae285523e1f34",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-sunflower-seeds-240g",
-      "evidence_id": "sha256:cbba503fd2a35e7cd339c74986ef82487f6c023ccafed832660333772c2c11d3"
+      "evidence_id": "sha256:50a47a7a26d90b38f79c87d2f208333628bb8986ec21fe91adeae285523e1f34"
     },
     {
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "barcode_net_content",
-      "cropped_sha256": "dd027d5dded057bc8a0dc0b2358fc097dcc9b1ccbcf421bdefda56014122b7b1",
-      "media_ref": "opf-media://sha256/dd027d5dded057bc8a0dc0b2358fc097dcc9b1ccbcf421bdefda56014122b7b1",
+      "cropped_sha256": "21d6a527c8582a26d6e761020fabde3d7047528254f10696a1268668fd658133",
+      "media_ref": "opf-media://sha256/21d6a527c8582a26d6e761020fabde3d7047528254f10696a1268668fd658133",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-11-30",
       "vintage_month": "2026-11",
       "specimen_id": "sp-ms-sunflower-seeds-240g",
-      "evidence_id": "sha256:dd027d5dded057bc8a0dc0b2358fc097dcc9b1ccbcf421bdefda56014122b7b1"
+      "evidence_id": "sha256:21d6a527c8582a26d6e761020fabde3d7047528254f10696a1268668fd658133"
     }
   ],
   "revisions": [
@@ -187,9 +191,9 @@
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
-        "sha256:530257edf65834c6b19a85ec091feada51817c0db5b5c6d129137d23280b3f49",
-        "sha256:cbba503fd2a35e7cd339c74986ef82487f6c023ccafed832660333772c2c11d3",
-        "sha256:dd027d5dded057bc8a0dc0b2358fc097dcc9b1ccbcf421bdefda56014122b7b1"
+        "sha256:f04bf29dac615f4fffcd2f089fad165cd76938a3961b2e48b63710327ea73faa",
+        "sha256:50a47a7a26d90b38f79c87d2f208333628bb8986ec21fe91adeae285523e1f34",
+        "sha256:21d6a527c8582a26d6e761020fabde3d7047528254f10696a1268668fd658133"
       ],
       "patch": [],
       "reason": "Batch 16 Walmart fresh produce, sunflower seeds, and chilled meats"
@@ -332,5 +336,5 @@
     }
   ],
   "core_fingerprint": "sha256:62c2210d6e68d856f493e587e0eea4ec45add64355efd912084e6fb5ef9a6f05",
-  "label_fingerprint": "sha256:f8c8098408a0967c4bca1a2515dd8eb1b76940141e02c3e3bf32300295cc14d2"
+  "label_fingerprint": "sha256:2da45ab385fffe6aeefbade6e4984ff513615283884a0abd3267aeddef8d7979"
 }
