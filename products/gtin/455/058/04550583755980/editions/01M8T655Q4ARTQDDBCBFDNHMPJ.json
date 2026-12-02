@@ -1,0 +1,353 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:04550583755980",
+  "edition_id": "01M8T655Q4ARTQDDBCBFDNHMPJ",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "130",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "175",
+          "unit": "kJ",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "10.3",
+          "unit": "g",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "80",
+          "unit": "mg",
+          "nrv_pct": "4"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "果葡糖浆"
+          },
+          {
+            "name": "荔枝汁",
+            "qualifier": "≥2%"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "麦芽糊精"
+          },
+          {
+            "name": "魔芋粉",
+            "qualifier": "≥0.09%",
+            "children": [
+              {
+                "name": "蒟蒻粉"
+              }
+            ]
+          },
+          {
+            "name": "黄原胶",
+            "ins": "415",
+            "is_additive": true
+          },
+          {
+            "name": "卡拉胶",
+            "ins": "407",
+            "is_additive": true
+          },
+          {
+            "name": "刺槐豆胶",
+            "ins": "410",
+            "is_additive": true
+          },
+          {
+            "name": "速溶绿茶粉"
+          },
+          {
+            "name": "柠檬酸",
+            "ins": "330",
+            "is_additive": true
+          },
+          {
+            "name": "柠檬酸钠",
+            "ins": "331(iii)",
+            "is_additive": true
+          },
+          {
+            "name": "氯化钾",
+            "ins": "508",
+            "is_additive": true
+          },
+          {
+            "name": "食用香精"
+          },
+          {
+            "name": "安赛蜜",
+            "ins": "950",
+            "is_additive": true
+          },
+          {
+            "name": "三氯蔗糖",
+            "ins": "955",
+            "is_additive": true
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "MUJI",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "荔枝白茶味蒟蒻果冻"
+      },
+      {
+        "lang": "en",
+        "text": "Litchi White Tea Flavored Konjac Jelly"
+      }
+    ],
+    "declared_category": "果味型",
+    "net_content_label": "130克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、果葡糖浆、荔枝汁≥2%、白砂糖、麦芽糊精、魔芋粉(蒟蒻粉)≥0.09%、黄原胶、卡拉胶、刺槐豆胶、速溶绿茶粉、柠檬酸、柠檬酸钠、氯化钾、食用香精、安赛蜜、三氯蔗糖。"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "福建省泉州市",
+      "raw_text": "福建省泉州市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "无印良品(上海)商业有限公司",
+        "address": "上海市静安区南京西路1601号35楼"
+      },
+      {
+        "role": "manufacturer",
+        "name": "福建亲亲股份有限公司",
+        "address": "福建省泉州市晋江经济开发区(五里园)中源路29号",
+        "license": "SC11335058203356"
+      }
+    ],
+    "product_standard": [
+      "GB/T 19883"
+    ],
+    "shelf_life": {
+      "value": "9",
+      "unit": "month",
+      "label": "9个月"
+    },
+    "storage_text": "请避免阳光直射,并请在28℃以下的阴凉处保存。",
+    "usage_text": "勿一口吞食;三岁以下儿童不宜食用,老人儿童须监护下食用。",
+    "claims_text": [
+      "口感爽滑的果冻中 荔枝果汁与白茶香气交融 清新果茶口味。",
+      "●开封后请尽快享用。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "165b5024d854bd7dc9158b7460d76a136d58a4e6ba518ed59acbb511726c8301",
+      "media_ref": "opf-media://sha256/165b5024d854bd7dc9158b7460d76a136d58a4e6ba518ed59acbb511726c8301",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-07",
+      "evidence_id": "sha256:165b5024d854bd7dc9158b7460d76a136d58a4e6ba518ed59acbb511726c8301",
+      "specimen_id": "sp-01m8t655q3"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "275ab9eb1d2239acfd4f5dcb19729a8ed69baf53623206567f24f3ef9e9df71a",
+      "media_ref": "opf-media://sha256/275ab9eb1d2239acfd4f5dcb19729a8ed69baf53623206567f24f3ef9e9df71a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-07",
+      "evidence_id": "sha256:275ab9eb1d2239acfd4f5dcb19729a8ed69baf53623206567f24f3ef9e9df71a",
+      "specimen_id": "sp-01m8t655q3"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:33:26Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:165b5024d854bd7dc9158b7460d76a136d58a4e6ba518ed59acbb511726c8301",
+        "sha256:275ab9eb1d2239acfd4f5dcb19729a8ed69baf53623206567f24f3ef9e9df71a"
+      ],
+      "patch": [],
+      "reason": "Batch 20 add MUJI litchi white tea konjac jelly 130g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "175",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "10.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "80",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "41.8",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.2",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "330",
+      "331(iii)",
+      "407",
+      "410",
+      "415",
+      "508",
+      "950",
+      "955"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "130",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "227.5",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "0.65",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "0.65",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "13.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "104",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "54.3",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.26",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:c32cd1978e54492042772e3039c696bac5d27f213f880ff231a158ba75b01c6b",
+  "label_fingerprint": "sha256:ff33424d07a22ff600e09dc292f92d948d931d4bc53f4d231e63faf3d6c33b3b"
+}

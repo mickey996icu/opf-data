@@ -1,0 +1,326 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:04550344295700",
+  "edition_id": "01M8T656FRCV5K3DJ7H40JMYHJ",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "500",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "0",
+          "unit": "kJ",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "6",
+          "unit": "mg",
+          "nrv_pct": "0"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "黑大豆",
+            "allergens": [
+              "soybeans"
+            ]
+          },
+          {
+            "name": "维生素C",
+            "ins": "300",
+            "is_additive": true
+          },
+          {
+            "name": "抗坏血酸钠",
+            "ins": "301",
+            "is_additive": true
+          },
+          {
+            "name": "蔗糖脂肪酸酯",
+            "ins": "473",
+            "is_additive": true
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "soybeans"
+      ],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "MUJI",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "无印良品黑豆味植物饮料"
+      },
+      {
+        "lang": "ja",
+        "text": "ノンカフェイン 黒豆茶"
+      },
+      {
+        "lang": "en",
+        "text": "Caffeine-Free Black Soybeans Tea"
+      }
+    ],
+    "net_content_label": "500mL",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、黑大豆、维生素C、抗坏血酸钠、蔗糖脂肪酸酯"
+      }
+    ],
+    "allergens_raw_text": "致敏物质提示: 含有大豆成分",
+    "origin": {
+      "country": "JP",
+      "raw_text": "日本"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "无印良品(上海)商业有限公司",
+        "address": "上海市静安区南京西路1601号越洋国际广场35楼"
+      }
+    ],
+    "storage_text": "请避开阳光直射及高温多湿的环境保存。",
+    "claims_text": [
+      "在华注册编号: CJPN24092112230024",
+      "黒豆を焙煎し、甘さと香りを引き出しました。香ばしい味わいのノンカフェイン茶です。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "4e2ae3433f71cc8553a8a4d85180d03bebddcd3be314bd2a6ea9a129be066eaa",
+      "media_ref": "opf-media://sha256/4e2ae3433f71cc8553a8a4d85180d03bebddcd3be314bd2a6ea9a129be066eaa",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-08",
+      "evidence_id": "sha256:4e2ae3433f71cc8553a8a4d85180d03bebddcd3be314bd2a6ea9a129be066eaa",
+      "specimen_id": "sp-01m8t656fr"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "c04f2dfe7ab813a22904068436abee5a66de517f666f2a43fca8e10ba0366ab3",
+      "media_ref": "opf-media://sha256/c04f2dfe7ab813a22904068436abee5a66de517f666f2a43fca8e10ba0366ab3",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-08",
+      "evidence_id": "sha256:c04f2dfe7ab813a22904068436abee5a66de517f666f2a43fca8e10ba0366ab3",
+      "specimen_id": "sp-01m8t656fr"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "2b6c9f027a92dcbde29cf7a40ddc419869c1ffb851b4e527585ffdb31d00c2d7",
+      "media_ref": "opf-media://sha256/2b6c9f027a92dcbde29cf7a40ddc419869c1ffb851b4e527585ffdb31d00c2d7",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-08",
+      "evidence_id": "sha256:2b6c9f027a92dcbde29cf7a40ddc419869c1ffb851b4e527585ffdb31d00c2d7",
+      "specimen_id": "sp-01m8t656fr"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:33:26Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:4e2ae3433f71cc8553a8a4d85180d03bebddcd3be314bd2a6ea9a129be066eaa",
+        "sha256:c04f2dfe7ab813a22904068436abee5a66de517f666f2a43fca8e10ba0366ab3",
+        "sha256:2b6c9f027a92dcbde29cf7a40ddc419869c1ffb851b4e527585ffdb31d00c2d7"
+      ],
+      "patch": [],
+      "reason": "Batch 20 add MUJI caffeine-free black soybeans tea 500mL"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "qualifier": "<",
+        "value": "17",
+        "unit": "kJ",
+        "basis": "regulatory_upper_bound"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "6",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "4.06",
+        "unit": "kcal",
+        "basis": "regulatory_upper_bound",
+        "qualifier": "<"
+      },
+      "salt_equivalent": {
+        "value": "0.02",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "300",
+      "301",
+      "473"
+    ],
+    "allergens": {
+      "contains": [
+        "soybeans"
+      ],
+      "declared_contains": [
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "500",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "85",
+          "unit": "kJ",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "protein": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "30",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "20.3",
+          "unit": "kcal",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "salt_equivalent": {
+          "value": "0.1",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "energy_kj",
+      "detail": "Declared 0 kJ under CN/GB28050-2011 zero-threshold rule implies <17 kJ/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "carbs_available",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:01f5aadea9584d05ef6f29d123f1bd068376b17c7b5c9979ff0f5e17ac0a1039",
+  "label_fingerprint": "sha256:60994a3d76a35e48635c72d08197d6b1fab38ce5f4b1f006b15a40fbd5c6a026"
+}
