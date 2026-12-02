@@ -62,17 +62,113 @@
         "lang": "zh-Hans",
         "nodes": [
           {
-            "name": "草莓汁饮料",
-            "functional_class": "干酪制品",
+            "name": "干酪制品",
             "children": [
+              {
+                "name": "草莓汁饮料",
+                "children": [
+                  {
+                    "name": "水"
+                  },
+                  {
+                    "name": "白砂糖"
+                  },
+                  {
+                    "name": "浓缩草莓泥"
+                  },
+                  {
+                    "name": "乙酰化双淀粉己二酸酯",
+                    "ins": "1422",
+                    "is_additive": true
+                  },
+                  {
+                    "name": "浓缩胡萝卜汁"
+                  },
+                  {
+                    "name": "食用香精"
+                  },
+                  {
+                    "name": "浓缩红薯汁"
+                  },
+                  {
+                    "name": "柠檬酸",
+                    "ins": "330",
+                    "is_additive": true
+                  }
+                ]
+              },
+              {
+                "name": "干酪",
+                "allergens": [
+                  "milk"
+                ],
+                "children": [
+                  {
+                    "name": "生牛乳",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "稀奶油",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "乳酸乳球菌乳亚种",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "肠膜明串珠菌肠膜亚种"
+                  },
+                  {
+                    "name": "乳酸乳球菌乳亚种",
+                    "allergens": [
+                      "milk"
+                    ],
+                    "children": [
+                      {
+                        "name": "双乙酰型"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "乳脂乳球菌",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "乳凝块酶",
+                    "allergens": [
+                      "milk"
+                    ]
+                  }
+                ]
+              },
               {
                 "name": "水"
               },
               {
-                "name": "白砂糖"
+                "name": "发酵稀奶油",
+                "allergens": [
+                  "milk"
+                ]
               },
               {
-                "name": "浓缩草莓泥"
+                "name": "浓缩牛奶蛋白",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "乳矿物盐",
+                "allergens": [
+                  "milk"
+                ]
               },
               {
                 "name": "乙酰化双淀粉己二酸酯",
@@ -80,13 +176,9 @@
                 "is_additive": true
               },
               {
-                "name": "浓缩胡萝卜汁"
-              },
-              {
-                "name": "食用香精"
-              },
-              {
-                "name": "浓缩红薯汁"
+                "name": "六偏磷酸钠",
+                "ins": "452(i)",
+                "is_additive": true
               },
               {
                 "name": "柠檬酸",
@@ -96,112 +188,33 @@
             ]
           },
           {
-            "name": "干酪",
-            "allergens": [
-              "milk"
-            ],
+            "name": "赠送谷物饼干",
             "children": [
               {
-                "name": "生牛乳",
+                "name": "小麦粉",
                 "allergens": [
-                  "milk"
+                  "gluten_cereals"
                 ]
               },
               {
-                "name": "稀奶油",
+                "name": "葵花籽油"
+              },
+              {
+                "name": "食用盐"
+              },
+              {
+                "name": "酵母"
+              },
+              {
+                "name": "大麦麦芽粉",
                 "allergens": [
-                  "milk"
+                  "gluten_cereals"
                 ]
               },
               {
-                "name": "乳酸乳球菌乳亚种",
-                "allergens": [
-                  "milk"
-                ]
-              },
-              {
-                "name": "肠膜明串珠菌肠膜亚种"
-              },
-              {
-                "name": "乳酸乳球菌乳亚种",
-                "allergens": [
-                  "milk"
-                ],
-                "children": [
-                  {
-                    "name": "双乙酰型"
-                  }
-                ]
-              },
-              {
-                "name": "乳脂乳球菌",
-                "allergens": [
-                  "milk"
-                ]
-              },
-              {
-                "name": "乳凝块酶",
-                "allergens": [
-                  "milk"
-                ]
+                "name": "食用香精"
               }
             ]
-          },
-          {
-            "name": "水"
-          },
-          {
-            "name": "发酵稀奶油",
-            "allergens": [
-              "milk"
-            ]
-          },
-          {
-            "name": "浓缩牛奶蛋白",
-            "allergens": [
-              "milk"
-            ]
-          },
-          {
-            "name": "乳矿物盐",
-            "allergens": [
-              "milk"
-            ]
-          },
-          {
-            "name": "乙酰化双淀粉己二酸酯",
-            "ins": "1422",
-            "is_additive": true
-          },
-          {
-            "name": "六偏磷酸钠",
-            "ins": "452(i)",
-            "is_additive": true
-          },
-          {
-            "name": "小麦粉",
-            "functional_class": "柠檬酸。赠送谷物饼干",
-            "allergens": [
-              "gluten_cereals"
-            ]
-          },
-          {
-            "name": "葵花籽油"
-          },
-          {
-            "name": "食用盐"
-          },
-          {
-            "name": "酵母"
-          },
-          {
-            "name": "大麦麦芽粉",
-            "allergens": [
-              "gluten_cereals"
-            ]
-          },
-          {
-            "name": "食用香精"
           }
         ]
       }
@@ -218,6 +231,11 @@
         "name": "干酪添加量",
         "value": "31",
         "unit": "%"
+      },
+      {
+        "name": "乳矿物盐添加量",
+        "value": "1.8",
+        "unit": "克/100克干酪制品"
       }
     ]
   },
@@ -278,12 +296,12 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "barcode_net_content",
-      "cropped_sha256": "c043aeec68a83cd41a3d972c4c9077e451da06050857df686af89deed2648986",
-      "media_ref": "opf-media://sha256/c043aeec68a83cd41a3d972c4c9077e451da06050857df686af89deed2648986",
+      "cropped_sha256": "eb1883564d739f7068e54fec83c2ef7637a580b0f1185f08e5a03901f17096a4",
+      "media_ref": "opf-media://sha256/eb1883564d739f7068e54fec83c2ef7637a580b0f1185f08e5a03901f17096a4",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-12-02",
       "vintage_month": "2026-05",
-      "evidence_id": "sha256:c043aeec68a83cd41a3d972c4c9077e451da06050857df686af89deed2648986",
+      "evidence_id": "sha256:eb1883564d739f7068e54fec83c2ef7637a580b0f1185f08e5a03901f17096a4",
       "specimen_id": "sp-01m8t7f841"
     }
   ],
@@ -296,7 +314,7 @@
       "provenance": "maintainer",
       "evidence_refs": [
         "sha256:da8e2ad846033df7dedaae7905c7f18bacaa80642a103dd92454c0cbfcec68f1",
-        "sha256:c043aeec68a83cd41a3d972c4c9077e451da06050857df686af89deed2648986"
+        "sha256:eb1883564d739f7068e54fec83c2ef7637a580b0f1185f08e5a03901f17096a4"
       ],
       "patch": [],
       "reason": "Batch 22 add Kiri strawberry cheese dip with breadsticks 105g"
@@ -422,6 +440,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:8c688eb0832e57a9b7f2b60b1b6e85b5a708a41002a94644fa2c376284848762",
-  "label_fingerprint": "sha256:2d3c4b1e1a21e8cfaf1301eff63e747cb682b042b7dab194f3c7ca0870d98085"
+  "core_fingerprint": "sha256:3054fd245d8ff9f904313e9c19a0bf885ff2a3875437b76eb3d054377cedc9b6",
+  "label_fingerprint": "sha256:d2c09f0c55b45d9e02c7b5eb8c4f863ccfe8850069c960931f577052893ecd85"
 }

@@ -63,17 +63,11 @@
         "nodes": [
           {
             "name": "干酪",
+            "qualifier": "干酪添加量55%",
             "allergens": [
               "milk"
             ],
             "children": [
-              {
-                "name": "干酪",
-                "qualifier": "添加量55%",
-                "allergens": [
-                  "milk"
-                ]
-              },
               {
                 "name": "生牛乳",
                 "allergens": [
@@ -157,7 +151,14 @@
         "milk"
       ],
       "may_contain": []
-    }
+    },
+    "special_indicators": [
+      {
+        "name": "干酪添加量",
+        "value": "55",
+        "unit": "%"
+      }
+    ]
   },
   "attributes": {
     "brand": "Kiri",
@@ -370,6 +371,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:10c7883aaa420b348ed1034cf1d67f4d2d6bd9578c2e29cd81190a4000961b5e",
-  "label_fingerprint": "sha256:3feb4493a0b3564e47787bc91fe9160b67152324abdad1b0455d365d827883d1"
+  "core_fingerprint": "sha256:3ac757f124036369d96ed6569c96572374649901e7ff1633c0b9811b167cee53",
+  "label_fingerprint": "sha256:ad4be33c99c026580ef7a824121b3df2c662e79ee1828e8c772193462c68ad72"
 }
