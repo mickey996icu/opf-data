@@ -2,7 +2,7 @@
 
 **[English](README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md)** · **[🌐 Web Explorer & API statica](https://mickey996icu.github.io/opf-data/)** · **[🖼️ Archivio etichette (`opf-media`)](https://github.com/mickey996icu/opf-media)** · **[🧰 Strumenti e Agent Skill (`open-packaged-food`)](https://github.com/mickey996icu/open-packaged-food)**
 
-Questo repository è il database aperto canonico di **OpenPackagedFood (`opf` v0.2)**: contiene schede prodotto JSON verificate (`products/`), correzioni da registri ufficiali (`overlays/`), l'API statica `/v1/` senza autenticazione su GitHub Pages e il Web Explorer in 7 lingue. I ritagli fotografici delle etichette risiedono separatamente in [`opf-media`](https://github.com/mickey996icu/opf-media) (`opf-media://sha256/<hex>`).
+Questo repository è il database aperto canonico di **OpenPackagedFood (`opf` v0.3)**: contiene schede prodotto JSON verificate (`products/`), correzioni da registri ufficiali (`overlays/`), l'API statica `/v1/` senza autenticazione su GitHub Pages e il Web Explorer in 7 lingue. I ritagli fotografici delle etichette risiedono separatamente in [`opf-media`](https://github.com/mickey996icu/opf-media) (`opf-media://sha256/<hex>`).
 
 > **Inizializzazione pulita (`products/.gitkeep`)**: `opf-data` parte pulito con `0` record fittizi e accetta esclusivamente prodotti reali supportati da ritagli d'etichetta o registri pubblici CC0.
 
@@ -34,4 +34,4 @@ Questo repository è il database aperto canonico di **OpenPackagedFood (`opf` v0
    ```
    > ⚠️ **Ordine di merge obbligatorio**: dopo `git commit -s` e `git push` in entrambi i repo, **eseguire il merge prima sulla PR `opf-media`**, poi sulla PR `opf-data` (`opf check-media-refs`).
 2. **Automazione opzionale (`uvx` + `gh`)**:
-   `uvx --from git+https://github.com/mickey996icu/open-packaged-food@v0.2.6 opf pr --input draft.json --photo ...` resta disponibile come scorciatoia opzionale (le PR esterne impostano automaticamente `provenance: "external_contributor"`). Vedi [CONTRIBUTING.md](https://github.com/mickey996icu/open-packaged-food/blob/main/CONTRIBUTING.md), [Guida ODbL](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/ODbL-GUIDE.md) e [Limiti dei dati](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/DATA-LIMITATIONS.md).
+   `uvx --from git+https://github.com/mickey996icu/open-packaged-food@v0.3.7 opf pr --input draft.json --photo ...` resta disponibile come scorciatoia opzionale (le PR esterne impostano automaticamente `provenance: "external_contributor"`). Vedi [CONTRIBUTING.md](https://github.com/mickey996icu/open-packaged-food/blob/main/CONTRIBUTING.md), [Guida ODbL](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/ODbL-GUIDE.md) e [Limiti dei dati](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/DATA-LIMITATIONS.md).

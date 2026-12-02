@@ -1,8 +1,8 @@
 # OpenPackagedFood 数据仓库（`opf-data`）
 
-**[English](README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md)** · **[🌐 在线检索网页与复杂筛选台](https://mickey996icu.github.io/opf-data/)** · **[🖼️ 标签图片媒体仓 (`opf-media`)](https://github.com/mickey996icu/opf-media)** · **[🧰 规范、CLI 工具链与 Agent Skill (`open-packaged-food`)](https://github.com/mickey996icu/open-packaged-food)**
+**[English](README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md)** · **[🌐 在线检索网页与复杂筛选台](https://mickey996icu.github.io/opf-data/)** · **[📸 实拍与建模指南](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/CAPTURE-AND-MODELING-GUIDE.zh-CN.md)** · **[🖼️ 标签图片媒体仓 (`opf-media`)](https://github.com/mickey996icu/opf-media)** · **[🧰 规范、CLI 工具链与 Agent Skill (`open-packaged-food`)](https://github.com/mickey996icu/open-packaged-food)**
 
-本仓库是 **OpenPackagedFood (`opf` v0.2)** 的官方开放数据库仓库，负责托管按目录拆分、附带标签裁剪照片或官方公开依据的工业预包装食品 JSON 记录（`products/`）、官方数据源勘误补丁（`overlays/`），以及由 GitHub Actions 自动编译发布的零鉴权静态 API（`/v1/`）与 7 语言检索网页。所有标签裁剪证据图均隔离托管于独立的 [`opf-media`](https://github.com/mickey996icu/opf-media) 仓库（通过 `opf-media://sha256/<hex>` 逻辑 URI 解耦，避免 Git 历史膨胀）。
+本仓库是 **OpenPackagedFood (`opf` v0.3)** 的官方开放数据库仓库，负责托管按目录拆分、附带标签裁剪照片或官方公开依据的工业预包装食品 JSON 记录（`products/`）、官方数据源勘误补丁（`overlays/`），以及由 GitHub Actions 自动编译发布的零鉴权静态 API（`/v1/`）与 9 语言检索网页。所有标签裁剪证据图均隔离托管于独立的 [`opf-media`](https://github.com/mickey996icu/opf-media) 仓库（通过 `opf-media://sha256/<hex>` 逻辑 URI 解耦，避免 Git 历史膨胀）。
 
 > **零虚构纯净初始化（`products/.gitkeep`）**：`opf-data` 仓库以 `0` 条占位记录纯净初始化，不预先填充任何无实拍或官方依据的商业品牌数据；`products/` 下仅接纳附带裁剪标签照片或 CC0 官方开放库依据的真实商品投稿。
 
@@ -10,7 +10,7 @@
 
 ## 在线入口与三仓库体系
 
-- **在线检索网页与静态 API 根地址**：[https://mickey996icu.github.io/opf-data/](https://mickey996icu.github.io/opf-data/)（面向普通用户的只读检索与纯静态本地扫码网页，支持 7 语与浅色/深色主题）
+- **在线检索网页与静态 API 根地址**：[https://mickey996icu.github.io/opf-data/](https://mickey996icu.github.io/opf-data/)（面向普通用户的只读检索与纯静态本地扫码网页，支持 9 语与浅色/深色主题）
 - **配套媒体仓（裁剪 WebP 证据图）**：[`mickey996icu/opf-media`](https://github.com/mickey996icu/opf-media)
 - **规范、CLI 工具链与 AI Agent Skill**：[`mickey996icu/open-packaged-food`](https://github.com/mickey996icu/open-packaged-food)
 - **开源许可与数据边界**：[**ODbL-1.0**（数据库）/ **DbCL-1.0**（内容）](LICENSE-DATA) · [**CC BY-SA 4.0**（裁剪标签证据图）](LICENSE-MEDIA) · [**数据局限性说明**](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/DATA-LIMITATIONS.zh-CN.md) · [**报告勘误 / 撤回**](https://github.com/mickey996icu/opf-data/issues/new?template=data_errata.yml)
@@ -44,7 +44,7 @@ curl -s https://mickey996icu.github.io/opf-data/v1/gtin/000/000/00000000000017.j
 
 ### 3. 完整历史与索引端点
 
-- **全局元数据与统计**：`/v1/meta.json`（含 `opf_schema: "0.2"`、`media_base_url`、`counts_by_resolution`、`counts_by_evidence_level`、`counts_by_market`）
+- **全局元数据与统计**：`/v1/meta.json`（含 `opf_schema: "0.3"`、`media_base_url`、`counts_by_resolution`、`counts_by_evidence_level`、`counts_by_market`）
 - **完整版商品文档（`.full.json`）**：`/v1/gtin/{p1}/{p2}/{gtin14}.full.json`（包含原始 `core.nutrition_declared`、带网页高亮区间的 `ingredients_tree_annotated`、`evidence[]` 只增不改佐证明细，以及供 `<edition_id>@<rev>` 重建的双向 RFC 6902 `revisions[]`）
 - **无全球条码 pre-packaged 商品（`opf:`）**：`/v1/opf/{brand}/{product}/{spec}.json` 与 `.full.json`
 - **品牌索引目录**：`/v1/index/brands.json` $\rightarrow$ `/v1/index/brand/{brand_slug}.json`
@@ -57,7 +57,7 @@ curl -s https://mickey996icu.github.io/opf-data/v1/gtin/000/000/00000000000017.j
 > **普通用户与开发者边界**：
 > - [在线检索网页](https://mickey996icu.github.io/opf-data/)仅面向普通消费者提供**只读检索与纯前端本地扫码查询**；
 > - 面向普通用户的投稿将在**第二阶段**部署 `OPF_SUBMIT_URL` HTTP Relay 后经由 AI Agent 开放；
-> - **第一阶段仅开放开发者贡献通道**，统一走纯 Git 三仓 PR 协作流程（详见 [`CONTRIBUTING.zh-CN.md`](https://github.com/mickey996icu/open-packaged-food/blob/main/CONTRIBUTING.zh-CN.md)）。
+> - **第一阶段仅开放开发者贡献通道**，统一走纯 Git 三仓 PR 协作流程（详见 [`CONTRIBUTING.zh-CN.md`](https://github.com/mickey996icu/open-packaged-food/blob/main/CONTRIBUTING.zh-CN.md) 与 **[《实拍裁图与数据建模实操指南》](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/CAPTURE-AND-MODELING-GUIDE.zh-CN.md)**）。
 
 ### 主路径：纯 Git 双仓 PR 流程
 
@@ -91,7 +91,7 @@ curl -s https://mickey996icu.github.io/opf-data/v1/gtin/000/000/00000000000017.j
 已安装 `uvx` 且完成 `gh auth login` 的开发者，也可选用 `opf pr` 一键自动化提交双 PR：
 
 ```bash
-uvx --from git+https://github.com/mickey996icu/open-packaged-food@v0.2.6 \
+uvx --from git+https://github.com/mickey996icu/open-packaged-food@v0.3.7 \
   opf pr --input draft.json \
   --photo nutrition_table=crop_nutrition.jpg \
   --photo ingredients_box=crop_ingredients.jpg \
@@ -100,7 +100,7 @@ uvx --from git+https://github.com/mickey996icu/open-packaged-food@v0.2.6 \
 
 ---
 
-## 目录存储结构（`products/`，Schema `0.2`）
+## 目录存储结构（`products/`，Schema `0.3`）
 
 ```text
 opf-data/

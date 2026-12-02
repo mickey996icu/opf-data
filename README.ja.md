@@ -2,7 +2,7 @@
 
 **[English](README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md)** · **[🌐 Web エクスプローラー & 静的 API](https://mickey996icu.github.io/opf-data/)** · **[🖼️ ラベル画像倉 (`opf-media`)](https://github.com/mickey996icu/opf-media)** · **[🧰 CLI・仕様・Agent Skill (`open-packaged-food`)](https://github.com/mickey996icu/open-packaged-food)**
 
-本リポジトリは **OpenPackagedFood (`opf` v0.2)** の公式オープンデータベースです。ディレクトリ構造化された商品 JSON レコード（`products/`）、公的レジストリ補正オーバーレイ（`overlays/`）、GitHub Pages 上の認証不要静的 API（`/v1/`）および 7 言語対応 Web エクスプローラーを提供します。ラベルの切り抜き画像バイナリは [`opf-media`](https://github.com/mickey996icu/opf-media) に分離保管され、`opf-media://sha256/<hex>` で参照されます。
+本リポジトリは **OpenPackagedFood (`opf` v0.3)** の公式オープンデータベースです。ディレクトリ構造化された商品 JSON レコード（`products/`）、公的レジストリ補正オーバーレイ（`overlays/`）、GitHub Pages 上の認証不要静的 API（`/v1/`）および 7 言語対応 Web エクスプローラーを提供します。ラベルの切り抜き画像バイナリは [`opf-media`](https://github.com/mickey996icu/opf-media) に分離保管され、`opf-media://sha256/<hex>` で参照されます。
 
 > **クリーン初期化 (`products/.gitkeep`)**: 本リポジトリは `0` 件のダミーなし初期状態で公開されており、コミュニティによる実物ラベル写真または CC0 公的レジストリ裏付けのある実在データのみを受け入れます。
 
@@ -34,4 +34,4 @@
    ```
    > ⚠️ 各リポジトリでブランチを作成して `git commit -s`・`git push` 後、**`opf-media` PR を必ず先にマージ**し、続いて `opf-data` PR をマージしてください（`opf check-media-refs` CI チェックのため）。
 2. **任意のワンステップ自動化 (`uvx` + `gh`)**：
-   `uvx --from git+https://github.com/mickey996icu/open-packaged-food@v0.2.6 opf pr --input draft.json --photo ...` もオプションで利用できます（外部 PR の `provenance` は自動で `"external_contributor"` になります）。詳細は [CONTRIBUTING.md](https://github.com/mickey996icu/open-packaged-food/blob/main/CONTRIBUTING.md)、[ODbL ガイド](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/ODbL-GUIDE.md) および [データ限界事項](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/DATA-LIMITATIONS.md) をご参照ください。
+   `uvx --from git+https://github.com/mickey996icu/open-packaged-food@v0.3.7 opf pr --input draft.json --photo ...` もオプションで利用できます（外部 PR の `provenance` は自動で `"external_contributor"` になります）。詳細は [CONTRIBUTING.md](https://github.com/mickey996icu/open-packaged-food/blob/main/CONTRIBUTING.md)、[ODbL ガイド](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/ODbL-GUIDE.md) および [データ限界事項](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/DATA-LIMITATIONS.md) をご参照ください。

@@ -211,7 +211,7 @@
       },
       "fat_saturated": {
         "qualifier": "<",
-        "value": "0.5",
+        "value": "0.1",
         "unit": "g",
         "basis": "regulatory_upper_bound"
       },
@@ -262,7 +262,7 @@
     {
       "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
       "field": "fat_saturated",
-      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.1 g/100g"
     },
     {
       "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
