@@ -1,0 +1,445 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:03073781144581",
+  "edition_id": "01M8T7F8410MVEX2H8TRQMC9JF",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "105",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1116",
+          "unit": "kJ",
+          "nrv_pct": "13"
+        },
+        {
+          "nutrient": "protein",
+          "value": "6.3",
+          "unit": "g",
+          "nrv_pct": "11"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "12.6",
+          "unit": "g",
+          "nrv_pct": "21"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "31.9",
+          "unit": "g",
+          "nrv_pct": "11"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "318",
+          "unit": "mg",
+          "nrv_pct": "16"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "391",
+          "unit": "mg",
+          "nrv_pct": "49"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "干酪制品",
+            "children": [
+              {
+                "name": "草莓汁饮料",
+                "children": [
+                  {
+                    "name": "水"
+                  },
+                  {
+                    "name": "白砂糖"
+                  },
+                  {
+                    "name": "浓缩草莓泥"
+                  },
+                  {
+                    "name": "乙酰化双淀粉己二酸酯",
+                    "ins": "1422",
+                    "is_additive": true
+                  },
+                  {
+                    "name": "浓缩胡萝卜汁"
+                  },
+                  {
+                    "name": "食用香精"
+                  },
+                  {
+                    "name": "浓缩红薯汁"
+                  },
+                  {
+                    "name": "柠檬酸",
+                    "ins": "330",
+                    "is_additive": true
+                  }
+                ]
+              },
+              {
+                "name": "干酪",
+                "allergens": [
+                  "milk"
+                ],
+                "children": [
+                  {
+                    "name": "生牛乳",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "稀奶油",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "乳酸乳球菌乳亚种",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "肠膜明串珠菌肠膜亚种"
+                  },
+                  {
+                    "name": "乳酸乳球菌乳亚种",
+                    "allergens": [
+                      "milk"
+                    ],
+                    "children": [
+                      {
+                        "name": "双乙酰型"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "乳脂乳球菌",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "乳凝块酶",
+                    "allergens": [
+                      "milk"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "水"
+              },
+              {
+                "name": "发酵稀奶油",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "浓缩牛奶蛋白",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "乳矿物盐",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "乙酰化双淀粉己二酸酯",
+                "ins": "1422",
+                "is_additive": true
+              },
+              {
+                "name": "六偏磷酸钠",
+                "ins": "452(i)",
+                "is_additive": true
+              },
+              {
+                "name": "柠檬酸",
+                "ins": "330",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "赠送谷物饼干",
+            "children": [
+              {
+                "name": "小麦粉",
+                "allergens": [
+                  "gluten_cereals"
+                ]
+              },
+              {
+                "name": "葵花籽油"
+              },
+              {
+                "name": "食用盐"
+              },
+              {
+                "name": "酵母"
+              },
+              {
+                "name": "大麦麦芽粉",
+                "allergens": [
+                  "gluten_cereals"
+                ]
+              },
+              {
+                "name": "食用香精"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "gluten_cereals",
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "special_indicators": [
+      {
+        "name": "干酪添加量",
+        "value": "31",
+        "unit": "%"
+      },
+      {
+        "name": "乳矿物盐添加量",
+        "value": "1.8",
+        "unit": "克/100克干酪制品"
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "Kiri",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "Kiri凯芮法棍酪酪 草莓味(奶酪制品)(赠送谷物饼干)"
+      }
+    ],
+    "net_content_label": "105克(干酪制品25克×3,赠送谷物饼干10克×3)",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "干酪制品: 草莓汁饮料(水, 白砂糖, 浓缩草莓泥, 乙酰化双淀粉己二酸酯, 浓缩胡萝卜汁, 食用香精, 浓缩红薯汁, 柠檬酸), 干酪(生牛乳, 稀奶油, 乳酸乳球菌乳亚种, 肠膜明串珠菌肠膜亚种, 乳酸乳球菌乳亚种(双乙酰型), 乳脂乳球菌, 乳凝块酶), 水, 发酵稀奶油, 浓缩牛奶蛋白, 乳矿物盐, 乙酰化双淀粉己二酸酯, 六偏磷酸钠, 柠檬酸。赠送谷物饼干: 小麦粉, 葵花籽油, 食用盐, 酵母, 大麦麦芽粉, 食用香精。"
+      }
+    ],
+    "origin": {
+      "country": "FR",
+      "raw_text": "法国"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "BEL",
+        "address": "Suresnes, France"
+      },
+      {
+        "role": "importer",
+        "name": "倍酪滋(上海)食品贸易有限公司",
+        "address": "上海市长宁区遵义路100号B楼3006-3010室"
+      }
+    ],
+    "storage_text": "4℃-8℃冷藏保存",
+    "claims_text": [
+      "干酪添加量31%",
+      "本品含乳矿物盐, 添加量为1.8克/100克干酪制品。",
+      "乳矿物盐食用量<5克/天。",
+      "运输温度:4℃-8℃冷链运输",
+      "所在国家注册编号:FR39.300.001CE"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "da8e2ad846033df7dedaae7905c7f18bacaa80642a103dd92454c0cbfcec68f1",
+      "media_ref": "opf-media://sha256/da8e2ad846033df7dedaae7905c7f18bacaa80642a103dd92454c0cbfcec68f1",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-05",
+      "evidence_id": "sha256:da8e2ad846033df7dedaae7905c7f18bacaa80642a103dd92454c0cbfcec68f1",
+      "specimen_id": "sp-01m8t7f841"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "eb1883564d739f7068e54fec83c2ef7637a580b0f1185f08e5a03901f17096a4",
+      "media_ref": "opf-media://sha256/eb1883564d739f7068e54fec83c2ef7637a580b0f1185f08e5a03901f17096a4",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-05",
+      "evidence_id": "sha256:eb1883564d739f7068e54fec83c2ef7637a580b0f1185f08e5a03901f17096a4",
+      "specimen_id": "sp-01m8t7f841"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:56:24Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:da8e2ad846033df7dedaae7905c7f18bacaa80642a103dd92454c0cbfcec68f1",
+        "sha256:eb1883564d739f7068e54fec83c2ef7637a580b0f1185f08e5a03901f17096a4"
+      ],
+      "patch": [],
+      "reason": "Batch 22 add Kiri strawberry cheese dip with breadsticks 105g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1116",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "6.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "12.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "31.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "318",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "391",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "266.7",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.8",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "1422",
+      "330",
+      "452(i)"
+    ],
+    "allergens": {
+      "contains": [
+        "gluten_cereals",
+        "milk"
+      ],
+      "declared_contains": [
+        "gluten_cereals",
+        "milk"
+      ],
+      "inferred_from_ingredients": [
+        "gluten_cereals",
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "105",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "1171.8",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "6.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "13.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "33.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "333.9",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "calcium": {
+          "value": "410.6",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "280",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.84",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:3054fd245d8ff9f904313e9c19a0bf885ff2a3875437b76eb3d054377cedc9b6",
+  "label_fingerprint": "sha256:d2c09f0c55b45d9e02c7b5eb8c4f863ccfe8850069c960931f577052893ecd85"
+}

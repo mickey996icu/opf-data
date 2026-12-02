@@ -1,0 +1,281 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:04002971604801",
+  "edition_id": "01M8T7F7E6F6GQ1N1ZE2WH4PMM",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "215",
+        "unit": "g"
+      },
+      {
+        "value": "200",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "432",
+          "unit": "kJ",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "protein",
+          "value": "3.6",
+          "unit": "g",
+          "nrv_pct": "6"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "3.6",
+          "unit": "g",
+          "nrv_pct": "6"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "14",
+          "unit": "g",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "42",
+          "unit": "mg",
+          "nrv_pct": "2"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "全脂牛奶",
+            "qualifier": "89%",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "乳清粉",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "乙酰化双淀粉己二酸酯",
+            "ins": "1422",
+            "is_additive": true
+          },
+          {
+            "name": "明胶"
+          },
+          {
+            "name": "果胶",
+            "ins": "440",
+            "is_additive": true
+          },
+          {
+            "name": "瓜尔胶",
+            "ins": "412",
+            "is_additive": true
+          },
+          {
+            "name": "食用香料"
+          },
+          {
+            "name": "唾液链球菌嗜热亚种"
+          },
+          {
+            "name": "德氏乳杆菌保加利亚亚种",
+            "allergens": [
+              "milk"
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "milk"
+      ],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "Ehrmann",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "爱尔曼希腊式原味风味酸奶"
+      }
+    ],
+    "declared_category": "巴氏杀菌热处理风味酸奶",
+    "net_content_label": "215克(200毫升)",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "全脂牛奶89%，白砂糖，乳清粉，乙酰化双淀粉己二酸酯，明胶，果胶，瓜尔胶，食用香料，唾液链球菌嗜热亚种，德氏乳杆菌保加利亚亚种。"
+      }
+    ],
+    "allergens_raw_text": "过敏提示: 含有乳及乳制品",
+    "origin": {
+      "country": "DE",
+      "raw_text": "德国"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "Molkerei Hainichen-Freiberg GmbH & CO. KG",
+        "license": "CDEU17021908310099"
+      },
+      {
+        "role": "commissioner",
+        "name": "Ehrmann GmbH",
+        "address": "A.-Ehrmann-Str.2, 87770 Oberschönegg, Germany"
+      },
+      {
+        "role": "distributor",
+        "name": "北京信宏逸商贸有限公司",
+        "address": "北京朝阳区五里桥二街2号院10号楼15层1505"
+      }
+    ],
+    "storage_text": "4℃~25℃常温保存，冷藏后口感更佳。",
+    "claims_text": [
+      "境外生产企业在华注册编号: CDEU17021908310099"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "41bd4b9d19a48bad19fefe8018fd882447d8ac98fdb5a2250f572d569390a7d1",
+      "media_ref": "opf-media://sha256/41bd4b9d19a48bad19fefe8018fd882447d8ac98fdb5a2250f572d569390a7d1",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-06",
+      "evidence_id": "sha256:41bd4b9d19a48bad19fefe8018fd882447d8ac98fdb5a2250f572d569390a7d1",
+      "specimen_id": "sp-01m8t7f7e6"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "c760b0741a8e55ff173931fb7cf185ade83620f0325e7c81637ea3dbf7123931",
+      "media_ref": "opf-media://sha256/c760b0741a8e55ff173931fb7cf185ade83620f0325e7c81637ea3dbf7123931",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-06",
+      "evidence_id": "sha256:c760b0741a8e55ff173931fb7cf185ade83620f0325e7c81637ea3dbf7123931",
+      "specimen_id": "sp-01m8t7f7e6"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "55380098589162bcca04b3efadb0127ee59a895e53912dfde675cebca3a5185e",
+      "media_ref": "opf-media://sha256/55380098589162bcca04b3efadb0127ee59a895e53912dfde675cebca3a5185e",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-06",
+      "evidence_id": "sha256:55380098589162bcca04b3efadb0127ee59a895e53912dfde675cebca3a5185e",
+      "specimen_id": "sp-01m8t7f7e6"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:56:24Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:41bd4b9d19a48bad19fefe8018fd882447d8ac98fdb5a2250f572d569390a7d1",
+        "sha256:c760b0741a8e55ff173931fb7cf185ade83620f0325e7c81637ea3dbf7123931",
+        "sha256:55380098589162bcca04b3efadb0127ee59a895e53912dfde675cebca3a5185e"
+      ],
+      "patch": [],
+      "reason": "Batch 22 add Ehrmann Greek style plain yogurt 215g"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "value": "432",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "3.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "3.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "14",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "42",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "103.3",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.11",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "1422",
+      "412",
+      "440"
+    ],
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "declared_contains": [
+        "milk"
+      ],
+      "inferred_from_ingredients": [
+        "milk"
+      ],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:70245e82340ffa291691e33526b970c852c0410db688f4dbd8002f9143b8feb5",
+  "label_fingerprint": "sha256:2171b603765b111a20bba02cf1d8d43de2c05bdc8882ed852bd0865d9cc73f5c"
+}

@@ -1,0 +1,376 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:03073781089165",
+  "edition_id": "01M8T7F8WYQ161AGCRD31M0Z2D",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "200",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1418",
+          "unit": "kJ",
+          "nrv_pct": "17"
+        },
+        {
+          "nutrient": "protein",
+          "value": "8.5",
+          "unit": "g",
+          "nrv_pct": "14"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "33.5",
+          "unit": "g",
+          "nrv_pct": "56"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "2",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "590",
+          "unit": "mg",
+          "nrv_pct": "30"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "100",
+          "unit": "mg",
+          "nrv_pct": "13"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "干酪",
+            "qualifier": "干酪添加量55%",
+            "allergens": [
+              "milk"
+            ],
+            "children": [
+              {
+                "name": "生牛乳",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "稀奶油",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "肠膜明串珠菌肠膜亚种"
+              },
+              {
+                "name": "乳凝块酶",
+                "allergens": [
+                  "milk"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "发酵稀奶油",
+            "allergens": [
+              "milk"
+            ],
+            "children": [
+              {
+                "name": "生牛乳",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "乳酸乳球菌乳亚种",
+                "allergens": [
+                  "milk"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "浓缩牛奶蛋白",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "六偏磷酸钠",
+            "ins": "452(i)",
+            "is_additive": true
+          },
+          {
+            "name": "磷酸三钠",
+            "ins": "339",
+            "is_additive": true
+          },
+          {
+            "name": "柠檬酸钠",
+            "ins": "331(iii)",
+            "is_additive": true
+          },
+          {
+            "name": "柠檬酸",
+            "ins": "330",
+            "is_additive": true
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "special_indicators": [
+      {
+        "name": "干酪添加量",
+        "value": "55",
+        "unit": "%"
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "Kiri",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "Kiri®凯芮®奶油芝士"
+      }
+    ],
+    "declared_category": "再制干酪",
+    "net_content_label": "200克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "干酪(干酪添加量55%)(生牛乳,稀奶油,肠膜明串珠菌肠膜亚种,乳凝块酶),发酵稀奶油(生牛乳,乳酸乳球菌乳亚种),水,浓缩牛奶蛋白,食用盐,六偏磷酸钠,磷酸三钠,柠檬酸钠,柠檬酸。"
+      }
+    ],
+    "origin": {
+      "country": "FR",
+      "raw_text": "法国"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "Bel S.A.",
+        "address": "B.P. 114-92151 Suresnes Cedex-France."
+      },
+      {
+        "role": "importer",
+        "name": "倍酪滋(上海)食品贸易有限公司",
+        "address": "上海市长宁区遵义路100号B座3006-3010室"
+      }
+    ],
+    "storage_text": "4℃-8℃冷藏保存",
+    "claims_text": [
+      "所在国注册编号 FR72.264.001CE",
+      "运输温度:4℃-8℃冷链运输",
+      "Kiri®凯芮®奶油芝士,1966年始于法国,甄选奶源,传承法式工艺,质地柔滑,口感细腻,轻微的乳酸感让乳香绵柔悠长。用Kiri®制作西点,操作稳定易打发,成品拥有浓醇不腻的口感且回味持久的奶香,深受甜品大师的喜爱和推荐,更被其忠实消费者誉为“Crème de la Crème”(臻品奶油芝士)。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "31994fa87b507569b5d3418cdcddda2e7258888609fafd59b9b99d856cc18a8f",
+      "media_ref": "opf-media://sha256/31994fa87b507569b5d3418cdcddda2e7258888609fafd59b9b99d856cc18a8f",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-06",
+      "evidence_id": "sha256:31994fa87b507569b5d3418cdcddda2e7258888609fafd59b9b99d856cc18a8f",
+      "specimen_id": "sp-01m8t7f8wy"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "9e01851108e8152852fda1f7ec72ebe96f1da3d4614c6a1fa865bfa69b134ab0",
+      "media_ref": "opf-media://sha256/9e01851108e8152852fda1f7ec72ebe96f1da3d4614c6a1fa865bfa69b134ab0",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-06",
+      "evidence_id": "sha256:9e01851108e8152852fda1f7ec72ebe96f1da3d4614c6a1fa865bfa69b134ab0",
+      "specimen_id": "sp-01m8t7f8wy"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "b5eb591b99c278905376c43d0eb6db24d6dc9505ab9cf73a40d03685b3113bb8",
+      "media_ref": "opf-media://sha256/b5eb591b99c278905376c43d0eb6db24d6dc9505ab9cf73a40d03685b3113bb8",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-06",
+      "evidence_id": "sha256:b5eb591b99c278905376c43d0eb6db24d6dc9505ab9cf73a40d03685b3113bb8",
+      "specimen_id": "sp-01m8t7f8wy"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:56:25Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:31994fa87b507569b5d3418cdcddda2e7258888609fafd59b9b99d856cc18a8f",
+        "sha256:9e01851108e8152852fda1f7ec72ebe96f1da3d4614c6a1fa865bfa69b134ab0",
+        "sha256:b5eb591b99c278905376c43d0eb6db24d6dc9505ab9cf73a40d03685b3113bb8"
+      ],
+      "patch": [],
+      "reason": "Batch 22 add Kiri cream cheese 200g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1418",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "8.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "33.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "590",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "100",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "338.9",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.48",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "330",
+      "331(iii)",
+      "339",
+      "452(i)"
+    ],
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "declared_contains": [
+        "milk"
+      ],
+      "inferred_from_ingredients": [
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "200",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "2836",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "17",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "67",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "1180",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "calcium": {
+          "value": "200",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "677.8",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "2.96",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:3ac757f124036369d96ed6569c96572374649901e7ff1633c0b9811b167cee53",
+  "label_fingerprint": "sha256:ad4be33c99c026580ef7a824121b3df2c662e79ee1828e8c772193462c68ad72"
+}
