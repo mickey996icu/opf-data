@@ -1,0 +1,359 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:04550584413766",
+  "edition_id": "01M8T653J8TGP0C2A4MHC0S7T7",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "25",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "2299",
+          "unit": "kJ",
+          "nrv_pct": "27"
+        },
+        {
+          "nutrient": "protein",
+          "value": "45.7",
+          "unit": "g",
+          "nrv_pct": "76"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "39.7",
+          "unit": "g",
+          "nrv_pct": "66"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "17.3",
+          "unit": "g",
+          "nrv_pct": "87"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "3.1",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "2.9",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "1441",
+          "unit": "mg",
+          "nrv_pct": "72"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "牛肉",
+            "qualifier": "≥95%",
+            "allergens": [
+              "beef"
+            ]
+          },
+          {
+            "name": "番茄味复合调味料",
+            "allergens": [
+              "tomato"
+            ],
+            "children": [
+              {
+                "name": "含番茄粉",
+                "allergens": [
+                  "tomato"
+                ]
+              },
+              {
+                "name": "食用香精"
+              },
+              {
+                "name": "5'-呈味核苷酸二钠",
+                "ins": "635",
+                "is_additive": true
+              },
+              {
+                "name": "阿斯巴甜(含苯丙氨酸)",
+                "ins": "951",
+                "is_additive": true
+              },
+              {
+                "name": "三氯蔗糖",
+                "ins": "955",
+                "is_additive": true
+              },
+              {
+                "name": "甜菊糖苷",
+                "ins": "960a",
+                "is_additive": true
+              },
+              {
+                "name": "部分原料经辐照处理"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": [
+        "eggs",
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ]
+    }
+  },
+  "attributes": {
+    "brand": "MUJI",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "番茄味牛排脆"
+      },
+      {
+        "lang": "en",
+        "text": "Tomato Flavor Beef Steak Crisps"
+      }
+    ],
+    "declared_category": "熟肉制品(烤肉)",
+    "net_content_label": "25克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "牛肉(≥95%)、番茄味复合调味料(含番茄粉、食用香精、5'-呈味核苷酸二钠、阿斯巴甜(含苯丙氨酸)、三氯蔗糖、甜菊糖苷)(部分原料经辐照处理)"
+      }
+    ],
+    "allergens_raw_text": "致敏物质提示:本生产线还生产含有麸质的谷物及其制品、蛋类及其制品、大豆及其制品、乳及乳制品的产品。",
+    "origin": {
+      "country": "CN",
+      "region": "浙江省杭州市",
+      "raw_text": "浙江省杭州市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "无印良品(上海)商业有限公司",
+        "address": "上海市静安区南京西路1601号35楼"
+      },
+      {
+        "role": "manufacturer",
+        "name": "浙江麦尚食品有限公司",
+        "address": "浙江省杭州市临平区崇贤街道银杏路7号2幢",
+        "license": "SC10433011004363"
+      }
+    ],
+    "product_standard": [
+      "GB 2726"
+    ],
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "6个月"
+    },
+    "storage_text": "请避免阳光直射及高温多湿处。",
+    "claims_text": [
+      "●开封后请尽快享用。",
+      "●为保证品质,内含脱氧剂,请勿食用。",
+      "●开袋后若发现有凝固的白色物质为牛肉脂肪,属正常现象,可放心食用。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "d079a93992a6244e26e8bf563ecc7ae42eb4f07ed21d0e27601365f72b810832",
+      "media_ref": "opf-media://sha256/d079a93992a6244e26e8bf563ecc7ae42eb4f07ed21d0e27601365f72b810832",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:d079a93992a6244e26e8bf563ecc7ae42eb4f07ed21d0e27601365f72b810832",
+      "specimen_id": "sp-01m8t653j8"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "b06d3d2462162754fc8a5bc6c37b93176c5eb574831eba720ba64f7d97134198",
+      "media_ref": "opf-media://sha256/b06d3d2462162754fc8a5bc6c37b93176c5eb574831eba720ba64f7d97134198",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:b06d3d2462162754fc8a5bc6c37b93176c5eb574831eba720ba64f7d97134198",
+      "specimen_id": "sp-01m8t653j8"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:33:23Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:d079a93992a6244e26e8bf563ecc7ae42eb4f07ed21d0e27601365f72b810832",
+        "sha256:b06d3d2462162754fc8a5bc6c37b93176c5eb574831eba720ba64f7d97134198"
+      ],
+      "patch": [],
+      "reason": "Batch 20 add MUJI tomato flavor beef steak crisps 25g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "2299",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "45.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "39.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "17.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "3.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "2.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "1441",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "549.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "3.6",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "635",
+      "951",
+      "955",
+      "960a"
+    ],
+    "allergens": {
+      "contains": [
+        "beef",
+        "tomato"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "beef",
+        "tomato"
+      ],
+      "may_contain": [
+        "eggs",
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "25",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "574.8",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "11.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "9.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "4.3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "0.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "0.7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "360.3",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "137.4",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.9",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:12d0dfc9489e365e424ca7f36a13dcd803e1df9d9f9a096d688c7a5268c0c470",
+  "label_fingerprint": "sha256:02f88b9ce9deaee3204cd5ca9362a740e2ecc8cda7a15c95dcbe52497c68682a"
+}

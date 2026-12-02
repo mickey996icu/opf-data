@@ -1,0 +1,279 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:04550583034160",
+  "edition_id": "01M8T652A5Y60WE1RGB0HFD9VZ",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "100",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "2425",
+          "unit": "kJ",
+          "nrv_pct": "29"
+        },
+        {
+          "nutrient": "protein",
+          "value": "3.9",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "44",
+          "unit": "g",
+          "nrv_pct": "73"
+        },
+        {
+          "nutrient": "fat_trans",
+          "value": "0.4",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "43",
+          "unit": "g",
+          "nrv_pct": "14"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "78",
+          "unit": "mg",
+          "nrv_pct": "4"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "代可可脂巧克力",
+            "children": [
+              {
+                "name": "植物油"
+              },
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "低脂可可粉"
+              },
+              {
+                "name": "乳清粉",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "磷脂",
+                "ins": "322",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "盐黄油焦糖块",
+            "allergens": [
+              "milk"
+            ],
+            "children": [
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "葡萄糖浆"
+              },
+              {
+                "name": "稀奶油",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "黄油",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "脱脂乳粉",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "食用盐"
+              }
+            ]
+          },
+          {
+            "name": "可可粉"
+          },
+          {
+            "name": "食用香精"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "milk",
+        "soybeans"
+      ],
+      "may_contain": [
+        "eggs",
+        "gluten_cereals",
+        "tree_nuts"
+      ]
+    }
+  },
+  "attributes": {
+    "brand": "MUJI",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "松露形代可可脂巧克力制品 盐焦糖风味"
+      }
+    ],
+    "declared_category": "代可可脂巧克力制品",
+    "net_content_label": "100克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "代可可脂巧克力(植物油、白砂糖、低脂可可粉、乳清粉、磷脂)、盐黄油焦糖块(白砂糖、葡萄糖浆、稀奶油、黄油、脱脂乳粉、食用盐)、可可粉、食用香精。"
+      }
+    ],
+    "allergens_raw_text": "致敏物质提示:乳成分、大豆 本生产设备还加工含有谷物(含麸质)、坚果(扁桃仁、榛子、开心果)、鸡蛋的食品",
+    "origin": {
+      "country": "FR",
+      "raw_text": "法国"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "无印良品(上海)商业有限公司",
+        "address": "上海市静安区南京西路1601号越洋国际广场35楼"
+      }
+    ],
+    "storage_text": "15-18℃阴凉干燥处保存。",
+    "claims_text": [
+      "在华注册编号: CFRA27022306210045"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "0e9ee64a91c270b63467fc8721d574dd5041bd49733af849cda9419ff041f7c9",
+      "media_ref": "opf-media://sha256/0e9ee64a91c270b63467fc8721d574dd5041bd49733af849cda9419ff041f7c9",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-04",
+      "evidence_id": "sha256:0e9ee64a91c270b63467fc8721d574dd5041bd49733af849cda9419ff041f7c9"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:33:22Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:0e9ee64a91c270b63467fc8721d574dd5041bd49733af849cda9419ff041f7c9"
+      ],
+      "patch": [],
+      "reason": "Batch 20 add MUJI salted caramel cocoa butter replacer truffles 100g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "2425",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "3.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "44",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_trans": {
+        "value": "0.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "43",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "78",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "579.6",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.2",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "322"
+    ],
+    "allergens": {
+      "contains": [
+        "milk",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "milk",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "milk"
+      ],
+      "may_contain": [
+        "eggs",
+        "gluten_cereals",
+        "tree_nuts"
+      ]
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:581446acb9f9f6d10475ebd7e9572881f7af581193c7e8670ad5fc055c5e916c",
+  "label_fingerprint": "sha256:676a2efa28b4c55afe14d6380f00f946513075814f90e27ba973f1618681af6c"
+}

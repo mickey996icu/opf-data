@@ -1,0 +1,334 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:04550584413681",
+  "edition_id": "01M8T65447615PE3695H4A7E57",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "25",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "2358",
+          "unit": "kJ",
+          "nrv_pct": "28"
+        },
+        {
+          "nutrient": "protein",
+          "value": "45.7",
+          "unit": "g",
+          "nrv_pct": "76"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "41.3",
+          "unit": "g",
+          "nrv_pct": "69"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "19.8",
+          "unit": "g",
+          "nrv_pct": "99"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "3.1",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "1368",
+          "unit": "mg",
+          "nrv_pct": "68"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "牛肉",
+            "qualifier": "≥95%",
+            "allergens": [
+              "beef"
+            ]
+          },
+          {
+            "name": "香辣味复合调味料",
+            "children": [
+              {
+                "name": "含辣椒粉"
+              },
+              {
+                "name": "食用香精"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "may_contain": [
+        "eggs",
+        "milk"
+      ]
+    }
+  },
+  "attributes": {
+    "brand": "MUJI",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "香辣味牛排脆"
+      },
+      {
+        "lang": "en",
+        "text": "Spicy Flavor Beef Steak Crisps"
+      }
+    ],
+    "declared_category": "熟肉制品(烤肉)",
+    "net_content_label": "25克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "牛肉(≥95%)、香辣味复合调味料(含辣椒粉、食用香精)"
+      }
+    ],
+    "allergens_raw_text": "致敏物质提示:本产品含有大豆及其制品、麸质的谷物及其制品,本生产线还生产含有蛋类及其制品,乳及乳制品的产品。",
+    "origin": {
+      "country": "CN",
+      "region": "浙江省杭州市",
+      "raw_text": "浙江省杭州市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "无印良品(上海)商业有限公司",
+        "address": "上海市静安区南京西路1601号35楼"
+      },
+      {
+        "role": "manufacturer",
+        "name": "浙江麦尚食品有限公司",
+        "address": "浙江省杭州市临平区崇贤街道银杏路7号2幢",
+        "license": "SC10433011004363"
+      }
+    ],
+    "product_standard": [
+      "GB 2726"
+    ],
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "6个月"
+    },
+    "storage_text": "请避免阳光直射及高温多湿处。",
+    "claims_text": [
+      "●开封后请尽快享用。",
+      "●为保证品质,内含脱氧剂,请勿食用。",
+      "●开袋后若发现有凝固的白色物质为牛肉脂肪,属正常现象,可放心食用。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "6282222727e95f272c474e3689b0cb3089d19ebcbb344ebe95fe46020b941e43",
+      "media_ref": "opf-media://sha256/6282222727e95f272c474e3689b0cb3089d19ebcbb344ebe95fe46020b941e43",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:6282222727e95f272c474e3689b0cb3089d19ebcbb344ebe95fe46020b941e43",
+      "specimen_id": "sp-01m8t65447"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "fc46bafe12813cfeeb2e71bf937168fe5f84f883467dff952eb92bb220e4c3b3",
+      "media_ref": "opf-media://sha256/fc46bafe12813cfeeb2e71bf937168fe5f84f883467dff952eb92bb220e4c3b3",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:fc46bafe12813cfeeb2e71bf937168fe5f84f883467dff952eb92bb220e4c3b3",
+      "specimen_id": "sp-01m8t65447"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:33:24Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:6282222727e95f272c474e3689b0cb3089d19ebcbb344ebe95fe46020b941e43",
+        "sha256:fc46bafe12813cfeeb2e71bf937168fe5f84f883467dff952eb92bb220e4c3b3"
+      ],
+      "patch": [],
+      "reason": "Batch 20 add MUJI spicy flavor beef steak crisps 25g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "2358",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "45.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "41.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "19.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "3.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "1368",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "563.6",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "3.42",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "beef",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "beef"
+      ],
+      "may_contain": [
+        "eggs",
+        "milk"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "25",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "589.5",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "11.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "10.3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "0.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "0.13",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "342",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "140.9",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.86",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:0f15514aa094dd6b4baedfddeba54023b0e026f8eba278ebcd35368bdccee6b1",
+  "label_fingerprint": "sha256:8111d5c88ef5f9633f1168e4eade8ad2feef504170f7ce9d5e805167b875905b"
+}

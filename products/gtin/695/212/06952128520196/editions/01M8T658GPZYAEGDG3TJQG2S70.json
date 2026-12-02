@@ -1,0 +1,383 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06952128520196",
+  "edition_id": "01M8T658GPZYAEGDG3TJQG2S70",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "350",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "0",
+          "unit": "kJ",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "8",
+          "unit": "mg",
+          "nrv_pct": "0"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "茉莉花茶",
+            "children": [
+              {
+                "name": "≥7克/升"
+              }
+            ]
+          },
+          {
+            "name": "维生素C",
+            "ins": "300",
+            "is_additive": true
+          },
+          {
+            "name": "碳酸氢钠",
+            "ins": "500(ii)",
+            "is_additive": true
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "MUJI",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "无糖茉莉花茶饮料"
+      },
+      {
+        "lang": "en",
+        "text": "Unsweetened Jasmine Tea Beverage"
+      }
+    ],
+    "declared_category": "其他调味茶饮料",
+    "net_content_label": "350mL",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、茉莉花茶(≥7克/升)、维生素C、碳酸氢钠。"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "江苏省苏州市",
+      "raw_text": "江苏省苏州市"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "无印良品(上海)商业有限公司",
+        "address": "上海市静安区南京西路1601号35楼"
+      },
+      {
+        "role": "commissioner",
+        "name": "浙江省茶叶集团股份有限公司",
+        "address": "浙江省杭州市上城区小营街道清吟街110号429室"
+      },
+      {
+        "role": "manufacturer",
+        "name": "东洋饮料(常熟)有限公司",
+        "address": "江苏省苏州市常熟市高新技术产业开发区银丰路88号",
+        "license": "SC10632058100011"
+      }
+    ],
+    "product_standard": [
+      "GB/T 21733"
+    ],
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "6个月"
+    },
+    "storage_text": "请避免阳光直射及高温多湿处。",
+    "claims_text": [
+      "精选茉莉花茶低温萃取 保持茶汤原味与原香 花香清扬,后味干净。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "06a42bde3f3f556db5bde46e3fa2fde45233d8ef1555bde7638508b323b3d95b",
+      "media_ref": "opf-media://sha256/06a42bde3f3f556db5bde46e3fa2fde45233d8ef1555bde7638508b323b3d95b",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:06a42bde3f3f556db5bde46e3fa2fde45233d8ef1555bde7638508b323b3d95b",
+      "specimen_id": "sp-01m8t658gp"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "ed9be9a706aab60654050be8e4f2912411b3a5769a4ea6d2d6da720a3cc8071c",
+      "media_ref": "opf-media://sha256/ed9be9a706aab60654050be8e4f2912411b3a5769a4ea6d2d6da720a3cc8071c",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:ed9be9a706aab60654050be8e4f2912411b3a5769a4ea6d2d6da720a3cc8071c",
+      "specimen_id": "sp-01m8t658gp"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "ae6d264822e8d4b4995f01192f13ceeffb57805c135cdcf87d9dba6d9e073410",
+      "media_ref": "opf-media://sha256/ae6d264822e8d4b4995f01192f13ceeffb57805c135cdcf87d9dba6d9e073410",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:ae6d264822e8d4b4995f01192f13ceeffb57805c135cdcf87d9dba6d9e073410",
+      "specimen_id": "sp-01m8t658gp"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "b17af94878381d693edcf951f8c8b2acc9b7f83ffbdfd0a945a52d679548188d",
+      "media_ref": "opf-media://sha256/b17af94878381d693edcf951f8c8b2acc9b7f83ffbdfd0a945a52d679548188d",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:b17af94878381d693edcf951f8c8b2acc9b7f83ffbdfd0a945a52d679548188d",
+      "specimen_id": "sp-01m8t658gp"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:33:28Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:06a42bde3f3f556db5bde46e3fa2fde45233d8ef1555bde7638508b323b3d95b",
+        "sha256:ed9be9a706aab60654050be8e4f2912411b3a5769a4ea6d2d6da720a3cc8071c",
+        "sha256:ae6d264822e8d4b4995f01192f13ceeffb57805c135cdcf87d9dba6d9e073410",
+        "sha256:b17af94878381d693edcf951f8c8b2acc9b7f83ffbdfd0a945a52d679548188d"
+      ],
+      "patch": [],
+      "reason": "Batch 20 add MUJI unsweetened jasmine tea beverage 350mL"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "qualifier": "<",
+        "value": "17",
+        "unit": "kJ",
+        "basis": "regulatory_upper_bound"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "8",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "4.06",
+        "unit": "kcal",
+        "basis": "regulatory_upper_bound",
+        "qualifier": "<"
+      },
+      "salt_equivalent": {
+        "value": "0.02",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "300",
+      "500(ii)"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "350",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "59.5",
+          "unit": "kJ",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "protein": {
+          "value": "1.75",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "1.75",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "1.75",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "1.75",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sugars_total": {
+          "value": "1.75",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "28",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "14.21",
+          "unit": "kcal",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "salt_equivalent": {
+          "value": "0.07",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "energy_kj",
+      "detail": "Declared 0 kJ under CN/GB28050-2025 zero-threshold rule implies <17 kJ/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_saturated",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "carbs_available",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:d19f51347d4bf1c5da21702dc4dddba5cb79960434e5cc87bddacad421d9504f",
+  "label_fingerprint": "sha256:ddba4d46d4e4928131cff0ee4e572a7f8e059b731b60c04cd91300c7ed305cd4"
+}

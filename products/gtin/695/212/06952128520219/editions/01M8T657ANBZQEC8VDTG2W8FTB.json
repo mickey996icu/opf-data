@@ -1,0 +1,412 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06952128520219",
+  "edition_id": "01M8T657ANBZQEC8VDTG2W8FTB",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "350",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "51",
+          "unit": "kJ",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "3",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "2.9",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "52",
+          "unit": "mg",
+          "nrv_pct": "3"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "果葡糖浆"
+          },
+          {
+            "name": "浓缩菠萝汁",
+            "children": [
+              {
+                "name": "≥15克/升"
+              }
+            ]
+          },
+          {
+            "name": "食用香精",
+            "children": [
+              {
+                "name": "β-胡萝卜素",
+                "functional_class": "含",
+                "ins": "160a",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "柠檬酸",
+            "ins": "330",
+            "is_additive": true
+          },
+          {
+            "name": "海盐",
+            "children": [
+              {
+                "name": "食用盐"
+              },
+              {
+                "name": "≥1克/升"
+              }
+            ]
+          },
+          {
+            "name": "羧甲基纤维素钠",
+            "ins": "466",
+            "is_additive": true
+          },
+          {
+            "name": "维生素C",
+            "ins": "300",
+            "is_additive": true
+          },
+          {
+            "name": "甜蜜素",
+            "ins": "952",
+            "is_additive": true
+          },
+          {
+            "name": "三氯蔗糖",
+            "ins": "955",
+            "is_additive": true
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "special_indicators": [
+      {
+        "name": "果汁含量",
+        "qualifier": ">=",
+        "value": "10",
+        "unit": "%"
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "MUJI",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "低糖海盐菠萝果汁饮料"
+      },
+      {
+        "lang": "en",
+        "text": "Low Sugar Salted Pineapple Juice Beverage"
+      }
+    ],
+    "declared_category": "果蔬汁饮料",
+    "net_content_label": "350mL",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、果葡糖浆、浓缩菠萝汁(≥15克/升)、食用香精(含β-胡萝卜素)、柠檬酸、海盐(食用盐)(≥1克/升)、羧甲基纤维素钠、维生素C、甜蜜素、三氯蔗糖。"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "江苏省苏州市",
+      "raw_text": "江苏省苏州市"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "无印良品(上海)商业有限公司",
+        "address": "上海市静安区南京西路1601号35楼"
+      },
+      {
+        "role": "commissioner",
+        "name": "浙江省茶叶集团股份有限公司",
+        "address": "浙江省杭州市上城区小营街道清吟街110号429室"
+      },
+      {
+        "role": "manufacturer",
+        "name": "东洋饮料(常熟)有限公司",
+        "address": "江苏省苏州市常熟市高新技术产业开发区银丰路88号",
+        "license": "SC10632058100011"
+      }
+    ],
+    "product_standard": [
+      "GB/T 31121"
+    ],
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "6个月"
+    },
+    "storage_text": "请避免阳光直射及高温多湿处。",
+    "claims_text": [
+      "菠萝果汁 搭配些许海盐点缀 清甜不腻的果汁饮料。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "d62baed26511745f3883badcbd7caaaa217e0489de4bcc10ec24e7dcb9505fab",
+      "media_ref": "opf-media://sha256/d62baed26511745f3883badcbd7caaaa217e0489de4bcc10ec24e7dcb9505fab",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:d62baed26511745f3883badcbd7caaaa217e0489de4bcc10ec24e7dcb9505fab",
+      "specimen_id": "sp-01m8t657an"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "cd9bc21cf3828d6e69be417549da3ef0e52d90aa58876222e7940e0be2da262e",
+      "media_ref": "opf-media://sha256/cd9bc21cf3828d6e69be417549da3ef0e52d90aa58876222e7940e0be2da262e",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:cd9bc21cf3828d6e69be417549da3ef0e52d90aa58876222e7940e0be2da262e",
+      "specimen_id": "sp-01m8t657an"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "87f8f7af8e402ab11702013a739e4d42b42f3cb1769c1fb0969bb0bb272a5298",
+      "media_ref": "opf-media://sha256/87f8f7af8e402ab11702013a739e4d42b42f3cb1769c1fb0969bb0bb272a5298",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:87f8f7af8e402ab11702013a739e4d42b42f3cb1769c1fb0969bb0bb272a5298",
+      "specimen_id": "sp-01m8t657an"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "f65924f391ced1366ead0704a8e70f6f9446f77ab4fe55763cf215d48d979013",
+      "media_ref": "opf-media://sha256/f65924f391ced1366ead0704a8e70f6f9446f77ab4fe55763cf215d48d979013",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:f65924f391ced1366ead0704a8e70f6f9446f77ab4fe55763cf215d48d979013",
+      "specimen_id": "sp-01m8t657an"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:33:27Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:d62baed26511745f3883badcbd7caaaa217e0489de4bcc10ec24e7dcb9505fab",
+        "sha256:cd9bc21cf3828d6e69be417549da3ef0e52d90aa58876222e7940e0be2da262e",
+        "sha256:87f8f7af8e402ab11702013a739e4d42b42f3cb1769c1fb0969bb0bb272a5298",
+        "sha256:f65924f391ced1366ead0704a8e70f6f9446f77ab4fe55763cf215d48d979013"
+      ],
+      "patch": [],
+      "reason": "Batch 20 add MUJI low sugar salted pineapple juice beverage 350mL"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "value": "51",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "2.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "52",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "12.2",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.13",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "160a",
+      "300",
+      "330",
+      "466",
+      "952",
+      "955"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "350",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "178.5",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "1.75",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "1.75",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "1.75",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "10.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "10.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "182",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "42.7",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.46",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_saturated",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:020140507f925b8589543ac2de56bedc1e1615ddc2b9db53dc7226890e6faee4",
+  "label_fingerprint": "sha256:14c00c8f6685b51b9688d95105429b1cd74d9d5fc5064ca39b4dc88f185decad"
+}

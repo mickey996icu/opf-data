@@ -1,0 +1,330 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:04550584413674",
+  "edition_id": "01M8T654SMJNFQAKAK61W65ADX",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "25",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "2441",
+          "unit": "kJ",
+          "nrv_pct": "29"
+        },
+        {
+          "nutrient": "protein",
+          "value": "40.5",
+          "unit": "g",
+          "nrv_pct": "68"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "46.8",
+          "unit": "g",
+          "nrv_pct": "78"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "23",
+          "unit": "g",
+          "nrv_pct": "115"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "1.2",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "1",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "1475",
+          "unit": "mg",
+          "nrv_pct": "74"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "牛肉",
+            "qualifier": "≥95%",
+            "allergens": [
+              "beef"
+            ]
+          },
+          {
+            "name": "黑松露味复合调味料",
+            "children": [
+              {
+                "name": "含黑松露"
+              },
+              {
+                "name": "5'呈味核苷酸二钠"
+              },
+              {
+                "name": "食用香精"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "may_contain": [
+        "eggs",
+        "milk"
+      ]
+    }
+  },
+  "attributes": {
+    "brand": "MUJI",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "黑松露味牛排脆"
+      },
+      {
+        "lang": "en",
+        "text": "Black Truffle Flavor Beef Steak Crisps"
+      }
+    ],
+    "declared_category": "熟肉制品(烤肉)",
+    "net_content_label": "25克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "牛肉(≥95%)、黑松露味复合调味料(含黑松露、5'呈味核苷酸二钠,食用香精)"
+      }
+    ],
+    "allergens_raw_text": "致敏物提示:本产品中含有含麸质的谷物制品、大豆制品。本生产线还生产含有蛋类及其制品、乳及乳制品的产品",
+    "origin": {
+      "country": "CN",
+      "region": "浙江省杭州市",
+      "raw_text": "浙江省杭州市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "无印良品(上海)商业有限公司",
+        "address": "上海市静安区南京西路1601号35楼"
+      },
+      {
+        "role": "manufacturer",
+        "name": "浙江麦尚食品有限公司",
+        "address": "浙江省杭州市临平区崇贤街道银杏路7号2幢",
+        "license": "SC10433011004363"
+      }
+    ],
+    "product_standard": [
+      "GB 2726"
+    ],
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "6个月"
+    },
+    "storage_text": "请避免阳光直射及高温多湿处。",
+    "claims_text": [
+      "●开封后请尽快享用。",
+      "●为保证品质,内含脱氧剂,请勿食用。",
+      "●开袋后若发现有凝固的白色物质为牛肉脂肪,属正常现象,可放心食用。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "d036477653ffaf51035c5c151fc72c2433e83112c3c8948bb3f901e392527525",
+      "media_ref": "opf-media://sha256/d036477653ffaf51035c5c151fc72c2433e83112c3c8948bb3f901e392527525",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:d036477653ffaf51035c5c151fc72c2433e83112c3c8948bb3f901e392527525",
+      "specimen_id": "sp-01m8t654sk"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "eba4d837ed715eb6b2607878739a312bdc3e7bbd4f0471571a89aca3eaf7ff55",
+      "media_ref": "opf-media://sha256/eba4d837ed715eb6b2607878739a312bdc3e7bbd4f0471571a89aca3eaf7ff55",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:eba4d837ed715eb6b2607878739a312bdc3e7bbd4f0471571a89aca3eaf7ff55",
+      "specimen_id": "sp-01m8t654sk"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:33:25Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:d036477653ffaf51035c5c151fc72c2433e83112c3c8948bb3f901e392527525",
+        "sha256:eba4d837ed715eb6b2607878739a312bdc3e7bbd4f0471571a89aca3eaf7ff55"
+      ],
+      "patch": [],
+      "reason": "Batch 20 add MUJI black truffle flavor beef steak crisps 25g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "2441",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "40.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "46.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "23",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "1.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "1475",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "583.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "3.69",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "beef",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "beef"
+      ],
+      "may_contain": [
+        "eggs",
+        "milk"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "25",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "610.3",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "10.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "11.7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "5.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "0.3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "0.3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "368.8",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "145.9",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.92",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:26e1ea110c90a733050ddf8085716daca9b6f6145d9e915863607d6224365a71",
+  "label_fingerprint": "sha256:c6250ad9ae40ecdf8d442e1af257d96600cb1753d54722046dd73ce87359465b"
+}
