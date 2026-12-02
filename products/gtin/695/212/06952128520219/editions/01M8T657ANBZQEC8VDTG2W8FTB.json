@@ -74,18 +74,14 @@
           },
           {
             "name": "浓缩菠萝汁",
-            "children": [
-              {
-                "name": "≥15克/升"
-              }
-            ]
+            "qualifier": "≥15克/升"
           },
           {
             "name": "食用香精",
+            "qualifier": "含",
             "children": [
               {
                 "name": "β-胡萝卜素",
-                "functional_class": "含",
                 "ins": "160a",
                 "is_additive": true
               }
@@ -98,12 +94,10 @@
           },
           {
             "name": "海盐",
+            "qualifier": "≥1克/升",
             "children": [
               {
                 "name": "食用盐"
-              },
-              {
-                "name": "≥1克/升"
               }
             ]
           },
@@ -407,6 +401,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:020140507f925b8589543ac2de56bedc1e1615ddc2b9db53dc7226890e6faee4",
-  "label_fingerprint": "sha256:14c00c8f6685b51b9688d95105429b1cd74d9d5fc5064ca39b4dc88f185decad"
+  "core_fingerprint": "sha256:d6f5ab08541210a7d1e168bf95ebd9b62e8baccfbb724d93361e5e55300116dc",
+  "label_fingerprint": "sha256:875dc98acd7c0898bdb22d32ccefbd10f8f4e154e1ca4f6898659ade152cdfbf"
 }

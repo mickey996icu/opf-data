@@ -71,11 +71,7 @@
           },
           {
             "name": "茉莉花茶",
-            "children": [
-              {
-                "name": "≥7克/升"
-              }
-            ]
+            "qualifier": "≥7克/升"
           },
           {
             "name": "维生素C",
@@ -378,6 +374,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:d19f51347d4bf1c5da21702dc4dddba5cb79960434e5cc87bddacad421d9504f",
-  "label_fingerprint": "sha256:ddba4d46d4e4928131cff0ee4e572a7f8e059b731b60c04cd91300c7ed305cd4"
+  "core_fingerprint": "sha256:ebc4600e15226a2396952062677710ef5a1886139e0e6b9bad17bd1892eaa83d",
+  "label_fingerprint": "sha256:221950e3f8de7ea8842d8411ccffa9f8d03e29ddeb9b5ed307b2e6e56882b34b"
 }

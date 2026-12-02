@@ -80,7 +80,9 @@
                 "name": "含黑松露"
               },
               {
-                "name": "5'呈味核苷酸二钠"
+                "name": "5'呈味核苷酸二钠",
+                "ins": "635",
+                "is_additive": true
               },
               {
                 "name": "食用香精"
@@ -245,7 +247,9 @@
         "basis": "derived"
       }
     },
-    "additives_ins": [],
+    "additives_ins": [
+      "635"
+    ],
     "allergens": {
       "contains": [
         "beef",
@@ -325,6 +329,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:26e1ea110c90a733050ddf8085716daca9b6f6145d9e915863607d6224365a71",
-  "label_fingerprint": "sha256:c6250ad9ae40ecdf8d442e1af257d96600cb1753d54722046dd73ce87359465b"
+  "core_fingerprint": "sha256:41641e41e39dc3b58caebae512c08d22ec07bf22f71c14f1bf0a9f6eed751ce7",
+  "label_fingerprint": "sha256:701eb22246bb64a5a2781e6e8e5363bb9677830471ef36fee0789623b10855e5"
 }
