@@ -1,0 +1,118 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:ole-original/organic-yellow-potato/400g",
+  "edition_id": "01M8T74RCSXSJD3GR3F9Y08EGC",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "400",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表"
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "有机土豆（黄）"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "Olé Original",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "Olé Original有机土豆（黄）"
+      }
+    ],
+    "net_content_label": "400g/份",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "有机土豆（黄）"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "北京市通州区张家湾镇",
+      "raw_text": "北京市通州区张家湾镇"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "云南芸岭鲜生农业发展有限公司"
+      }
+    ],
+    "storage_text": "常温（建议冷藏）",
+    "lot_code_rule": "店内条码:2129212650013",
+    "in_store_barcodes": [
+      {
+        "retailer": "Olé",
+        "code": "2129212650013"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "0ed977aa96a761c59924d7213e9ed2b13cac72641415b3fedcb9a32cc1a64bdb",
+      "media_ref": "opf-media://sha256/0ed977aa96a761c59924d7213e9ed2b13cac72641415b3fedcb9a32cc1a64bdb",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-12",
+      "evidence_id": "sha256:0ed977aa96a761c59924d7213e9ed2b13cac72641415b3fedcb9a32cc1a64bdb"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:50:41Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:0ed977aa96a761c59924d7213e9ed2b13cac72641415b3fedcb9a32cc1a64bdb"
+      ],
+      "patch": [],
+      "reason": "Batch 21 add Ole Original organic yellow potato 400g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:4c00c670f4ec1a0cb641b65fc90cfd90f5a7a8a592c4cca1b8433e497dea678f",
+  "label_fingerprint": "sha256:943ab1d9ecd7fae4314d81dae6e7a11d88e97a12bef3bc5e458e0ffaf221b05d"
+}
