@@ -1,0 +1,289 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:09415007301585",
+  "edition_id": "01M8TPH9YWS9E54QYC0KSWY22J",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "227",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "3088",
+          "unit": "kJ",
+          "nrv_pct": "37"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0.6",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "82.9",
+          "unit": "g",
+          "nrv_pct": "138"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "0.6",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "10",
+          "unit": "mg",
+          "nrv_pct": "1"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "巴氏杀菌稀奶油",
+            "allergens": [
+              "milk"
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "milk"
+      ],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "Anchor",
+    "product_name": [
+      {
+        "lang": "en",
+        "text": "Original Pure New Zealand Butter"
+      }
+    ],
+    "net_content_label": "227g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "巴氏杀菌稀奶油。"
+      }
+    ],
+    "origin": {
+      "country": "NZ",
+      "raw_text": "新西兰"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "恒天然商贸(上海)有限公司",
+        "address": "上海市西藏中路268号上海来福士广场办公楼3605-08室"
+      }
+    ],
+    "storage_text": "保持冷藏,开封后请尽早使用完毕。",
+    "claims_text": [
+      "注册编号:6072 合格"
+    ],
+    "translations": [
+      {
+        "lang": "zh-Hans",
+        "field": "brand",
+        "text": "安佳",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      },
+      {
+        "lang": "zh-Hans",
+        "field": "product_name",
+        "text": "安佳纯正新西兰黄油 原味",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "3a16868612ec70dac55f60dc4f81d39ed478b889ea467674548cc7f3bb5cf4fa",
+      "media_ref": "opf-media://sha256/3a16868612ec70dac55f60dc4f81d39ed478b889ea467674548cc7f3bb5cf4fa",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "specimen_id": "sp-b23-anchor-227g",
+      "evidence_id": "sha256:3a16868612ec70dac55f60dc4f81d39ed478b889ea467674548cc7f3bb5cf4fa"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "02b3a2977893f27d7724c346e82d1bc28452e1d6c54fb227a270f7dd5e558fff",
+      "media_ref": "opf-media://sha256/02b3a2977893f27d7724c346e82d1bc28452e1d6c54fb227a270f7dd5e558fff",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "specimen_id": "sp-b23-anchor-227g",
+      "evidence_id": "sha256:02b3a2977893f27d7724c346e82d1bc28452e1d6c54fb227a270f7dd5e558fff"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "ff5d0492172043af04c2d434f04916162b9826e05c2d2dbb6b85e0504322e3cf",
+      "media_ref": "opf-media://sha256/ff5d0492172043af04c2d434f04916162b9826e05c2d2dbb6b85e0504322e3cf",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "specimen_id": "sp-b23-anchor-227g",
+      "evidence_id": "sha256:ff5d0492172043af04c2d434f04916162b9826e05c2d2dbb6b85e0504322e3cf"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "04aa2c2a95d76508757f2075b0069ade0fab2ab40666168811965e1eb7f0434a",
+      "media_ref": "opf-media://sha256/04aa2c2a95d76508757f2075b0069ade0fab2ab40666168811965e1eb7f0434a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "specimen_id": "sp-b23-anchor-227g",
+      "evidence_id": "sha256:04aa2c2a95d76508757f2075b0069ade0fab2ab40666168811965e1eb7f0434a"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T06:19:40Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:3a16868612ec70dac55f60dc4f81d39ed478b889ea467674548cc7f3bb5cf4fa",
+        "sha256:02b3a2977893f27d7724c346e82d1bc28452e1d6c54fb227a270f7dd5e558fff",
+        "sha256:ff5d0492172043af04c2d434f04916162b9826e05c2d2dbb6b85e0504322e3cf",
+        "sha256:04aa2c2a95d76508757f2075b0069ade0fab2ab40666168811965e1eb7f0434a"
+      ],
+      "patch": [],
+      "reason": "Batch 23 add Anchor pure New Zealand butter 227g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "3088",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "0.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "82.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "0.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "10",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "738",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.03",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "declared_contains": [
+        "milk"
+      ],
+      "inferred_from_ingredients": [
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "227",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "7009.8",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "1.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "188.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "1.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "22.7",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "1675.3",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.07",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:341bad7fb0695bec2bf213a24c99cc09389ebc5dc884766623586b16fc512ea9",
+  "label_fingerprint": "sha256:b6cffedaf44ee5ae2e2039aa58910822030c36ec7442adc8cf899abd3242cb10"
+}

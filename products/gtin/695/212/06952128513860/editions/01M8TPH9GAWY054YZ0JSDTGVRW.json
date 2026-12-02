@@ -1,0 +1,391 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06952128513860",
+  "edition_id": "01M8TPH9GAWY054YZ0JSDTGVRW",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "52.5",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1386",
+          "unit": "kJ",
+          "nrv_pct": "17"
+        },
+        {
+          "nutrient": "protein",
+          "value": "5.8",
+          "unit": "g",
+          "nrv_pct": "10"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0.2",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "75.7",
+          "unit": "g",
+          "nrv_pct": "25"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "1.5",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "13",
+          "unit": "mg",
+          "nrv_pct": "1"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "麦芽糖醇液",
+            "ins": "965",
+            "is_additive": true
+          },
+          {
+            "name": "麦芽糖醇",
+            "ins": "965",
+            "is_additive": true
+          },
+          {
+            "name": "明胶"
+          },
+          {
+            "name": "赤藓糖醇",
+            "ins": "968",
+            "is_additive": true
+          },
+          {
+            "name": "食用香精"
+          },
+          {
+            "name": "柠檬酸",
+            "ins": "330",
+            "is_additive": true
+          },
+          {
+            "name": "琼脂",
+            "ins": "406",
+            "is_additive": true
+          },
+          {
+            "name": "DL-苹果酸",
+            "ins": "296",
+            "is_additive": true
+          },
+          {
+            "name": "中链甘油三酯"
+          },
+          {
+            "name": "浓缩紫胡萝卜清汁"
+          },
+          {
+            "name": "浓缩苹果汁"
+          },
+          {
+            "name": "巴西棕榈蜡",
+            "ins": "903",
+            "is_additive": true
+          },
+          {
+            "name": "γ-氨基丁酸",
+            "qualifier": "添加量：0.04%"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": [
+        "fish",
+        "milk",
+        "soybeans",
+        "tree_nuts"
+      ]
+    },
+    "special_indicators": [
+      {
+        "name": "γ-氨基丁酸添加量",
+        "value": "0.04",
+        "unit": "%"
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "MUJI",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "热红酒味γ-氨基丁酸软糖"
+      },
+      {
+        "lang": "en",
+        "text": "Mulled Wine Flavored GABA Gummies"
+      }
+    ],
+    "declared_category": "混合胶型凝胶糖果",
+    "net_content_label": "52.5克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "麦芽糖醇液、麦芽糖醇、明胶、赤藓糖醇、食用香精、柠檬酸、琼脂、DL-苹果酸、中链甘油三酯、浓缩紫胡萝卜清汁、浓缩苹果汁、巴西棕榈蜡、γ-氨基丁酸(添加量：0.04%)"
+      }
+    ],
+    "allergens_raw_text": "致敏物质提示:此生产线也加工含有鱼类及其制品、大豆及其制品、乳及乳制品(包含乳糖)、坚果及其果仁类制品的产品。",
+    "origin": {
+      "country": "CN",
+      "region": "江苏省泰州市",
+      "raw_text": "江苏省泰州市"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "无印良品(上海)商业有限公司",
+        "address": "上海市静安区南京西路1601号35楼"
+      },
+      {
+        "role": "commissioner",
+        "name": "浙江省茶叶集团股份有限公司",
+        "address": "浙江省杭州市上城区小营街道清吟街110号429室"
+      },
+      {
+        "role": "manufacturer",
+        "name": "艾兰得营养品泰州有限公司",
+        "address": "泰州市健康大道805号G101栋",
+        "license": "SC11332127100273"
+      }
+    ],
+    "product_standard": [
+      "GB 17399"
+    ],
+    "shelf_life": {
+      "value": "12",
+      "unit": "month",
+      "label": "12个月"
+    },
+    "storage_text": "请避免阳光直射,并请在28℃以下的阴凉处保存。",
+    "claims_text": [
+      "低糖",
+      "每日活力",
+      "γ-氨基丁酸食用量≤500毫克/天。",
+      "本产品可能出现适度粘连、变形、轻微返砂、适度颜色变化、口感软硬变化、保质期内可能会有轻微的脂肪氧化气味,不是品质问题,请放心食用。",
+      "为保证产品品质,开封后请尽快食用,未食用完请保持封口密封。",
+      "请充分咀嚼后食用,勿一口吞食。老人和小孩请在监护下食用。"
+    ],
+    "translations": [
+      {
+        "lang": "zh-Hans",
+        "field": "brand",
+        "text": "無印良品",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "a362b68514153923fec075a1bde5bf0af619615c7110c995182d59c0ef724e89",
+      "media_ref": "opf-media://sha256/a362b68514153923fec075a1bde5bf0af619615c7110c995182d59c0ef724e89",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "specimen_id": "sp-b23-muji-gaba",
+      "evidence_id": "sha256:a362b68514153923fec075a1bde5bf0af619615c7110c995182d59c0ef724e89"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "d51aa049a68b810a82b7c8f60b71f038ca889e5ff052c40e6f791918d1b441e2",
+      "media_ref": "opf-media://sha256/d51aa049a68b810a82b7c8f60b71f038ca889e5ff052c40e6f791918d1b441e2",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "specimen_id": "sp-b23-muji-gaba",
+      "evidence_id": "sha256:d51aa049a68b810a82b7c8f60b71f038ca889e5ff052c40e6f791918d1b441e2"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T06:19:40Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:a362b68514153923fec075a1bde5bf0af619615c7110c995182d59c0ef724e89",
+        "sha256:d51aa049a68b810a82b7c8f60b71f038ca889e5ff052c40e6f791918d1b441e2"
+      ],
+      "patch": [],
+      "reason": "Batch 23 add MUJI mulled wine GABA gummies 52.5g (v0.3.7 zero-bound sub-nutrient)"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1386",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "5.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "value": "0.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "75.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "1.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "13",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "331.3",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.03",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "296",
+      "330",
+      "406",
+      "903",
+      "965",
+      "968"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": [
+        "fish",
+        "milk",
+        "soybeans",
+        "tree_nuts"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "52.5",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "727.7",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "0.26",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "0.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "39.7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "0.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "6.8",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "173.9",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.02",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:9a6b383a7c78d0428bb249079ca9c36436a156341a865903175010eaab6d38f0",
+  "label_fingerprint": "sha256:b6698854fca05a5846eefec1bb77c1723466644a450f967a4eea3967f00b6627"
+}

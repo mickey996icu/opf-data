@@ -1,0 +1,479 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:08801115212713",
+  "edition_id": "01M8TPHAMZ041XJ9K8S6S50Q8V",
+  "rev": 1,
+  "track": "KR/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "KR/MFDS-2024",
+    "net_content": [
+      {
+        "value": "138",
+        "unit": "g"
+      }
+    ],
+    "serving_size": {
+      "value": "138",
+      "unit": "g"
+    },
+    "nutrition_declared": {
+      "basis": {
+        "value": "138",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "200",
+          "unit": "kcal"
+        },
+        {
+          "nutrient": "protein",
+          "value": "7",
+          "unit": "g",
+          "nrv_pct": "13"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "8",
+          "unit": "g",
+          "nrv_pct": "15"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "5",
+          "unit": "g",
+          "nrv_pct": "33"
+        },
+        {
+          "nutrient": "fat_trans",
+          "value": "0.2",
+          "unit": "g"
+        },
+        {
+          "nutrient": "cholesterol",
+          "value": "20",
+          "unit": "mg",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "carbs_total",
+          "value": "25",
+          "unit": "g",
+          "nrv_pct": "8"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "22",
+          "unit": "g",
+          "nrv_pct": "22"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "100",
+          "unit": "mg",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "150",
+          "unit": "mg",
+          "nrv_pct": "21"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "ko",
+        "nodes": [
+          {
+            "name": "원유",
+            "qualifier": "72.7%",
+            "allergens": [
+              "milk"
+            ],
+            "children": [
+              {
+                "name": "국산"
+              }
+            ]
+          },
+          {
+            "name": "초코링",
+            "qualifier": "초콜릿가공품；9.42%",
+            "children": [
+              {
+                "name": "설탕"
+              },
+              {
+                "name": "전지분유",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "코코아버터"
+              },
+              {
+                "name": "코코아매스"
+              },
+              {
+                "name": "쌀가루"
+              },
+              {
+                "name": "향료",
+                "is_additive": true,
+                "children": [
+                  {
+                    "name": "바닐라향",
+                    "is_additive": true
+                  }
+                ]
+              },
+              {
+                "name": "독일산"
+              }
+            ]
+          },
+          {
+            "name": "설탕"
+          },
+          {
+            "name": "정제수"
+          },
+          {
+            "name": "탈지분유",
+            "qualifier": "2.8%",
+            "allergens": [
+              "milk"
+            ],
+            "children": [
+              {
+                "name": "국산"
+              }
+            ]
+          },
+          {
+            "name": "올리고당"
+          },
+          {
+            "name": "유크림",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "분리유단백",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "향료",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "밀크바닐라향",
+                "is_additive": true,
+                "allergens": [
+                  "milk"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "아미드펙틴"
+          },
+          {
+            "name": "유산균"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "may_contain": [
+        "beef",
+        "buckwheat",
+        "eggs",
+        "peanuts",
+        "pork",
+        "tree_nuts"
+      ]
+    }
+  },
+  "attributes": {
+    "brand": "서울우유",
+    "product_name": [
+      {
+        "lang": "ko",
+        "text": "비요뜨 초코링"
+      }
+    ],
+    "declared_category": "농후발효유",
+    "net_content_label": "138 g",
+    "ingredients_text": [
+      {
+        "lang": "ko",
+        "text": "원재료명 및 함량: 원유 72.7%(국산), 초코링(초콜릿가공품) 9.42%[(설탕, 전지분유, 코코아버터, 코코아매스, 쌀가루, 향료(바닐라향)), 독일산], 설탕, 정제수, 탈지분유 2.8%(국산), 올리고당, 유크림, 분리유단백, 향료(밀크바닐라향), 아미드펙틴, 유산균"
+      }
+    ],
+    "allergens_raw_text": "우유, 밀, 대두 함유 / 계란, 메밀, 호두, 땅콩, 돼지고기, 쇠고기, 잣 혼입 가능",
+    "origin": {
+      "country": "KR",
+      "region": "경기도 양주시",
+      "raw_text": "경기도 양주시 은현면 예원대학로 62"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "서울우유협동조합 양주신공장",
+        "address": "경기도 양주시 은현면 예원대학로 62",
+        "license": "품목보고번호:202002671926"
+      }
+    ],
+    "storage_text": "0~10℃ 냉장보관",
+    "claims_text": [
+      "초코링 13 g",
+      "냉장제품"
+    ],
+    "translations": [
+      {
+        "lang": "zh-Hans",
+        "field": "brand",
+        "text": "首尔牛奶",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      },
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "Seoul Milk",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      },
+      {
+        "lang": "zh-Hans",
+        "field": "product_name",
+        "text": "비요뜨 巧克力圈味酸奶",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      },
+      {
+        "lang": "en",
+        "field": "product_name",
+        "text": "Viyott Choco Ring",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "5a62d86a16c44d55af1dcd3e2e9a097cfa73d3d4f3165d79a42acd23e4eb50a2",
+      "media_ref": "opf-media://sha256/5a62d86a16c44d55af1dcd3e2e9a097cfa73d3d4f3165d79a42acd23e4eb50a2",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "specimen_id": "sp-b23-kr-chocoring",
+      "evidence_id": "sha256:5a62d86a16c44d55af1dcd3e2e9a097cfa73d3d4f3165d79a42acd23e4eb50a2"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T06:19:41Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:5a62d86a16c44d55af1dcd3e2e9a097cfa73d3d4f3165d79a42acd23e4eb50a2"
+      ],
+      "patch": [],
+      "reason": "Batch 23 add Seoul Milk Viyott Choco Ring 138g (KR/MFDS-2024 circular lid mask)"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kcal": {
+        "value": "144.9",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "protein": {
+        "value": "5.1",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "fat_total": {
+        "value": "5.8",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "fat_saturated": {
+        "value": "3.6",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "fat_trans": {
+        "value": "0.1",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "cholesterol": {
+        "value": "14.5",
+        "unit": "mg",
+        "basis": "derived"
+      },
+      "carbs_total": {
+        "value": "18.1",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sugars_total": {
+        "value": "15.9",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sodium": {
+        "value": "72.5",
+        "unit": "mg",
+        "basis": "derived"
+      },
+      "calcium": {
+        "value": "108.7",
+        "unit": "mg",
+        "basis": "derived"
+      },
+      "energy_kj": {
+        "value": "606.3",
+        "unit": "kJ",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.18",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "milk"
+      ],
+      "may_contain": [
+        "beef",
+        "buckwheat",
+        "eggs",
+        "peanuts",
+        "pork",
+        "tree_nuts"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "138",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kcal": {
+          "value": "200",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_trans": {
+          "value": "0.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "cholesterol": {
+          "value": "20",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "carbs_total": {
+          "value": "25",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "21.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "100.1",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "calcium": {
+          "value": "150",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kj": {
+          "value": "836.7",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.25",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "DERIVED_FROM_SERVING_BASIS",
+      "field": "nutrition_declared.basis",
+      "detail": "Normalized to 100g from declared basis 138g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    },
+    {
+      "code": "CARBS_TOTAL_INCLUDES_FIBER",
+      "field": "carbs_total",
+      "detail": "KR/MFDS-2024 declares total carbohydrates including dietary fiber"
+    }
+  ],
+  "core_fingerprint": "sha256:f063abff4538ffeb78d0328bcb3db3adb324c1ac7a5a6ab8702c78c3570655b3",
+  "label_fingerprint": "sha256:6c68d03173a03b3c8c98ffbe84d62801e7039a1524f0e1aaa020b4dc4210860e"
+}

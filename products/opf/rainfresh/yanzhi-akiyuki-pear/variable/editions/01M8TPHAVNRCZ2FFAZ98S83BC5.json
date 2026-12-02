@@ -1,0 +1,131 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:rainfresh/yanzhi-akiyuki-pear/variable",
+  "edition_id": "01M8TPHAVNRCZ2FFAZ98S83BC5",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬果）豁免强制标示营养成分表"
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "羊脂秋月梨"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "天口味",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "羊脂秋月梨"
+      }
+    ],
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "羊脂秋月梨"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "山东省莱阳市",
+      "raw_text": "山东莱阳"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "天虹数科商业股份有限公司",
+        "address": "深圳市南山区中心路(深圳湾段)3019号天虹大厦9-14楼、17-20楼"
+      },
+      {
+        "role": "distributor",
+        "name": "深圳市金安达果业科技有限公司",
+        "address": "深圳市龙岗区良白路147号"
+      }
+    ],
+    "storage_text": "常温,冷藏更佳",
+    "claims_text": [
+      "一日三餐更新鲜",
+      "我们的承诺 权威检测·严选品质·100%无条件退货"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "Rainfresh",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      },
+      {
+        "lang": "en",
+        "field": "product_name",
+        "text": "Akiyuki Pear",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "cd0397bff7489d83b6c689702ab7f4737f4aaa0aa15490eafee637c3b7edac45",
+      "media_ref": "opf-media://sha256/cd0397bff7489d83b6c689702ab7f4737f4aaa0aa15490eafee637c3b7edac45",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "specimen_id": "sp-b23-rainfresh-pear",
+      "evidence_id": "sha256:cd0397bff7489d83b6c689702ab7f4737f4aaa0aa15490eafee637c3b7edac45"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T06:19:41Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:cd0397bff7489d83b6c689702ab7f4737f4aaa0aa15490eafee637c3b7edac45"
+      ],
+      "patch": [],
+      "reason": "Batch 23 add Rainfresh yanzhi akiyuki pear (exempt produce, omitted net_content)"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬果）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:67808930776f5221055e015627d845c07939094857a64896d7f85461e32bb568",
+  "label_fingerprint": "sha256:1afb1b96c21b6aa7db706a3112fd204517c5bad2e3261dd1d4723d726253c1e5"
+}
