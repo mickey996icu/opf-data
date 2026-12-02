@@ -1,0 +1,371 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06921279614276",
+  "edition_id": "01M8VHBEE6CTCHZFVT3AWCN9E1",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "150",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "600",
+          "unit": "kJ",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "protein",
+          "value": "26.9",
+          "unit": "g",
+          "nrv_pct": "45"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "3.3",
+          "unit": "g",
+          "nrv_pct": "6"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "1.2",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "712",
+          "unit": "mg",
+          "nrv_pct": "36"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "牛腱",
+            "qualifier": "≥90%"
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "酿造酱油",
+            "qualifier": "含",
+            "allergens": [
+              "soybeans"
+            ],
+            "children": [
+              {
+                "name": "焦糖色",
+                "ins": "150a",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "白酒"
+          },
+          {
+            "name": "冰糖"
+          },
+          {
+            "name": "鸡精调味料",
+            "allergens": [
+              "chicken"
+            ]
+          },
+          {
+            "name": "味精",
+            "ins": "621",
+            "is_additive": true
+          },
+          {
+            "name": "大骨浓汤",
+            "children": [
+              {
+                "name": "水"
+              },
+              {
+                "name": "鸡架"
+              },
+              {
+                "name": "猪骨",
+                "allergens": [
+                  "pork"
+                ]
+              },
+              {
+                "name": "猪皮",
+                "allergens": [
+                  "pork"
+                ]
+              },
+              {
+                "name": "生姜"
+              }
+            ]
+          },
+          {
+            "name": "蚝油",
+            "qualifier": "含",
+            "children": [
+              {
+                "name": "焦糖色",
+                "ins": "150a",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "食用香精"
+          },
+          {
+            "name": "呈味核苷酸二钠",
+            "ins": "635",
+            "is_additive": true
+          },
+          {
+            "name": "香辛料"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "may_contain": [
+        "crustaceans",
+        "eggs",
+        "fish",
+        "peanuts"
+      ]
+    }
+  },
+  "attributes": {
+    "brand": "千厨",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "卤牛腱"
+      }
+    ],
+    "declared_category": "熟肉制品（酱卤肉制品）",
+    "net_content_label": "150克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "牛腱（≥90%）、水、酿造酱油（含焦糖色）、食用盐、白酒、冰糖、鸡精调味料、味精、大骨浓汤（水、鸡架、猪骨、猪皮、生姜）、蚝油（含焦糖色）、白砂糖、食用香精、呈味核苷酸二钠、香辛料"
+      }
+    ],
+    "allergens_raw_text": "本产品含麸质的谷物及其制品、大豆及其制品，此生产线也加工含甲壳纲类动物及其制品、蛋类及其制品、鱼类及其制品、花生及其制品的食品",
+    "origin": {
+      "country": "CN",
+      "region": "广东省东莞市",
+      "raw_text": "广东省东莞市"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "东莞千厨食品有限公司",
+        "address": "广东省东莞市道滘镇小河大新东路10号之二",
+        "license": "SC10344190001285"
+      }
+    ],
+    "product_standard": [
+      "GB 2726"
+    ],
+    "shelf_life": {
+      "value": "7",
+      "unit": "day",
+      "label": "7天"
+    },
+    "storage_text": "0℃-4℃冷藏保存",
+    "usage_text": "开封即可食用",
+    "claims_text": [
+      "阿根廷整块牛腱，老卤筋肉醇香"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "f68d4050dde700622d8e8eedacd8c54f91c165004d5d1e7b3588000bc9db6922",
+      "media_ref": "opf-media://sha256/f68d4050dde700622d8e8eedacd8c54f91c165004d5d1e7b3588000bc9db6922",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-12",
+      "specimen_id": "sp-b24-qianchu-beef",
+      "evidence_id": "sha256:f68d4050dde700622d8e8eedacd8c54f91c165004d5d1e7b3588000bc9db6922"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "7726d113e6354c676f2cc79fd86fb2d48c02a2dcc2436ed5506b8993f629d1ac",
+      "media_ref": "opf-media://sha256/7726d113e6354c676f2cc79fd86fb2d48c02a2dcc2436ed5506b8993f629d1ac",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-12",
+      "specimen_id": "sp-b24-qianchu-beef",
+      "evidence_id": "sha256:7726d113e6354c676f2cc79fd86fb2d48c02a2dcc2436ed5506b8993f629d1ac"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T14:08:20Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:f68d4050dde700622d8e8eedacd8c54f91c165004d5d1e7b3588000bc9db6922",
+        "sha256:7726d113e6354c676f2cc79fd86fb2d48c02a2dcc2436ed5506b8993f629d1ac"
+      ],
+      "patch": [],
+      "reason": "Batch 24 add Qianchu spiced beef shank 150g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "600",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "26.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "3.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "1.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "712",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "143.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.78",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "150a",
+      "621",
+      "635"
+    ],
+    "allergens": {
+      "contains": [
+        "chicken",
+        "gluten_cereals",
+        "pork",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "chicken",
+        "pork",
+        "soybeans"
+      ],
+      "may_contain": [
+        "crustaceans",
+        "eggs",
+        "fish",
+        "peanuts"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "150",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "900",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "40.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "1.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "1068",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "215.1",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "2.67",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:db8f092aef7c19b236fbc544d2fadfe69196831ff93b6e51807869f3eb158f59",
+  "label_fingerprint": "sha256:f08b5a04e6f981e492600539be89dc9b517004773543122970a65fc623e7c657"
+}
