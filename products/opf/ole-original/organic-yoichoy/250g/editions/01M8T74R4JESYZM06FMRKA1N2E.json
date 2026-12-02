@@ -1,0 +1,118 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:ole-original/organic-yoichoy/250g",
+  "edition_id": "01M8T74R4JESYZM06FMRKA1N2E",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "250",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "single_ingredient_unprocessed",
+      "legal_basis": "GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表"
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "有机油菜仔"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "Olé Original",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "Olé Original 有机油菜仔"
+      }
+    ],
+    "net_content_label": "250g/份",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "有机油菜仔"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "江西省赣州市全南县",
+      "raw_text": "江西省赣州市全南县"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "深圳成武金石农业开发有限公司"
+      }
+    ],
+    "storage_text": "常温（建议冷藏）",
+    "lot_code_rule": "店内条码:2150243860010",
+    "in_store_barcodes": [
+      {
+        "retailer": "Olé",
+        "code": "2150243860010"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "847fb60ab9b7f197e88689b5292f1c611b9d6a7ac86c1aacf0b92896479c3714",
+      "media_ref": "opf-media://sha256/847fb60ab9b7f197e88689b5292f1c611b9d6a7ac86c1aacf0b92896479c3714",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-12",
+      "evidence_id": "sha256:847fb60ab9b7f197e88689b5292f1c611b9d6a7ac86c1aacf0b92896479c3714"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:50:40Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:847fb60ab9b7f197e88689b5292f1c611b9d6a7ac86c1aacf0b92896479c3714"
+      ],
+      "patch": [],
+      "reason": "Batch 21 add Ole Original organic yu choy 250g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'single_ingredient_unprocessed' (GB 28050 初级食用农产品（生鲜蔬菜）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:cb29684011fd5bf566d05dfdcd64198d8ee5e6f60d4845e3fa72ebc70b74e7c6",
+  "label_fingerprint": "sha256:b8ae2284dd0e63a3c5cac36fb5efeaf5ec9dcca86f2af9a4d64282bf8c2825cf"
+}
