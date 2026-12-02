@@ -1,0 +1,341 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:04895016035520",
+  "edition_id": "01M8T4TVYJCWMQ591HHZSYMJ16",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "310",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "116",
+          "unit": "kJ",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "6.8",
+          "unit": "g",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "0",
+          "unit": "mg",
+          "nrv_pct": "0"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "雪梨",
+            "qualifier": "8.0%"
+          },
+          {
+            "name": "冰糖"
+          },
+          {
+            "name": "苹果",
+            "qualifier": "6.0%"
+          },
+          {
+            "name": "浓缩苹果汁",
+            "qualifier": "1.7%"
+          },
+          {
+            "name": "无花果",
+            "qualifier": "0.4%"
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": [
+        "eggs",
+        "fish",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "soybeans",
+        "tree_nuts"
+      ]
+    },
+    "special_indicators": [
+      {
+        "name": "果汁含量",
+        "qualifier": ">=",
+        "value": "10",
+        "unit": "%"
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "鸿福堂",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "苹果雪梨无花果果汁饮品"
+      }
+    ],
+    "net_content_label": "310mL",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、雪梨(8.0%)、冰糖、苹果(6.0%)、浓缩苹果汁(1.7%)、无花果(0.4%)"
+      }
+    ],
+    "allergens_raw_text": "此生产线也加工含有麸质的谷物、鱼类制品、蛋类、花生、乳类、大豆及坚果的食品。",
+    "origin": {
+      "country": "CN",
+      "region": "广东省江门市",
+      "raw_text": "广东省江门市"
+    },
+    "parties": [
+      {
+        "role": "distributor",
+        "name": "鸿福堂国际有限公司"
+      },
+      {
+        "role": "commissioner",
+        "name": "鸿福堂(中国)发展有限公司",
+        "address": "香港新界大埔工业邨大景街11号"
+      },
+      {
+        "role": "manufacturer",
+        "name": "鸿福堂(开平)保健食品有限公司",
+        "address": "广东省江门市开平市翠山湖新区翠山湖大道5号",
+        "license": "SC10644078301322"
+      }
+    ],
+    "product_standard": [
+      "GB/T 31121"
+    ],
+    "storage_text": "1℃-7℃下冷藏,并储存于清洁处。",
+    "usage_text": "沉淀物属正常现象,饮用前请先摇匀。",
+    "claims_text": [
+      "注意事项:开盖后请及时饮用,如发现胀瓶,请勿饮用。请勿脱离冷藏30分钟以上。"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "HUNG FOOK TONG",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "d83a684e948ca66433f1429fa4833b57aa8212cba5d88ad5392f77149332be5a",
+      "media_ref": "opf-media://sha256/d83a684e948ca66433f1429fa4833b57aa8212cba5d88ad5392f77149332be5a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:d83a684e948ca66433f1429fa4833b57aa8212cba5d88ad5392f77149332be5a",
+      "specimen_id": "sp-01m8t4tvyj"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "5720f126a40846b24ecaef3d7759513fd33ea242a0ef6343198e4729e0cabead",
+      "media_ref": "opf-media://sha256/5720f126a40846b24ecaef3d7759513fd33ea242a0ef6343198e4729e0cabead",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:5720f126a40846b24ecaef3d7759513fd33ea242a0ef6343198e4729e0cabead",
+      "specimen_id": "sp-01m8t4tvyj"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "535f20db95335e166389ac51f9b04d51b8b965e38d511d8fac5e9b0993c1a547",
+      "media_ref": "opf-media://sha256/535f20db95335e166389ac51f9b04d51b8b965e38d511d8fac5e9b0993c1a547",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:535f20db95335e166389ac51f9b04d51b8b965e38d511d8fac5e9b0993c1a547",
+      "specimen_id": "sp-01m8t4tvyj"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:10:19Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:d83a684e948ca66433f1429fa4833b57aa8212cba5d88ad5392f77149332be5a",
+        "sha256:5720f126a40846b24ecaef3d7759513fd33ea242a0ef6343198e4729e0cabead",
+        "sha256:535f20db95335e166389ac51f9b04d51b8b965e38d511d8fac5e9b0993c1a547"
+      ],
+      "patch": [],
+      "reason": "Batch 19 add Hung Fook Tong apple snow pear fig juice 310mL"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "value": "116",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "6.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "qualifier": "<",
+        "value": "5",
+        "unit": "mg",
+        "basis": "regulatory_upper_bound"
+      },
+      "energy_kcal": {
+        "value": "27.7",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.01",
+        "unit": "g",
+        "basis": "regulatory_upper_bound",
+        "qualifier": "<"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": [
+        "eggs",
+        "fish",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "soybeans",
+        "tree_nuts"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "310",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "359.6",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "1.55",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "1.55",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "21.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "15.5",
+          "unit": "mg",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "energy_kcal": {
+          "value": "85.9",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.03",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sodium",
+      "detail": "Declared 0 mg under CN/GB28050-2011 zero-threshold rule implies <5 mg/100ml"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:906767d02302cc362a2fe540f3c8ea00d8219309aa8f84d9742bb659252fa63c",
+  "label_fingerprint": "sha256:8a878f9417a91e4ca450fc0f871a937def0308f5f1c818ddae590cd02cc6442d"
+}

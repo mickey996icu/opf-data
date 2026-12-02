@@ -1,0 +1,399 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06953905800524",
+  "edition_id": "01M8T4956RSY67QP54YB2FC74K",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "300",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1000",
+          "unit": "kJ",
+          "nrv_pct": "12"
+        },
+        {
+          "nutrient": "protein",
+          "value": "12",
+          "unit": "g",
+          "nrv_pct": "20"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "20",
+          "unit": "g",
+          "nrv_pct": "33"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "7.6",
+          "unit": "g",
+          "nrv_pct": "38"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "3.3",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "1",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "650",
+          "unit": "mg",
+          "nrv_pct": "33"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "亚麻籽猪肉",
+            "qualifier": "≥85%",
+            "allergens": [
+              "pork"
+            ]
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "羟丙基二淀粉磷酸酯",
+            "ins": "1442",
+            "is_additive": true
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "香辛料"
+          },
+          {
+            "name": "三聚磷酸钠",
+            "ins": "451(i)",
+            "is_additive": true
+          },
+          {
+            "name": "黑椒卤味调味料",
+            "children": [
+              {
+                "name": "复合调味料"
+              }
+            ]
+          },
+          {
+            "name": "D-异抗坏血酸钠",
+            "ins": "316",
+            "is_additive": true
+          },
+          {
+            "name": "乳酸链球菌素",
+            "ins": "234",
+            "is_additive": true
+          },
+          {
+            "name": "亚硝酸钠",
+            "ins": "250",
+            "is_additive": true
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "special_indicators": [
+      {
+        "name": "α-亚麻酸",
+        "qualifier": ">=",
+        "value": "600",
+        "unit": "mg/100g"
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "史蜜斯",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "亚麻籽猪肉午餐肉肠"
+      },
+      {
+        "lang": "en",
+        "text": "Flaxseed Pork Luncheon Meat Sausage"
+      }
+    ],
+    "declared_category": "肉灌肠类",
+    "quality_grade": "普通级",
+    "net_content_label": "300g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "亚麻籽猪肉(≥85%)、水、羟丙基二淀粉磷酸酯、白砂糖、食用盐、香辛料、三聚磷酸钠、黑椒卤味调味料(复合调味料)、D-异抗坏血酸钠、乳酸链球菌素、亚硝酸钠"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "河南省郑州市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "河南双汇投资发展股份有限公司"
+      },
+      {
+        "role": "manufacturer",
+        "name": "郑州双汇食品有限公司",
+        "address": "郑州经济技术开发区航海东路1897号",
+        "license": "SC10441019300064"
+      }
+    ],
+    "product_standard": [
+      "SB/T 10279"
+    ],
+    "shelf_life": {
+      "value": "90",
+      "unit": "day",
+      "label": "90天"
+    },
+    "storage_text": "0℃-4℃",
+    "usage_text": "油煎、涮锅、佐餐食用",
+    "claims_text": [
+      "1、高蛋白质,蛋白质≥12.0g/100g",
+      "2、富含α-亚麻酸,α-亚麻酸≥600mg/100g",
+      "3、减盐:对比本企业同类产品,钠含量减少25%以上",
+      "甄选双汇亚麻籽猪肉,含8倍α-亚麻酸*",
+      "*经第三方检测机构检测:亚麻籽猪肉原料中α-亚麻酸含量是普通生猪同部位原料的8倍以上。",
+      "温馨提示:本产品中黑色颗粒为香辛料颗粒,请放心食用。",
+      "注意:胀袋禁食"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "Smithfield",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "75f973e81ca66c5456f21d8566c25e99d50c284537cc8fba3ea76051f14f0260",
+      "media_ref": "opf-media://sha256/75f973e81ca66c5456f21d8566c25e99d50c284537cc8fba3ea76051f14f0260",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:75f973e81ca66c5456f21d8566c25e99d50c284537cc8fba3ea76051f14f0260",
+      "specimen_id": "sp-01m8t4956r"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "a6f561a07438468026fd7fafa514a50077e44101833920e2ce3d7989f5fa877b",
+      "media_ref": "opf-media://sha256/a6f561a07438468026fd7fafa514a50077e44101833920e2ce3d7989f5fa877b",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:a6f561a07438468026fd7fafa514a50077e44101833920e2ce3d7989f5fa877b",
+      "specimen_id": "sp-01m8t4956r"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "f9a0a98fb991fd577acd42cb0fdd5cd0f75d121cad80414ff19cc9441c77cf37",
+      "media_ref": "opf-media://sha256/f9a0a98fb991fd577acd42cb0fdd5cd0f75d121cad80414ff19cc9441c77cf37",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:f9a0a98fb991fd577acd42cb0fdd5cd0f75d121cad80414ff19cc9441c77cf37",
+      "specimen_id": "sp-01m8t4956r"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "ab6ccefb6566a92ab3f09a6948750d807e75200ccefc4d82737fa4effae8d22b",
+      "media_ref": "opf-media://sha256/ab6ccefb6566a92ab3f09a6948750d807e75200ccefc4d82737fa4effae8d22b",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:ab6ccefb6566a92ab3f09a6948750d807e75200ccefc4d82737fa4effae8d22b",
+      "specimen_id": "sp-01m8t4956r"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:00:39Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:75f973e81ca66c5456f21d8566c25e99d50c284537cc8fba3ea76051f14f0260",
+        "sha256:a6f561a07438468026fd7fafa514a50077e44101833920e2ce3d7989f5fa877b",
+        "sha256:f9a0a98fb991fd577acd42cb0fdd5cd0f75d121cad80414ff19cc9441c77cf37",
+        "sha256:ab6ccefb6566a92ab3f09a6948750d807e75200ccefc4d82737fa4effae8d22b"
+      ],
+      "patch": [],
+      "reason": "Batch 19 add Smithfield flaxseed pork luncheon meat sausage 300g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1000",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "12",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "20",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "7.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "3.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "650",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "239",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.63",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "1442",
+      "234",
+      "250",
+      "316",
+      "451(i)"
+    ],
+    "allergens": {
+      "contains": [
+        "pork"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "pork"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "300",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "3000",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "36",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "60",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "22.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "9.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "1950",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "717",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "4.89",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:879dd577ece06e0da9172988128cf0694e5e8a1caa399e9cb6fadbb201ee9258",
+  "label_fingerprint": "sha256:8c636b66106a8d44a298328f3021ce173117f647a1d74b61ee7ed2f0cd6d5ab4"
+}

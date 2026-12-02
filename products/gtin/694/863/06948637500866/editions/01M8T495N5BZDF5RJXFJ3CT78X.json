@@ -1,0 +1,351 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06948637500866",
+  "edition_id": "01M8T495N5BZDF5RJXFJ3CT78X",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "320",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1036",
+          "unit": "kJ",
+          "nrv_pct": "12"
+        },
+        {
+          "nutrient": "protein",
+          "value": "10.8",
+          "unit": "g",
+          "nrv_pct": "18"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "20.1",
+          "unit": "g",
+          "nrv_pct": "34"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "8.2",
+          "unit": "g",
+          "nrv_pct": "41"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "6.4",
+          "unit": "g",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "1.1",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "628",
+          "unit": "mg",
+          "nrv_pct": "31"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "猪肉",
+            "allergens": [
+              "pork"
+            ]
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "羟丙基二淀粉磷酸酯",
+            "ins": "1442",
+            "is_additive": true
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "味精",
+            "ins": "621",
+            "is_additive": true
+          },
+          {
+            "name": "香辛料"
+          },
+          {
+            "name": "三聚磷酸钠",
+            "ins": "451(i)",
+            "is_additive": true
+          },
+          {
+            "name": "D-异抗坏血酸钠",
+            "ins": "316",
+            "is_additive": true
+          },
+          {
+            "name": "复配增稠剂",
+            "children": [
+              {
+                "name": "卡拉胶",
+                "ins": "407",
+                "is_additive": true
+              },
+              {
+                "name": "氯化钾",
+                "ins": "508",
+                "is_additive": true
+              },
+              {
+                "name": "麦芽糊精"
+              }
+            ]
+          },
+          {
+            "name": "亚硝酸钠",
+            "ins": "250",
+            "is_additive": true
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "王家渡",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "王家渡低温午餐肉(猪肉原味)"
+      }
+    ],
+    "net_content_label": "320克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "猪肉、水、羟丙基二淀粉磷酸酯、食用盐、白砂糖、味精、香辛料、三聚磷酸钠、D-异抗坏血酸钠、复配增稠剂(卡拉胶、氯化钾、麦芽糊精)、亚硝酸钠"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "四川省眉山市",
+      "raw_text": "四川省眉山市"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "四川王家渡食品股份有限公司",
+        "address": "四川省眉山市东坡区文忠街北延段16号",
+        "license": "SC10351140200457"
+      }
+    ],
+    "product_standard": [
+      "T/CAB 0137"
+    ],
+    "shelf_life": {
+      "value": "5",
+      "unit": "month",
+      "label": "5个月"
+    },
+    "storage_text": "0-4℃冷藏保存",
+    "claims_text": [
+      "温馨提示:本产品包装出现胀袋、漏气时请勿食用"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "f3812c06d959efc0fd734763db0d68f47ba2622acc2c974cd308ebd75f4f51d8",
+      "media_ref": "opf-media://sha256/f3812c06d959efc0fd734763db0d68f47ba2622acc2c974cd308ebd75f4f51d8",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-07",
+      "evidence_id": "sha256:f3812c06d959efc0fd734763db0d68f47ba2622acc2c974cd308ebd75f4f51d8",
+      "specimen_id": "sp-01m8t495n5"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "c5661e228f7211ec78baeed530d053bf922730e4146ee1db0cda51cb301e9444",
+      "media_ref": "opf-media://sha256/c5661e228f7211ec78baeed530d053bf922730e4146ee1db0cda51cb301e9444",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-07",
+      "evidence_id": "sha256:c5661e228f7211ec78baeed530d053bf922730e4146ee1db0cda51cb301e9444",
+      "specimen_id": "sp-01m8t495n5"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:00:39Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:f3812c06d959efc0fd734763db0d68f47ba2622acc2c974cd308ebd75f4f51d8",
+        "sha256:c5661e228f7211ec78baeed530d053bf922730e4146ee1db0cda51cb301e9444"
+      ],
+      "patch": [],
+      "reason": "Batch 19 add Wangjiadu slow-cooked luncheon meat 320g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1036",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "10.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "20.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "8.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "6.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "1.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "628",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "247.6",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.57",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "1442",
+      "250",
+      "316",
+      "407",
+      "451(i)",
+      "508",
+      "621"
+    ],
+    "allergens": {
+      "contains": [
+        "pork"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "pork"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "320",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "3315.2",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "34.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "64.3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "26.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "20.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "3.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "2009.6",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "792.3",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "5.02",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:2daacbc1e0b5a59fe2e4004d4329d2e629f827f944a22950da168e6ca9845d67",
+  "label_fingerprint": "sha256:f0822c2b73b9dea8f13ec05d979ab055c1080881c20e4ffd9aa5b2d4b6feabc6"
+}

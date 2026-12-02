@@ -1,0 +1,530 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06956579805901",
+  "edition_id": "01M8T4TSTMWNV5B6TME5BH33WJ",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "292.2",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "709",
+          "unit": "kJ",
+          "nrv_pct": "8"
+        },
+        {
+          "nutrient": "protein",
+          "value": "8.4",
+          "unit": "g",
+          "nrv_pct": "14"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "5.1",
+          "unit": "g",
+          "nrv_pct": "9"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "1.5",
+          "unit": "g",
+          "nrv_pct": "8"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "22.2",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "3",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "259",
+          "unit": "mg",
+          "nrv_pct": "13"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "意面",
+            "children": [
+              {
+                "name": "干意大利面",
+                "qualifier": "≥55%",
+                "children": [
+                  {
+                    "name": "杜兰硬质粗粒小麦粉",
+                    "allergens": [
+                      "gluten_cereals"
+                    ]
+                  },
+                  {
+                    "name": "水"
+                  }
+                ]
+              },
+              {
+                "name": "水"
+              },
+              {
+                "name": "玉米油",
+                "children": [
+                  {
+                    "name": "非转基因"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "酱包",
+            "children": [
+              {
+                "name": "水"
+              },
+              {
+                "name": "番茄酱",
+                "qualifier": "≥15%",
+                "allergens": [
+                  "tomato"
+                ]
+              },
+              {
+                "name": "香肠切片",
+                "children": [
+                  {
+                    "name": "熏煮香肠"
+                  }
+                ]
+              },
+              {
+                "name": "黑猪梅花肉",
+                "qualifier": "≥13%"
+              },
+              {
+                "name": "牛肉",
+                "qualifier": "≥13%",
+                "allergens": [
+                  "beef"
+                ]
+              },
+              {
+                "name": "有机切块番茄",
+                "allergens": [
+                  "tomato"
+                ],
+                "children": [
+                  {
+                    "name": "番茄丁(块)罐头",
+                    "allergens": [
+                      "tomato"
+                    ],
+                    "qualifier": "≥8.5%"
+                  }
+                ]
+              },
+              {
+                "name": "大豆油",
+                "allergens": [
+                  "soybeans"
+                ],
+                "children": [
+                  {
+                    "name": "非转基因"
+                  }
+                ]
+              },
+              {
+                "name": "洋葱"
+              },
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "果葡糖浆"
+              },
+              {
+                "name": "食用盐"
+              },
+              {
+                "name": "大蒜"
+              },
+              {
+                "name": "淀粉"
+              },
+              {
+                "name": "酵母复合调味料"
+              },
+              {
+                "name": "黄油",
+                "allergens": [
+                  "milk"
+                ],
+                "children": [
+                  {
+                    "name": "巴氏杀菌稀奶油",
+                    "allergens": [
+                      "milk"
+                    ],
+                    "qualifier": "≥0.4%"
+                  }
+                ]
+              },
+              {
+                "name": "香辛料"
+              },
+              {
+                "name": "酵母抽提物"
+              }
+            ]
+          },
+          {
+            "name": "乳酪调味撒料",
+            "allergens": [
+              "milk"
+            ],
+            "children": [
+              {
+                "name": "干酪粉",
+                "qualifier": "≥55%",
+                "allergens": [
+                  "milk"
+                ],
+                "children": [
+                  {
+                    "name": "部分脱脂巴氏杀菌乳",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "食用盐"
+                  },
+                  {
+                    "name": "发酵菌种",
+                    "children": [
+                      {
+                        "name": "唾液链球菌嗜热亚种"
+                      },
+                      {
+                        "name": "瑞士乳杆菌",
+                        "allergens": [
+                          "milk"
+                        ]
+                      },
+                      {
+                        "name": "干酪乳酪杆菌",
+                        "allergens": [
+                          "milk"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "凝乳酶A",
+                    "allergens": [
+                      "milk"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "面包糠",
+                "children": [
+                  {
+                    "name": "小麦粉",
+                    "allergens": [
+                      "gluten_cereals"
+                    ]
+                  },
+                  {
+                    "name": "食用盐"
+                  }
+                ]
+              },
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "食用盐"
+              }
+            ]
+          },
+          {
+            "name": "黑胡椒碎",
+            "children": [
+              {
+                "name": "黑胡椒"
+              }
+            ]
+          },
+          {
+            "name": "欧芹碎",
+            "children": [
+              {
+                "name": "欧芹"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "韩熙美",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "星厨臻选博洛尼亚式番茄肉酱意大利面"
+      },
+      {
+        "lang": "en",
+        "text": "CHEF'S SELECTION BOLOGNESE PASTA"
+      }
+    ],
+    "declared_category": "方便湿面制品",
+    "net_content_label": "292.2g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "意面:干意大利面(≥55%)(杜兰硬质粗粒小麦粉、水)、水、玉米油(非转基因)。酱包:水、番茄酱(≥15%)、香肠切片(熏煮香肠)、黑猪梅花肉(≥13%)、牛肉(≥13%)、有机切块番茄(番茄丁(块)罐头)(≥8.5%)、大豆油(非转基因)、洋葱、白砂糖、果葡糖浆、食用盐、大蒜、淀粉、酵母复合调味料、黄油(巴氏杀菌稀奶油)(≥0.4%)、香辛料、酵母抽提物。乳酪调味撒料:干酪粉(≥55%)(部分脱脂巴氏杀菌乳、食用盐、发酵菌种(唾液链球菌嗜热亚种、瑞士乳杆菌、干酪乳酪杆菌)、凝乳酶A)、面包糠(小麦粉、食用盐)、白砂糖、食用盐。黑胡椒碎:黑胡椒。欧芹碎:欧芹。"
+      }
+    ],
+    "allergens_raw_text": "本产品含有小麦、大豆、乳成分。",
+    "origin": {
+      "country": "CN",
+      "region": "河北省邢台市",
+      "raw_text": "河北省邢台市"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "河北凤韩食品有限公司",
+        "address": "河北省隆尧县东方食品城裕华路中段",
+        "license": "SC11613052500108"
+      }
+    ],
+    "product_standard": [
+      "Q/FH 0003S"
+    ],
+    "storage_text": "0-10℃冷藏保存",
+    "usage_text": "锅炒版\n1.平底锅加入50ml水(或少许橄榄油),放入意面,炒制1分钟;\n2.倒入酱料,再炒制1分钟,放入撒料,即可享受美味意面。\n微波版\n1.将意面倒入可微波加热的盘子中,加入10ml水搅拌均匀,再将酱料均匀地撒在意面上;\n2.放入微波炉内加热2分钟30秒(700W基准),取出后拌匀,放入撒料,即可享受美味意面。\n注意事项:撕开包装盒时,请小心不要划伤手指;料理时,请小心不要烫伤;开封后请尽快食用。",
+    "claims_text": [
+      "意面:140g | 酱包:150g | 黑胡椒碎:1g | 乳酪调味撒料:1g | 欧芹碎:200mg"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "HEALTHY ME",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "be235b6a092a6a465487c1b1f74ea00370f12d7fa71f68f40e9c2a8059fd5990",
+      "media_ref": "opf-media://sha256/be235b6a092a6a465487c1b1f74ea00370f12d7fa71f68f40e9c2a8059fd5990",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:be235b6a092a6a465487c1b1f74ea00370f12d7fa71f68f40e9c2a8059fd5990",
+      "specimen_id": "sp-01m8t4tstm"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "1024951c46fc04a5be6620bab1e47cb22bf14f622e46911e408ed4a935f773e7",
+      "media_ref": "opf-media://sha256/1024951c46fc04a5be6620bab1e47cb22bf14f622e46911e408ed4a935f773e7",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:1024951c46fc04a5be6620bab1e47cb22bf14f622e46911e408ed4a935f773e7",
+      "specimen_id": "sp-01m8t4tstm"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:10:17Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:be235b6a092a6a465487c1b1f74ea00370f12d7fa71f68f40e9c2a8059fd5990",
+        "sha256:1024951c46fc04a5be6620bab1e47cb22bf14f622e46911e408ed4a935f773e7"
+      ],
+      "patch": [],
+      "reason": "Batch 19 add Healthy Me bolognese pasta 292.2g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "709",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "8.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "5.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "1.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "22.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "259",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "169.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.65",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "beef",
+        "gluten_cereals",
+        "milk",
+        "soybeans",
+        "tomato"
+      ],
+      "declared_contains": [
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "beef",
+        "gluten_cereals",
+        "milk",
+        "soybeans",
+        "tomato"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "292.2",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "2071.7",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "24.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "14.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "4.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "64.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "8.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "756.8",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "495.3",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "1.9",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:343dea4852a8a370ee1eabc0749f5b8ca261d94648d0eba5869251cc6b27bfac",
+  "label_fingerprint": "sha256:976ef48a5c804a8ee4c671ddf2ccc1510b1ba904b58cda0086567ca618f98cc5"
+}
