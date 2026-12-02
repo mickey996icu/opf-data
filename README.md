@@ -1,8 +1,8 @@
 # OpenPackagedFood Data (`opf-data`)
 
-**[English](README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md)** · **[🌐 Live Web Explorer & Static API](https://mickey996icu.github.io/opf-data/)** · **[🖼️ Label Media Store (`opf-media`)](https://github.com/mickey996icu/opf-media)** · **[🧰 Tooling, Spec & Agent Skill (`open-packaged-food`)](https://github.com/mickey996icu/open-packaged-food)**
+**[English](README.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md)** · **[🌐 Live Web Explorer & Static API](https://mickey996icu.github.io/opf-data/)** · **[📸 Capture & Modeling Guide](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/CAPTURE-AND-MODELING-GUIDE.md)** · **[🖼️ Label Media Store (`opf-media`)](https://github.com/mickey996icu/opf-media)** · **[🧰 Tooling, Spec & Agent Skill (`open-packaged-food`)](https://github.com/mickey996icu/open-packaged-food)**
 
-This repository is the canonical open database for **OpenPackagedFood (`opf` v0.2)**, hosting directory-structured industrial packaged food JSON records backed by cropped label photos or public registry sources (`products/`), official registry errata overlays (`overlays/`), and the automated GitHub Pages zero-auth static API (`/v1/`) and 7-language web database explorer. Cropped label evidence binaries live in the separate [`opf-media`](https://github.com/mickey996icu/opf-media) repository and are referenced solely via location-independent `opf-media://sha256/<hex>` URIs.
+This repository is the canonical open database for **OpenPackagedFood (`opf` v0.3)**, hosting directory-structured industrial packaged food JSON records backed by cropped label photos or public registry sources (`products/`), official registry errata overlays (`overlays/`), and the automated GitHub Pages zero-auth static API (`/v1/`) and 9-language web database explorer. Cropped label evidence binaries live in the separate [`opf-media`](https://github.com/mickey996icu/opf-media) repository and are referenced solely via location-independent `opf-media://sha256/<hex>` URIs.
 
 > **Clean Initialization (`products/.gitkeep`)**: `opf-data` initializes cleanly with `0` pre-populated placeholder records and never ships synthetic or unphotographed commercial seed data; only submissions backed by cropped label photos (or CC0 official public registries) are admitted under `products/`.
 
@@ -10,7 +10,7 @@ This repository is the canonical open database for **OpenPackagedFood (`opf` v0.
 
 ## Live Endpoints & Three-Repository Ecosystem
 
-- **Online Web Explorer & Static API Root**: [https://mickey996icu.github.io/opf-data/](https://mickey996icu.github.io/opf-data/) (read-only 7-language explorer with pure-static client-side barcode/QR scanning, Light & Dark themes)
+- **Online Web Explorer & Static API Root**: [https://mickey996icu.github.io/opf-data/](https://mickey996icu.github.io/opf-data/) (read-only 9-language explorer with pure-static client-side barcode/QR scanning, Light & Dark themes)
 - **Cropped Label Media Store**: [`mickey996icu/opf-media`](https://github.com/mickey996icu/opf-media)
 - **Specification, CLI & Agent Skill Repository**: [`mickey996icu/open-packaged-food`](https://github.com/mickey996icu/open-packaged-food)
 - **Licensing & Data Boundaries**: [**ODbL-1.0** (Database) / **DbCL-1.0** (Contents)](LICENSE-DATA) · [**CC BY-SA 4.0** (Cropped Label Evidence Media)](LICENSE-MEDIA) · [**Data Limitations**](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/DATA-LIMITATIONS.md) · [**Report Errata / Retraction**](https://github.com/mickey996icu/opf-data/issues/new?template=data_errata.yml)
@@ -44,7 +44,7 @@ If duplicate concurrent submissions were consolidated, consult `edition_redirect
 
 ### 3. Full History & Index Endpoints
 
-- **Metadata & Counts**: `/v1/meta.json` (`opf_schema: "0.2"`, `media_base_url`, `counts_by_resolution`, `counts_by_evidence_level`, `counts_by_market`)
+- **Metadata & Counts**: `/v1/meta.json` (`opf_schema: "0.3"`, `media_base_url`, `counts_by_resolution`, `counts_by_evidence_level`, `counts_by_market`)
 - **Full Product Document (`.full.json`)**: `/v1/gtin/{p1}/{p2}/{gtin14}.full.json` (verbatim `core.nutrition_declared`, UI highlight `ingredients_tree_annotated`, append-only `evidence[]`, and bidirectional RFC 6902 `revisions[]` supporting `<edition_id>@<rev>`)
 - **Non-GTIN Pre-Packaged Lookup (`opf:`)**: `/v1/opf/{brand}/{product}/{spec}.json` (and `.full.json`)
 - **Brand Directory**: `/v1/index/brands.json` $\rightarrow$ `/v1/index/brand/{brand_slug}.json`
@@ -57,7 +57,7 @@ If duplicate concurrent submissions were consolidated, consult `edition_redirect
 > **User vs. Developer Boundary**:
 > - The [Web Explorer](https://mickey996icu.github.io/opf-data/) is a **read-only lookup & local barcode/QR scanner** for everyday shoppers.
 > - Everyday end-user submissions open in **Phase 2** via AI Agents once `OPF_SUBMIT_URL` HTTP Relay is enabled.
-> - **Phase 1 accepts developer contributions only** via the standard three-repo pure-Git workflow (see [`CONTRIBUTING.md`](https://github.com/mickey996icu/open-packaged-food/blob/main/CONTRIBUTING.md)).
+> - **Phase 1 accepts developer contributions only** via the standard three-repo pure-Git workflow (see [`CONTRIBUTING.md`](https://github.com/mickey996icu/open-packaged-food/blob/main/CONTRIBUTING.md) and the **[Label Capture & Data Modeling Guide](https://github.com/mickey996icu/open-packaged-food/blob/main/docs/CAPTURE-AND-MODELING-GUIDE.md)**).
 
 ### Primary Path: Pure-Git Dual-PR Flow
 
@@ -91,7 +91,7 @@ If duplicate concurrent submissions were consolidated, consult `edition_redirect
 Developers who already have `uvx` and an authenticated `gh` session (`gh auth login`) may optionally run `opf pr` instead of manual git branching/pushing:
 
 ```bash
-uvx --from git+https://github.com/mickey996icu/open-packaged-food@v0.2.6 \
+uvx --from git+https://github.com/mickey996icu/open-packaged-food@v0.3.7 \
   opf pr --input draft.json \
   --photo nutrition_table=crop_nutrition.jpg \
   --photo ingredients_box=crop_ingredients.jpg \
@@ -100,7 +100,7 @@ uvx --from git+https://github.com/mickey996icu/open-packaged-food@v0.2.6 \
 
 ---
 
-## Source Directory Layout (`products/`, Schema `0.2`)
+## Source Directory Layout (`products/`, Schema `0.3`)
 
 ```text
 opf-data/
