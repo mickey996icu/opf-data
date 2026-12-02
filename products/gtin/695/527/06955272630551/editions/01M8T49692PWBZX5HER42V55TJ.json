@@ -216,12 +216,12 @@
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "other",
-      "cropped_sha256": "d4148617ba63e3e39c924d2313594fe947981404948ec160fffa54f6e6d4285c",
-      "media_ref": "opf-media://sha256/d4148617ba63e3e39c924d2313594fe947981404948ec160fffa54f6e6d4285c",
+      "cropped_sha256": "f373b6c7d858d911839df562f45f6ac1954d140c228aade3be1286b7a69b8149",
+      "media_ref": "opf-media://sha256/f373b6c7d858d911839df562f45f6ac1954d140c228aade3be1286b7a69b8149",
       "contributor": "github:mickey996icu",
       "reported_at": "2026-12-02",
       "vintage_month": "2026-11",
-      "evidence_id": "sha256:d4148617ba63e3e39c924d2313594fe947981404948ec160fffa54f6e6d4285c",
+      "evidence_id": "sha256:f373b6c7d858d911839df562f45f6ac1954d140c228aade3be1286b7a69b8149",
       "specimen_id": "sp-01m8t49692"
     }
   ],
@@ -234,7 +234,7 @@
       "provenance": "maintainer",
       "evidence_refs": [
         "sha256:4354c5a49fd68fc9fdc0355a3a12f67500ab1f55f805e788b817d1eb46c616fd",
-        "sha256:d4148617ba63e3e39c924d2313594fe947981404948ec160fffa54f6e6d4285c"
+        "sha256:f373b6c7d858d911839df562f45f6ac1954d140c228aade3be1286b7a69b8149"
       ],
       "patch": [],
       "reason": "Batch 19 add Sunlife HPP pastrami beef slices 120g"

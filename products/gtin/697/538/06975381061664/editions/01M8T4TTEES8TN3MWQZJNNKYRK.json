@@ -99,13 +99,13 @@
           },
           {
             "name": "酿造酱油",
+            "qualifier": "含",
             "allergens": [
               "soybeans"
             ],
             "children": [
               {
                 "name": "焦糖色",
-                "functional_class": "含",
                 "ins": "150a",
                 "is_additive": true
               }
@@ -160,6 +160,12 @@
         "qualifier": ">=",
         "value": "50",
         "unit": "%"
+      },
+      {
+        "name": "灭活益生菌(灭活前)",
+        "qualifier": ">=",
+        "value": "100",
+        "unit": "亿CFU/瓶"
       }
     ]
   },
@@ -206,7 +212,7 @@
       "酸甜脆爽·皮薄瓣大",
       "灭活益生菌≥100亿CFU/瓶(灭活前)",
       "食盐与本公司颖思坊亲口醋蒜瓣400克比较减盐20%以上。比较数据来自第三方检测报告。",
-      "温馨提示:本品采用鲜蒜制作,若商品中含有(芽胚、破损蒜、蒜皮)属正常现象,并非品质变化,可放心食用。"
+      "温馨提示:本品采用鲜蒜制作,若商品中含有(芽胚、破损的蒜、蒜皮)属正常现象,并非品质变化,可放心食用。"
     ]
   },
   "evidence": [
@@ -392,6 +398,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:37ec1a07ba82724251b710ea8de066cdccbeb4bee71bf3231b27ea086e0bdc4f",
-  "label_fingerprint": "sha256:fe7c7597f79b022d4211981fb9c0eba330be598116a8b627fbd6a1187653c848"
+  "core_fingerprint": "sha256:dea4b4ed5fa547b7274a39c65d45edadbc51624864f4a76e0c95404ee92cc8e0",
+  "label_fingerprint": "sha256:3468a70462b34db99e35e1fa0aee8c7472dbbe61199515a5b5c8deaf5338d9d1"
 }

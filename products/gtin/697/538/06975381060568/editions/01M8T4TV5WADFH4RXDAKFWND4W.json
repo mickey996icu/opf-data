@@ -151,6 +151,12 @@
         "qualifier": ">=",
         "value": "50",
         "unit": "%"
+      },
+      {
+        "name": "灭活益生菌(灭活前)",
+        "qualifier": ">=",
+        "value": "100",
+        "unit": "亿CFU/瓶"
       }
     ]
   },
@@ -380,6 +386,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:a881e385c695c6c6f0415617022ea7603ae49c4ca8307815e59e198ac82e40b1",
-  "label_fingerprint": "sha256:864c27bb7bd14eafa681badb54fad187e800887bd69f7ce8429ac80592339361"
+  "core_fingerprint": "sha256:88b27001093a7980ec39e84fcbea331aac1a2f4e52d61a0f3296c21daba0ab08",
+  "label_fingerprint": "sha256:178ba7a3bb31e669920e287ec57df096ec2b6ae8faf03b2a880d0be825eb2bf7"
 }
