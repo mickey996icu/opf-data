@@ -1,0 +1,432 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06953158500479",
+  "edition_id": "01M8T494JDDB2W7WWSGZSHQ8NM",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "135",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "475",
+          "unit": "kJ",
+          "nrv_pct": "6"
+        },
+        {
+          "nutrient": "protein",
+          "value": "16.8",
+          "unit": "g",
+          "nrv_pct": "28"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "3",
+          "unit": "g",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "1.4",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "4.6",
+          "unit": "g",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "3.6",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "828",
+          "unit": "mg",
+          "nrv_pct": "41"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "猪肉",
+            "qualifier": "添加量≥65%",
+            "allergens": [
+              "pork"
+            ]
+          },
+          {
+            "name": "饮用水"
+          },
+          {
+            "name": "食品添加剂",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "乳酸钾",
+                "is_additive": true
+              },
+              {
+                "name": "乳酸钠",
+                "ins": "325",
+                "is_additive": true
+              },
+              {
+                "name": "氯化钾",
+                "ins": "508",
+                "is_additive": true
+              },
+              {
+                "name": "三聚磷酸钠",
+                "ins": "451(i)",
+                "is_additive": true
+              },
+              {
+                "name": "卡拉胶",
+                "ins": "407",
+                "is_additive": true
+              },
+              {
+                "name": "D-异抗坏血酸钠",
+                "ins": "316",
+                "is_additive": true
+              },
+              {
+                "name": "焦磷酸钠",
+                "ins": "450",
+                "is_additive": true
+              },
+              {
+                "name": "5'-呈味核苷酸二钠",
+                "ins": "635",
+                "is_additive": true
+              },
+              {
+                "name": "碳酸钾",
+                "is_additive": true
+              },
+              {
+                "name": "乳酸链球菌素",
+                "ins": "234",
+                "is_additive": true
+              },
+              {
+                "name": "胭脂虫红",
+                "ins": "120",
+                "is_additive": true
+              },
+              {
+                "name": "亚硝酸钠",
+                "ins": "250",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "乳糖",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "鸡蛋蛋白粉",
+            "allergens": [
+              "eggs"
+            ]
+          },
+          {
+            "name": "大豆分离蛋白",
+            "allergens": [
+              "soybeans"
+            ]
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "食品用香精"
+          },
+          {
+            "name": "味精",
+            "ins": "621",
+            "is_additive": true
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "eggs",
+        "milk",
+        "soybeans"
+      ],
+      "may_contain": [
+        "gluten_cereals"
+      ]
+    }
+  },
+  "attributes": {
+    "brand": "伊藤食品",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "精肉培根(减盐)切片"
+      }
+    ],
+    "declared_category": "熟制猪肉培根",
+    "quality_grade": "普通级",
+    "net_content_label": "135克(45克×3)",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "猪肉(添加量≥65%),饮用水,食品添加剂(乳酸钾,乳酸钠,氯化钾,三聚磷酸钠,卡拉胶,D-异抗坏血酸钠,焦磷酸钠,5'-呈味核苷酸二钠,碳酸钾,乳酸链球菌素,胭脂虫红,亚硝酸钠),乳糖,白砂糖,鸡蛋蛋白粉,大豆分离蛋白,食用盐,食品用香精,味精"
+      }
+    ],
+    "allergens_raw_text": "本产品含有乳制品、蛋制品、大豆制品。本生产线也加工含有麸质的谷物及其制品的食品。",
+    "origin": {
+      "country": "CN",
+      "region": "河北省石家庄市",
+      "raw_text": "河北省石家庄市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "伊藤食品商贸(上海)有限公司",
+        "address": "上海市长宁区宣化路300号1303室"
+      },
+      {
+        "role": "manufacturer",
+        "name": "石家庄经济技术开发区长城食品有限公司",
+        "address": "河北省石家庄市石家庄经济技术开发区海南路100号",
+        "license": "SC10413011000166"
+      }
+    ],
+    "product_standard": [
+      "GB/T 23492"
+    ],
+    "storage_text": "0℃~4℃冷藏",
+    "usage_text": "开袋即食,亦可煎、烤或油炸食用",
+    "claims_text": [
+      "※与本品牌同类产品相比减盐25%以上",
+      "注意事项:胀袋禁食"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "ITOHAM",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "f193b85036a729b77e18d037af482837159b6f7e99c44fe115ec7617c9d520e8",
+      "media_ref": "opf-media://sha256/f193b85036a729b77e18d037af482837159b6f7e99c44fe115ec7617c9d520e8",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-10",
+      "evidence_id": "sha256:f193b85036a729b77e18d037af482837159b6f7e99c44fe115ec7617c9d520e8",
+      "specimen_id": "sp-01m8t494jd"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "bf6c1210a2a36ab3b541a690900d50fa629fb030b48ff0c1fb1fae72a9e80fbc",
+      "media_ref": "opf-media://sha256/bf6c1210a2a36ab3b541a690900d50fa629fb030b48ff0c1fb1fae72a9e80fbc",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-10",
+      "evidence_id": "sha256:bf6c1210a2a36ab3b541a690900d50fa629fb030b48ff0c1fb1fae72a9e80fbc",
+      "specimen_id": "sp-01m8t494jd"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:00:38Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:f193b85036a729b77e18d037af482837159b6f7e99c44fe115ec7617c9d520e8",
+        "sha256:bf6c1210a2a36ab3b541a690900d50fa629fb030b48ff0c1fb1fae72a9e80fbc"
+      ],
+      "patch": [],
+      "reason": "Batch 19 add Itoham reduced-salt bacon 135g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "475",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "16.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "1.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "4.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "3.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "828",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "113.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "2.07",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "120",
+      "234",
+      "250",
+      "316",
+      "325",
+      "407",
+      "450",
+      "451(i)",
+      "508",
+      "621",
+      "635"
+    ],
+    "allergens": {
+      "contains": [
+        "eggs",
+        "milk",
+        "pork",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "eggs",
+        "milk",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "eggs",
+        "milk",
+        "pork",
+        "soybeans"
+      ],
+      "may_contain": [
+        "gluten_cereals"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "135",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "641.3",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "22.7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "4.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "1.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "6.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "4.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "1117.8",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "153.2",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "2.79",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:fdb62fbe7ca3755a5114ce6eed0b589f147d0cac4951f176fe823352b7ab5224",
+  "label_fingerprint": "sha256:d50c46300dd8efc7e75742bc3f42c2ae5bf622a1d954cd79b5a8ad5cb0fa28a5"
+}

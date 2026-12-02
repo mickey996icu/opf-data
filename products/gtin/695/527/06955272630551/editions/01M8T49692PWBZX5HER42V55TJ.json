@@ -1,0 +1,386 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06955272630551",
+  "edition_id": "01M8T49692PWBZX5HER42V55TJ",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "120",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "571",
+          "unit": "kJ",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "protein",
+          "value": "21.4",
+          "unit": "g",
+          "nrv_pct": "36"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "1.7",
+          "unit": "g",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0.9",
+          "unit": "g",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "8.5",
+          "unit": "g",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "600",
+          "unit": "mg",
+          "nrv_pct": "30"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "牛肉",
+            "qualifier": "≥91%",
+            "allergens": [
+              "beef"
+            ]
+          },
+          {
+            "name": "骨汤",
+            "children": [
+              {
+                "name": "水"
+              },
+              {
+                "name": "猪骨",
+                "allergens": [
+                  "pork"
+                ]
+              },
+              {
+                "name": "鸡骨",
+                "allergens": [
+                  "chicken"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "复合调味料"
+          },
+          {
+            "name": "蜂蜜"
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "香辛料"
+          },
+          {
+            "name": "小牛动物球菌",
+            "children": [
+              {
+                "name": "经灭活"
+              }
+            ]
+          },
+          {
+            "name": "肉葡萄球菌",
+            "children": [
+              {
+                "name": "经灭活"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": [
+        "crustaceans",
+        "eggs",
+        "fish",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "soybeans",
+        "tree_nuts"
+      ]
+    }
+  },
+  "attributes": {
+    "brand": "膳立方",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "HPP帕斯雀牛肉片(黑椒风味)"
+      }
+    ],
+    "declared_category": "熟肉制品",
+    "net_content_label": "120g(60gx2)",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "牛肉(≥91%)、骨汤(水、猪骨、鸡骨)、复合调味料、蜂蜜、食用盐、香辛料、小牛动物球菌(经灭活)、肉葡萄球菌(经灭活)"
+      }
+    ],
+    "allergens_raw_text": "此生产线也加工含有麸质的谷物类、甲壳纲类动物、鱼类、大豆类、蛋类、坚果类、花生类、乳类成分的产品",
+    "origin": {
+      "country": "CN",
+      "region": "河南省驻马店市",
+      "raw_text": "河南省驻马店市"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "河南尚品食品有限公司",
+        "address": "河南省驻马店市产业集聚区东源路002号",
+        "license": "SC10441170200230"
+      }
+    ],
+    "product_standard": [
+      "GB 2726"
+    ],
+    "shelf_life": {
+      "value": "75",
+      "unit": "day",
+      "label": "75天"
+    },
+    "storage_text": "0-4℃冷藏保存",
+    "usage_text": "开袋即食",
+    "claims_text": [
+      "超高压杀菌",
+      "HPP(High Pressure Processing)",
+      "清洁标签*",
+      "HPP锁鲜",
+      "*本产品标签符合T/CS 049《低温熟肉制品清洁标签通用指南》(实施日期2025年6月12日)",
+      "*与生产企业同类黑椒牛肉切片产品相比减盐25%以上",
+      "高蛋白低脂肪",
+      "注意:胀袋禁食",
+      "温馨提示:不同批次牛肉原料色泽有差异,属正常现象请放心食用,对风味口感不会造成影响。牛肉切面呈现出绿色或彩虹般的彩色反光,这被称为\"光栅效应\",并非质量问题,可放心食用,如有漏气或胀包请勿食用,可与商家调换"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "Sunlife",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "4354c5a49fd68fc9fdc0355a3a12f67500ab1f55f805e788b817d1eb46c616fd",
+      "media_ref": "opf-media://sha256/4354c5a49fd68fc9fdc0355a3a12f67500ab1f55f805e788b817d1eb46c616fd",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:4354c5a49fd68fc9fdc0355a3a12f67500ab1f55f805e788b817d1eb46c616fd",
+      "specimen_id": "sp-01m8t49692"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "d4148617ba63e3e39c924d2313594fe947981404948ec160fffa54f6e6d4285c",
+      "media_ref": "opf-media://sha256/d4148617ba63e3e39c924d2313594fe947981404948ec160fffa54f6e6d4285c",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:d4148617ba63e3e39c924d2313594fe947981404948ec160fffa54f6e6d4285c",
+      "specimen_id": "sp-01m8t49692"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:00:40Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:4354c5a49fd68fc9fdc0355a3a12f67500ab1f55f805e788b817d1eb46c616fd",
+        "sha256:d4148617ba63e3e39c924d2313594fe947981404948ec160fffa54f6e6d4285c"
+      ],
+      "patch": [],
+      "reason": "Batch 19 add Sunlife HPP pastrami beef slices 120g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "571",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "21.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "1.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "0.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "8.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "600",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "136.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.5",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "beef",
+        "chicken",
+        "pork"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "beef",
+        "chicken",
+        "pork"
+      ],
+      "may_contain": [
+        "crustaceans",
+        "eggs",
+        "fish",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "soybeans",
+        "tree_nuts"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "120",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "685.2",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "25.7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "1.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "10.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "0.6",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "720",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "163.8",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "1.8",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:5255308c621e725b4c7e0523bdea8bf4791184787bdff85c1ab9bb590eda32a0",
+  "label_fingerprint": "sha256:04eb2d0b11d24371acc4372a60dc93dbccdd272c5a38dd2685ec3c6df317e0b5"
+}

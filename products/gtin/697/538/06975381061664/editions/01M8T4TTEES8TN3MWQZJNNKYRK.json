@@ -1,0 +1,397 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06975381061664",
+  "edition_id": "01M8T4TTEES8TN3MWQZJNNKYRK",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "400",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "348",
+          "unit": "kJ",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "protein",
+          "value": "2.3",
+          "unit": "g",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "18.2",
+          "unit": "g",
+          "nrv_pct": "6"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "4.3",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "1286",
+          "unit": "mg",
+          "nrv_pct": "64"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "蒜",
+            "qualifier": "≥50%",
+            "children": [
+              {
+                "name": "蒜"
+              },
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "食用盐"
+              }
+            ]
+          },
+          {
+            "name": "生活饮用水"
+          },
+          {
+            "name": "麦芽糖醇",
+            "ins": "965",
+            "is_additive": true
+          },
+          {
+            "name": "山梨糖醇",
+            "ins": "420",
+            "is_additive": true
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "酿造酱油",
+            "allergens": [
+              "soybeans"
+            ],
+            "children": [
+              {
+                "name": "焦糖色",
+                "functional_class": "含",
+                "ins": "150a",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "食醋",
+            "qualifier": "≥3%"
+          },
+          {
+            "name": "味精",
+            "ins": "621",
+            "is_additive": true
+          },
+          {
+            "name": "柠檬酸",
+            "ins": "330",
+            "is_additive": true
+          },
+          {
+            "name": "维生素C",
+            "ins": "300",
+            "is_additive": true
+          },
+          {
+            "name": "灭活型益生菌",
+            "children": [
+              {
+                "name": "植物乳植杆菌",
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "鼠李糖乳酪杆菌",
+                "allergens": [
+                  "milk"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "special_indicators": [
+      {
+        "name": "固形物含量",
+        "qualifier": ">=",
+        "value": "50",
+        "unit": "%"
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "颖思坊",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "亲口醋蒜瓣"
+      }
+    ],
+    "declared_category": "酱腌菜",
+    "net_content_label": "400g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "蒜(蒜、白砂糖、食用盐)≥50%、生活饮用水、麦芽糖醇、山梨糖醇、白砂糖、酿造酱油(含焦糖色)、食醋≥3%、味精、柠檬酸、维生素C、灭活型益生菌(植物乳植杆菌、鼠李糖乳酪杆菌)"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "安徽省阜阳市",
+      "raw_text": "安徽省阜阳市"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "安徽颍盛农业科技有限公司",
+        "address": "安徽省阜阳市颍上县经济开发区经五路东高铁路南30米",
+        "license": "SC11634122605609"
+      }
+    ],
+    "product_standard": [
+      "GB 2714"
+    ],
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "6个月"
+    },
+    "storage_text": "0-4℃冷藏保存",
+    "usage_text": "开瓶即食",
+    "claims_text": [
+      "酸甜脆爽·皮薄瓣大",
+      "灭活益生菌≥100亿CFU/瓶(灭活前)",
+      "食盐与本公司颖思坊亲口醋蒜瓣400克比较减盐20%以上。比较数据来自第三方检测报告。",
+      "温馨提示:本品采用鲜蒜制作,若商品中含有(芽胚、破损蒜、蒜皮)属正常现象,并非品质变化,可放心食用。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "6f60c067e9502085be1f97d1d759619d3e3c84c94e9db37c29717b7e5167ac5f",
+      "media_ref": "opf-media://sha256/6f60c067e9502085be1f97d1d759619d3e3c84c94e9db37c29717b7e5167ac5f",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:6f60c067e9502085be1f97d1d759619d3e3c84c94e9db37c29717b7e5167ac5f",
+      "specimen_id": "sp-01m8t4ttee"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "851db48b993147c74b64dbc4a8006c33a951a7515ecfa4bff35586e1d4a342fb",
+      "media_ref": "opf-media://sha256/851db48b993147c74b64dbc4a8006c33a951a7515ecfa4bff35586e1d4a342fb",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "evidence_id": "sha256:851db48b993147c74b64dbc4a8006c33a951a7515ecfa4bff35586e1d4a342fb",
+      "specimen_id": "sp-01m8t4ttee"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:10:18Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:6f60c067e9502085be1f97d1d759619d3e3c84c94e9db37c29717b7e5167ac5f",
+        "sha256:851db48b993147c74b64dbc4a8006c33a951a7515ecfa4bff35586e1d4a342fb"
+      ],
+      "patch": [],
+      "reason": "Batch 19 add Yingsifang vinegar garlic cloves 400g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "348",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "2.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "18.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "4.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "1286",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "83.2",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "3.22",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "150a",
+      "300",
+      "330",
+      "420",
+      "621",
+      "965"
+    ],
+    "allergens": {
+      "contains": [
+        "milk",
+        "soybeans"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "milk",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "400",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "1392",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "9.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "2",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "2",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "72.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "17.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "5144",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "332.8",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "12.88",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_saturated",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:37ec1a07ba82724251b710ea8de066cdccbeb4bee71bf3231b27ea086e0bdc4f",
+  "label_fingerprint": "sha256:fe7c7597f79b022d4211981fb9c0eba330be598116a8b627fbd6a1187653c848"
+}

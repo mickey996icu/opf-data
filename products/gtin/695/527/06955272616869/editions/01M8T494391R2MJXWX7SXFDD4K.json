@@ -1,0 +1,398 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06955272616869",
+  "edition_id": "01M8T494391R2MJXWX7SXFDD4K",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "80",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "733",
+          "unit": "kJ",
+          "nrv_pct": "9"
+        },
+        {
+          "nutrient": "protein",
+          "value": "31",
+          "unit": "g",
+          "nrv_pct": "52"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "4.1",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "1.5",
+          "unit": "g",
+          "nrv_pct": "8"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "3.2",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "581",
+          "unit": "mg",
+          "nrv_pct": "29"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "牛肉",
+            "qualifier": "≥85%",
+            "allergens": [
+              "beef"
+            ]
+          },
+          {
+            "name": "复合调味料"
+          },
+          {
+            "name": "蜂蜜"
+          },
+          {
+            "name": "植物油"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "酿造酱油",
+            "allergens": [
+              "soybeans"
+            ],
+            "children": [
+              {
+                "name": "焦糖色",
+                "functional_class": "含",
+                "ins": "150a",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "豆瓣酱"
+          },
+          {
+            "name": "香辛料"
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "三聚磷酸钠",
+            "ins": "451(i)",
+            "is_additive": true
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "eggs",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "may_contain": [
+        "crustaceans",
+        "fish",
+        "milk",
+        "peanuts",
+        "tree_nuts"
+      ]
+    }
+  },
+  "attributes": {
+    "brand": "膳立方",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "HPP椒香吮指牛肉条"
+      },
+      {
+        "lang": "en",
+        "text": "HPP SPICY PEPPER FINGER-LICKING BEEF STRIPS"
+      }
+    ],
+    "declared_category": "熟肉制品",
+    "net_content_label": "80g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "牛肉(≥85%)、复合调味料、蜂蜜、植物油、白砂糖、酿造酱油(含焦糖色)、豆瓣酱、香辛料、食用盐、三聚磷酸钠"
+      }
+    ],
+    "allergens_raw_text": "本品含有大豆类、蛋类、麸质的谷物类成分；此产品生产线也加工含有鱼类、乳类、甲壳纲类动物、花生类、坚果类成分的产品",
+    "origin": {
+      "country": "CN",
+      "region": "河南省驻马店市",
+      "raw_text": "河南省驻马店市"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "河南尚品食品有限公司",
+        "address": "河南省驻马店市产业集聚区东源路002号",
+        "license": "SC10441170200230"
+      }
+    ],
+    "product_standard": [
+      "GB 2726"
+    ],
+    "shelf_life": {
+      "value": "45",
+      "unit": "day",
+      "label": "45天"
+    },
+    "storage_text": "0-4℃冷藏保存",
+    "claims_text": [
+      "超高压冷杀菌技术",
+      "HPP(High Pressure Processing)",
+      "清洁标签*",
+      "HPP锁鲜",
+      "*本产品标签符合T/CS 049《低温熟肉制品清洁标签通用指南》(实施日期2025年6月12日)",
+      "椒香温润 | 整切不拼接",
+      "温馨提示：牛肉表面出现绿色或彩虹色是光栅效应，属于正常现象，请放心食用",
+      "注意事项：胀袋禁食。如遇储存条件不符情况下，产品发生霉变、胀包，请立即拨打服务热线"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "Sunlife",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "2d5c344d46fcd554491f89316a9b9808e90c39521b10f5fdf53ce8ad2601030b",
+      "media_ref": "opf-media://sha256/2d5c344d46fcd554491f89316a9b9808e90c39521b10f5fdf53ce8ad2601030b",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:2d5c344d46fcd554491f89316a9b9808e90c39521b10f5fdf53ce8ad2601030b",
+      "specimen_id": "sp-01m8t49439"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "6e47f5b55c7801daf0c73dcd08e989f1315a454d0b6eb7f55a1e750ba2c3b84e",
+      "media_ref": "opf-media://sha256/6e47f5b55c7801daf0c73dcd08e989f1315a454d0b6eb7f55a1e750ba2c3b84e",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:6e47f5b55c7801daf0c73dcd08e989f1315a454d0b6eb7f55a1e750ba2c3b84e",
+      "specimen_id": "sp-01m8t49439"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "85ecbf3bb82ff1453433fffffbc2cf9075e8a0716fbc333aba6c3eca413f7871",
+      "media_ref": "opf-media://sha256/85ecbf3bb82ff1453433fffffbc2cf9075e8a0716fbc333aba6c3eca413f7871",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-11",
+      "evidence_id": "sha256:85ecbf3bb82ff1453433fffffbc2cf9075e8a0716fbc333aba6c3eca413f7871",
+      "specimen_id": "sp-01m8t49439"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:00:38Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:2d5c344d46fcd554491f89316a9b9808e90c39521b10f5fdf53ce8ad2601030b",
+        "sha256:6e47f5b55c7801daf0c73dcd08e989f1315a454d0b6eb7f55a1e750ba2c3b84e",
+        "sha256:85ecbf3bb82ff1453433fffffbc2cf9075e8a0716fbc333aba6c3eca413f7871"
+      ],
+      "patch": [],
+      "reason": "Batch 19 add Sunlife HPP beef strips 80g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "733",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "31",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "4.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "1.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "3.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "581",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "175.2",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.45",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "150a",
+      "451(i)"
+    ],
+    "allergens": {
+      "contains": [
+        "beef",
+        "eggs",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "eggs",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "beef",
+        "soybeans"
+      ],
+      "may_contain": [
+        "crustaceans",
+        "fish",
+        "milk",
+        "peanuts",
+        "tree_nuts"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "80",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "586.4",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "24.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "3.3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "1.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "2.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "0.4",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "464.8",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "140.2",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "1.16",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:8ffed906f1fc6e0f4049bdb1f85fef21ce277cf6ef10add1f89f3b8697392584",
+  "label_fingerprint": "sha256:a0114ff3867e731cd677af5eae18a38ad614c1e9abce67b0eb593061f14220b7"
+}

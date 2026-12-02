@@ -1,0 +1,552 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06956579805925",
+  "edition_id": "01M8T4TRZTS2R1TPB912MCT204",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "282.2",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "846",
+          "unit": "kJ",
+          "nrv_pct": "10"
+        },
+        {
+          "nutrient": "protein",
+          "value": "5.9",
+          "unit": "g",
+          "nrv_pct": "10"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "9.4",
+          "unit": "g",
+          "nrv_pct": "16"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "23.4",
+          "unit": "g",
+          "nrv_pct": "8"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "259",
+          "unit": "mg",
+          "nrv_pct": "13"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "意面",
+            "children": [
+              {
+                "name": "干意大利面",
+                "qualifier": "≥55%",
+                "children": [
+                  {
+                    "name": "杜兰硬质粗粒小麦",
+                    "allergens": [
+                      "gluten_cereals"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "水"
+              },
+              {
+                "name": "植物油"
+              }
+            ]
+          },
+          {
+            "name": "酱包",
+            "children": [
+              {
+                "name": "稀奶油",
+                "qualifier": "≥28.5%",
+                "allergens": [
+                  "milk"
+                ],
+                "children": [
+                  {
+                    "name": "稀奶油",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "卡拉胶",
+                    "ins": "407",
+                    "is_additive": true
+                  }
+                ]
+              },
+              {
+                "name": "水"
+              },
+              {
+                "name": "培根",
+                "qualifier": "≥15%",
+                "allergens": [
+                  "pork"
+                ]
+              },
+              {
+                "name": "口蘑"
+              },
+              {
+                "name": "香菇"
+              },
+              {
+                "name": "洋葱"
+              },
+              {
+                "name": "植物油"
+              },
+              {
+                "name": "芝士粉",
+                "allergens": [
+                  "milk"
+                ],
+                "children": [
+                  {
+                    "name": "再制干酪",
+                    "allergens": [
+                      "milk"
+                    ],
+                    "qualifier": "≥2%"
+                  }
+                ]
+              },
+              {
+                "name": "淀粉"
+              },
+              {
+                "name": "黑松露菌酱",
+                "children": [
+                  {
+                    "name": "复合调味酱",
+                    "qualifier": "≥1.5%"
+                  },
+                  {
+                    "name": "双孢蘑菇"
+                  },
+                  {
+                    "name": "特级初榨橄榄油"
+                  },
+                  {
+                    "name": "黑夏松露",
+                    "qualifier": "5%"
+                  },
+                  {
+                    "name": "食用盐"
+                  },
+                  {
+                    "name": "食用香精"
+                  }
+                ]
+              },
+              {
+                "name": "黄油",
+                "allergens": [
+                  "milk"
+                ],
+                "children": [
+                  {
+                    "name": "巴氏杀菌稀奶油",
+                    "allergens": [
+                      "milk"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "大蒜"
+              },
+              {
+                "name": "鸡粉调味料",
+                "allergens": [
+                  "chicken"
+                ]
+              },
+              {
+                "name": "食用盐"
+              },
+              {
+                "name": "香辛料"
+              }
+            ]
+          },
+          {
+            "name": "乳酪调味撒料",
+            "allergens": [
+              "milk"
+            ],
+            "children": [
+              {
+                "name": "干酪粉",
+                "allergens": [
+                  "milk"
+                ],
+                "children": [
+                  {
+                    "name": "部分脱脂巴氏杀菌乳",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "食用盐"
+                  },
+                  {
+                    "name": "发酵菌种",
+                    "children": [
+                      {
+                        "name": "唾液链球菌嗜热亚种"
+                      },
+                      {
+                        "name": "瑞士乳杆菌",
+                        "allergens": [
+                          "milk"
+                        ]
+                      },
+                      {
+                        "name": "干酪乳酪杆菌",
+                        "allergens": [
+                          "milk"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "凝乳酶A",
+                    "allergens": [
+                      "milk"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "面包糠",
+                "children": [
+                  {
+                    "name": "面包专用小麦粉",
+                    "allergens": [
+                      "gluten_cereals"
+                    ],
+                    "children": [
+                      {
+                        "name": "小麦粉",
+                        "allergens": [
+                          "gluten_cereals"
+                        ]
+                      },
+                      {
+                        "name": "大豆粉",
+                        "allergens": [
+                          "soybeans"
+                        ]
+                      },
+                      {
+                        "name": "硬脂酰乳酸钙",
+                        "ins": "482",
+                        "is_additive": true
+                      },
+                      {
+                        "name": "维生素C",
+                        "ins": "300",
+                        "is_additive": true
+                      },
+                      {
+                        "name": "木聚糖酶"
+                      },
+                      {
+                        "name": "α-淀粉酶"
+                      },
+                      {
+                        "name": "脂肪酶"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "食品加工用酵母"
+                  },
+                  {
+                    "name": "食用盐"
+                  }
+                ]
+              },
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "食用盐"
+              }
+            ]
+          },
+          {
+            "name": "黑胡椒碎",
+            "children": [
+              {
+                "name": "黑胡椒"
+              }
+            ]
+          },
+          {
+            "name": "欧芹碎",
+            "children": [
+              {
+                "name": "欧芹"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "韩熙美",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "星厨臻选黑松露法式奶油培根意大利面"
+      },
+      {
+        "lang": "en",
+        "text": "CHEF'S SELECTION BLACK TRUFFLE CREAMY BACON PASTA"
+      }
+    ],
+    "declared_category": "方便湿面制品",
+    "net_content_label": "282.2g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "意面:干意大利面(≥55%)(杜兰硬质粗粒小麦)、水、植物油。酱包:稀奶油(≥28.5%)(稀奶油、卡拉胶)、水、培根(≥15%)、口蘑、香菇、洋葱、植物油、芝士粉(再制干酪)(≥2%)、淀粉、黑松露菌酱(复合调味酱)(≥1.5%)(双孢蘑菇、特级初榨橄榄油、黑夏松露5%、食用盐、食用香精)、黄油(巴氏杀菌稀奶油)、大蒜、鸡粉调味料、食用盐、香辛料。乳酪调味撒料:干酪粉(部分脱脂巴氏杀菌乳、食用盐、发酵菌种(唾液链球菌嗜热亚种、瑞士乳杆菌、干酪乳酪杆菌)、凝乳酶A)、面包糠(面包专用小麦粉(小麦粉、大豆粉、硬脂酰乳酸钙、维生素C、木聚糖酶、α-淀粉酶、脂肪酶)、食品加工用酵母、食用盐)、白砂糖、食用盐。黑胡椒碎:黑胡椒。欧芹碎:欧芹。"
+      }
+    ],
+    "allergens_raw_text": "本产品含有含麸质的谷物及其制品、大豆及其制品、乳及乳制品。",
+    "origin": {
+      "country": "CN",
+      "region": "河北省邢台市",
+      "raw_text": "河北省邢台市"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "河北凤韩食品有限公司",
+        "address": "河北省隆尧县东方食品城裕华路中段",
+        "license": "SC11613052500108"
+      }
+    ],
+    "product_standard": [
+      "Q/FH 0003S"
+    ],
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "6个月"
+    },
+    "storage_text": "0-10℃冷藏保存",
+    "claims_text": [
+      "*黑松露菌酱中黑夏松露添加量为5%",
+      "意面:140g | 酱包:140g | 黑胡椒碎:1g | 乳酪调味撒料:1g | 欧芹碎:0.2g"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "HEALTHY ME",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "d3ed18610e3427d6fbcd0e21be08a2a3609f411da376d43982b3b127f5ad43a1",
+      "media_ref": "opf-media://sha256/d3ed18610e3427d6fbcd0e21be08a2a3609f411da376d43982b3b127f5ad43a1",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:d3ed18610e3427d6fbcd0e21be08a2a3609f411da376d43982b3b127f5ad43a1",
+      "specimen_id": "sp-01m8t4trzt"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "ee96d4eed966936f0bdc34ab3e45225c0875ca490cc6b747b9c719fab978cafd",
+      "media_ref": "opf-media://sha256/ee96d4eed966936f0bdc34ab3e45225c0875ca490cc6b747b9c719fab978cafd",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:ee96d4eed966936f0bdc34ab3e45225c0875ca490cc6b747b9c719fab978cafd",
+      "specimen_id": "sp-01m8t4trzt"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:10:16Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:d3ed18610e3427d6fbcd0e21be08a2a3609f411da376d43982b3b127f5ad43a1",
+        "sha256:ee96d4eed966936f0bdc34ab3e45225c0875ca490cc6b747b9c719fab978cafd"
+      ],
+      "patch": [],
+      "reason": "Batch 19 add Healthy Me black truffle creamy bacon pasta 282.2g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "846",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "5.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "9.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "23.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "259",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "202.2",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.65",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "300",
+      "407",
+      "482"
+    ],
+    "allergens": {
+      "contains": [
+        "chicken",
+        "gluten_cereals",
+        "milk",
+        "pork",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "chicken",
+        "gluten_cereals",
+        "milk",
+        "pork",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "282.2",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "2387.4",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "16.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "26.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "66",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "730.9",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "570.6",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "1.83",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:7697da18cb71fcd635e8c3cc8f94db7d39b40caeb2de423719c4a6e366cf586c",
+  "label_fingerprint": "sha256:3e19e4d9adc883deb67838c7295bf46eb8cb5267a3727ccce6eca74dc08d7622"
+}

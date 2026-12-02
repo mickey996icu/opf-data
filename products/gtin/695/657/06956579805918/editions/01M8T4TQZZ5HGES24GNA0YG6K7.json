@@ -1,0 +1,572 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06956579805918",
+  "edition_id": "01M8T4TQZZ5HGES24GNA0YG6K7",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "282.2",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "588",
+          "unit": "kJ",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "protein",
+          "value": "6.4",
+          "unit": "g",
+          "nrv_pct": "11"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "2.3",
+          "unit": "g",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "23.2",
+          "unit": "g",
+          "nrv_pct": "8"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "501",
+          "unit": "mg",
+          "nrv_pct": "25"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "面",
+            "children": [
+              {
+                "name": "干意大利面",
+                "qualifier": "≥55%",
+                "children": [
+                  {
+                    "name": "杜兰硬质粗粒小麦粉",
+                    "allergens": [
+                      "gluten_cereals"
+                    ]
+                  },
+                  {
+                    "name": "水"
+                  }
+                ]
+              },
+              {
+                "name": "水"
+              },
+              {
+                "name": "植物油"
+              }
+            ]
+          },
+          {
+            "name": "酱包",
+            "children": [
+              {
+                "name": "水"
+              },
+              {
+                "name": "牛肉",
+                "qualifier": "≥21%",
+                "allergens": [
+                  "beef"
+                ]
+              },
+              {
+                "name": "蚝油"
+              },
+              {
+                "name": "洋葱"
+              },
+              {
+                "name": "香菇",
+                "qualifier": "≥3.5%"
+              },
+              {
+                "name": "杏鲍菇",
+                "qualifier": "≥3.5%"
+              },
+              {
+                "name": "黑松露菌酱",
+                "children": [
+                  {
+                    "name": "复合调味酱",
+                    "qualifier": "≥3%"
+                  },
+                  {
+                    "name": "双孢蘑菇"
+                  },
+                  {
+                    "name": "特级初榨橄榄油"
+                  },
+                  {
+                    "name": "黑夏松露",
+                    "qualifier": "5%"
+                  },
+                  {
+                    "name": "食用盐"
+                  },
+                  {
+                    "name": "食用香精"
+                  }
+                ]
+              },
+              {
+                "name": "牛肉味复合调味料",
+                "allergens": [
+                  "beef"
+                ]
+              },
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "淀粉"
+              },
+              {
+                "name": "植物油"
+              },
+              {
+                "name": "酸水解植物蛋白调味液",
+                "children": [
+                  {
+                    "name": "水"
+                  },
+                  {
+                    "name": "食用大豆粕",
+                    "allergens": [
+                      "soybeans"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "炖煮蔬菜调味液",
+                "children": [
+                  {
+                    "name": "复合调味料"
+                  },
+                  {
+                    "name": "果葡糖浆"
+                  },
+                  {
+                    "name": "黑胡椒",
+                    "qualifier": "≥0.75%"
+                  },
+                  {
+                    "name": "味精",
+                    "ins": "621",
+                    "is_additive": true
+                  },
+                  {
+                    "name": "鸡精调味料",
+                    "allergens": [
+                      "chicken"
+                    ]
+                  },
+                  {
+                    "name": "黄洋葱粉"
+                  },
+                  {
+                    "name": "酿造酱油",
+                    "allergens": [
+                      "soybeans"
+                    ],
+                    "children": [
+                      {
+                        "name": "焦糖色",
+                        "functional_class": "含",
+                        "ins": "150a",
+                        "is_additive": true
+                      }
+                    ]
+                  },
+                  {
+                    "name": "蒜粉"
+                  },
+                  {
+                    "name": "食用盐"
+                  },
+                  {
+                    "name": "牛鲜复合调味料"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "乳酪调味撒料",
+            "allergens": [
+              "milk"
+            ],
+            "children": [
+              {
+                "name": "干酪粉",
+                "allergens": [
+                  "milk"
+                ],
+                "children": [
+                  {
+                    "name": "部分脱脂巴氏杀菌乳",
+                    "allergens": [
+                      "milk"
+                    ]
+                  },
+                  {
+                    "name": "食用盐"
+                  },
+                  {
+                    "name": "发酵菌种",
+                    "children": [
+                      {
+                        "name": "唾液链球菌嗜热亚种"
+                      },
+                      {
+                        "name": "瑞士乳杆菌",
+                        "allergens": [
+                          "milk"
+                        ]
+                      },
+                      {
+                        "name": "干酪乳酪杆菌",
+                        "allergens": [
+                          "milk"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "凝乳酶A",
+                    "allergens": [
+                      "milk"
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "面包糠",
+                "children": [
+                  {
+                    "name": "面包专用小麦粉",
+                    "allergens": [
+                      "gluten_cereals"
+                    ],
+                    "children": [
+                      {
+                        "name": "小麦粉",
+                        "allergens": [
+                          "gluten_cereals"
+                        ]
+                      },
+                      {
+                        "name": "大豆粉",
+                        "allergens": [
+                          "soybeans"
+                        ]
+                      },
+                      {
+                        "name": "硬脂酰乳酸钙",
+                        "ins": "482",
+                        "is_additive": true
+                      },
+                      {
+                        "name": "维生素C",
+                        "ins": "300",
+                        "is_additive": true
+                      },
+                      {
+                        "name": "木聚糖酶"
+                      },
+                      {
+                        "name": "α-淀粉酶"
+                      },
+                      {
+                        "name": "脂肪酶"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "食品加工用酵母"
+                  },
+                  {
+                    "name": "食用盐"
+                  }
+                ]
+              },
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "食用盐"
+              }
+            ]
+          },
+          {
+            "name": "黑胡椒碎",
+            "children": [
+              {
+                "name": "黑胡椒"
+              }
+            ]
+          },
+          {
+            "name": "欧芹碎",
+            "children": [
+              {
+                "name": "欧芹"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "may_contain": []
+    }
+  },
+  "attributes": {
+    "brand": "韩熙美",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "星厨臻选黑松露黑胡椒和牛意大利面"
+      },
+      {
+        "lang": "en",
+        "text": "CHEF'S SELECTION BLACK TRUFFLE & BLACK PEPPER WAGYU PASTA"
+      }
+    ],
+    "declared_category": "方便湿面制品",
+    "net_content_label": "282.2g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "面:干意大利面(≥55%)(杜兰硬质粗粒小麦粉、水)、水、植物油。酱包:水、牛肉(≥21%)、蚝油、洋葱、香菇(≥3.5%)、杏鲍菇(≥3.5%)、黑松露菌酱(复合调味酱)(≥3%)(双孢蘑菇、特级初榨橄榄油、黑夏松露5%、食用盐、食用香精)、牛肉味复合调味料、白砂糖、淀粉、植物油、酸水解植物蛋白调味液(水、食用大豆粕)、炖煮蔬菜调味液(复合调味料、果葡糖浆、黑胡椒(≥0.75%)、味精、鸡精调味料、黄洋葱粉、酿造酱油(含焦糖色)、蒜粉、食用盐、牛鲜复合调味料)。乳酪调味撒料:干酪粉(部分脱脂巴氏杀菌乳、食用盐、发酵菌种(唾液链球菌嗜热亚种、瑞士乳杆菌、干酪乳酪杆菌)、凝乳酶A)、面包糠(面包专用小麦粉(小麦粉、大豆粉、硬脂酰乳酸钙、维生素C、木聚糖酶、α-淀粉酶、脂肪酶)、食品加工用酵母、食用盐)、白砂糖、食用盐。黑胡椒碎:黑胡椒。欧芹碎:欧芹。"
+      }
+    ],
+    "allergens_raw_text": "本产品含有含麸质的谷物及其制品、大豆及其制品、乳及乳制品。",
+    "origin": {
+      "country": "CN",
+      "region": "河北省邢台市",
+      "raw_text": "河北省邢台市"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "河北凤韩食品有限公司",
+        "address": "河北省隆尧县东方食品城裕华路中段",
+        "license": "SC11613052500108"
+      }
+    ],
+    "product_standard": [
+      "Q/FH 0003S"
+    ],
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "6个月"
+    },
+    "storage_text": "0-10℃冷藏保存",
+    "claims_text": [
+      "*黑松露菌酱中黑夏松露添加量为5%",
+      "意面:140g | 酱包:140g | 黑胡椒碎:1g | 乳酪调味撒料:1g | 欧芹碎:0.2g"
+    ],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "HEALTHY ME",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "a4014cf6fbfd463702d2cd5d672b3a2cfea55aa08184bd683c6c7064aed7a04a",
+      "media_ref": "opf-media://sha256/a4014cf6fbfd463702d2cd5d672b3a2cfea55aa08184bd683c6c7064aed7a04a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:a4014cf6fbfd463702d2cd5d672b3a2cfea55aa08184bd683c6c7064aed7a04a",
+      "specimen_id": "sp-01m8t4tqzz"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "4d9d1a960f8fbd98b167f5d619a47993caf1c028980fe64ec48f8f6eb03d65c9",
+      "media_ref": "opf-media://sha256/4d9d1a960f8fbd98b167f5d619a47993caf1c028980fe64ec48f8f6eb03d65c9",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-02",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:4d9d1a960f8fbd98b167f5d619a47993caf1c028980fe64ec48f8f6eb03d65c9",
+      "specimen_id": "sp-01m8t4tqzz"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-02T01:10:15Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:a4014cf6fbfd463702d2cd5d672b3a2cfea55aa08184bd683c6c7064aed7a04a",
+        "sha256:4d9d1a960f8fbd98b167f5d619a47993caf1c028980fe64ec48f8f6eb03d65c9"
+      ],
+      "patch": [],
+      "reason": "Batch 19 add Healthy Me black truffle wagyu pasta 282.2g"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "588",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "6.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "2.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "23.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "501",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "140.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.25",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "150a",
+      "300",
+      "482",
+      "621"
+    ],
+    "allergens": {
+      "contains": [
+        "beef",
+        "chicken",
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "beef",
+        "chicken",
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "282.2",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "1659.3",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "18.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "6.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "65.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "1413.8",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "396.5",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "3.53",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:55455782d4e454dc9f22b98140f44bb895eb81472ea94284ec93b4132f346704",
+  "label_fingerprint": "sha256:92fdfea2364ff29f882d3790b99763aa4c43e1d1995a4215092adf9b5e647632"
+}
