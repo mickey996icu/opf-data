@@ -1,0 +1,392 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06903254003060",
+  "edition_id": "01M9TBX1YAA5E00BFVY4DB7FMX",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "248",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "90",
+          "unit": "kJ",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "5.3",
+          "unit": "g",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "5.1",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "22",
+          "unit": "mg",
+          "nrv_pct": "1"
+        }
+      ]
+    },
+    "special_indicators": [
+      {
+        "name": "果汁含量",
+        "qualifier": ">=",
+        "value": "10",
+        "unit": "%"
+      }
+    ],
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "果葡糖浆"
+          },
+          {
+            "name": "浓缩苹果汁"
+          },
+          {
+            "name": "食品添加剂",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "DL-苹果酸",
+                "ins": "296",
+                "is_additive": true
+              },
+              {
+                "name": "甜蜜素",
+                "ins": "952",
+                "is_additive": true
+              },
+              {
+                "name": "三聚磷酸钠",
+                "ins": "451(i)",
+                "is_additive": true
+              },
+              {
+                "name": "阿斯巴甜(含苯丙氨酸)",
+                "ins": "951",
+                "is_additive": true
+              },
+              {
+                "name": "β-环状糊精",
+                "is_additive": true
+              },
+              {
+                "name": "焦糖色",
+                "ins": "150a",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "食品用香精"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "红苹果果汁饮料"
+      }
+    ],
+    "brand": "惠尔康",
+    "net_content_label": "248毫升",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水,白砂糖,果葡糖浆,浓缩苹果汁,食品添加剂(DL-苹果酸,甜蜜素,三聚磷酸钠,阿斯巴甜(含苯丙氨酸),β-环状糊精,焦糖色),食品用香精。"
+      }
+    ],
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "惠尔康集团有限公司"
+      },
+      {
+        "role": "commissioner",
+        "name": "厦门惠尔康食品有限公司",
+        "address": "福建省厦门市同安区朝元路1801号",
+        "plant_code": "XMP",
+        "license": "SC10635021200166"
+      },
+      {
+        "role": "manufacturer",
+        "name": "厦门惠尔康食品有限公司",
+        "address": "福建省厦门市同安区朝元路1801号",
+        "plant_code": "XMP",
+        "license": "SC10635021200166"
+      },
+      {
+        "role": "manufacturer",
+        "name": "武汉惠尔康食品有限公司",
+        "address": "湖北省武汉市黄陂区武湖农场巨龙大道特1号",
+        "plant_code": "WHP",
+        "license": "SC10642011602081"
+      },
+      {
+        "role": "manufacturer",
+        "name": "黑龙江惠尔康庆新乳业有限公司",
+        "address": "黑龙江省大庆市让胡路区庆新村",
+        "plant_code": "DQP",
+        "license": "SC10523060400265"
+      }
+    ],
+    "product_standard": [
+      "GB/T 31121"
+    ],
+    "packaging_code": "GZ-N-25",
+    "lot_code_rule": "生产日期及保质期至、生产商代码: 见包装盒顶",
+    "shelf_life": {
+      "value": "12",
+      "unit": "month",
+      "label": "12个月"
+    },
+    "storage_text": "保存于阴凉干燥处,避免阳光直射。"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "d6c9f1828d43fb9f93c6901c1a5696dca364a98c5f4d2f5cfb3ed84bdd5b40db",
+      "media_ref": "opf-media://sha256/d6c9f1828d43fb9f93c6901c1a5696dca364a98c5f4d2f5cfb3ed84bdd5b40db",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "specimen_id": "sp-huierkang-red-apple-juice-248ml",
+      "evidence_id": "sha256:d6c9f1828d43fb9f93c6901c1a5696dca364a98c5f4d2f5cfb3ed84bdd5b40db"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "3cb02e5ded6146e74b565736b288c7c954c71d5ecddbfa4fe6cc1e98d99e2c30",
+      "media_ref": "opf-media://sha256/3cb02e5ded6146e74b565736b288c7c954c71d5ecddbfa4fe6cc1e98d99e2c30",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "specimen_id": "sp-huierkang-red-apple-juice-248ml",
+      "evidence_id": "sha256:3cb02e5ded6146e74b565736b288c7c954c71d5ecddbfa4fe6cc1e98d99e2c30"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "manufacturer_block",
+      "cropped_sha256": "dab3db047915ebfa4a9232b6d9a4e738c797b50530cc53363d3c8d94b870c11d",
+      "media_ref": "opf-media://sha256/dab3db047915ebfa4a9232b6d9a4e738c797b50530cc53363d3c8d94b870c11d",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "specimen_id": "sp-huierkang-red-apple-juice-248ml",
+      "evidence_id": "sha256:dab3db047915ebfa4a9232b6d9a4e738c797b50530cc53363d3c8d94b870c11d"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-14T13:29:33Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:d6c9f1828d43fb9f93c6901c1a5696dca364a98c5f4d2f5cfb3ed84bdd5b40db",
+        "sha256:3cb02e5ded6146e74b565736b288c7c954c71d5ecddbfa4fe6cc1e98d99e2c30",
+        "sha256:dab3db047915ebfa4a9232b6d9a4e738c797b50530cc53363d3c8d94b870c11d"
+      ],
+      "patch": [],
+      "reason": "Initial entry for Huierkang Red Apple Juice Drink 248mL (batch 25)"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "value": "90",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "qualifier": "<",
+        "value": "0.1",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "5.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "5.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "22",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "21.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.06",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "150a",
+      "296",
+      "451(i)",
+      "951",
+      "952"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "248",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "223.2",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "1.24",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "1.24",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "0.25",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "13.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "12.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "54.6",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "53.3",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.15",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_saturated",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.1 g/100ml"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:7618d3463e503cc7f50e9449be16e7f8e6952e13f6fc8af8bf9dc1f7f9343332",
+  "label_fingerprint": "sha256:7baa98780879e94793c9118f513d8eba04d8da20f97f699bfa5c282fc6c85332"
+}
