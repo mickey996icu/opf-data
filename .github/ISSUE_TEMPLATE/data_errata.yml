@@ -12,7 +12,7 @@ body:
 
         > 📖 新增商品请使用开发者纯 Git 双仓 PR 流程（详见 [`CONTRIBUTING.md`](https://github.com/mickey996icu/open-packaged-food/blob/main/CONTRIBUTING.md)）。
         > 严禁在 Issue 中提交完整正面商业包装封面图、购买日期、价格、小票或精确到日的生产/到期批号（仅限 `YYYY-MM` 年月）。
-        > ⚠️ 涉及致敏原错漏、未列明配料或需停产/撤回（`retracted`）隔离的报告将**优先处理**（不设定固定响应时限承诺）。
+        > ⚠️ 涉及致敏原错漏、未列明配料或需停产/撤回（`retracted`）隔离的报告将**优先处理**（不设定固定响应时限承诺）。针对**无实物标签照片（`community_reported`）**的参考记录，品牌方配方换代异议或用户反馈与实物不符**无需预先提供全套新照片**即可申请先行撤回（`retracted`）下线。
 
   - type: input
     id: product_id
@@ -58,7 +58,7 @@ body:
     id: package_evidence
     attributes:
       label: "客观包装依据 / Objective Package Basis"
-      description: "请附上核对依据（如对应文字区域的局部裁剪照、执行标准号、或粗粒度年月 `YYYY-MM`；切勿上传整盒正面封面或个人购买信息）。 / Provide objective evidence from the printed package (tightly cropped factual text panel only, standard code, or coarse `YYYY-MM` month—never front-of-pack cover art or purchase info)."
+      description: "请附上核对依据（如对应文字区域的局部裁剪照、执行标准号、或粗粒度年月 `YYYY-MM`；若针对无照片 `community_reported` 参考记录申请过期撤回，仅文字说明差异即可；切勿上传整盒正面封面或个人购买信息）。 / Provide objective basis (cropped factual text panel, standard code, or coarse `YYYY-MM` month; for photo-less `community_reported` takedown/obsolescence reports, a plain text description suffices—never upload front cover art or purchase info)."
     validations:
       required: true
 
