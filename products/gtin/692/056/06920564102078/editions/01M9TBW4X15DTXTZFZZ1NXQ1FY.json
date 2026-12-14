@@ -1,0 +1,182 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06920564102078",
+  "edition_id": "01M9TBW4X15DTXTZFZZ1NXQ1FY",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "420",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "salt_vinegar_spices",
+      "legal_basis": "GB 28050 食醋（发酵食醋）豁免强制标示营养成分表"
+    },
+    "special_indicators": [
+      {
+        "name": "总酸",
+        "qualifier": ">=",
+        "value": "3.5",
+        "unit": "g/100mL"
+      }
+    ],
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "生活饮用水"
+          },
+          {
+            "name": "高粱"
+          },
+          {
+            "name": "麸皮"
+          },
+          {
+            "name": "大麦",
+            "allergens": [
+              "gluten_cereals"
+            ]
+          },
+          {
+            "name": "豌豆"
+          },
+          {
+            "name": "食用酒精"
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "八角"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "水塔陈醋【食醋】"
+      }
+    ],
+    "brand": "水塔",
+    "net_content_label": "420mL",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "生活饮用水、高粱、麸皮、大麦、豌豆、食用酒精、食用盐、八角"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "山西太原",
+      "raw_text": "山西太原"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "山西水塔醋业股份有限公司",
+        "address": "太原市清徐县杨房北醋都路288号",
+        "license": "SC10314012102102"
+      }
+    ],
+    "product_standard": [
+      "GB 2719"
+    ],
+    "lot_code_rule": "生产日期: 见瓶身或瓶盖",
+    "shelf_life": {
+      "value": "5",
+      "unit": "year",
+      "label": "五年"
+    },
+    "storage_text": "阴凉干燥处",
+    "claims_text": [
+      "本品精选优粮，秉承“蒸、酵、熏、淋、陈”传统酿制工艺，酿造出“酸、香、绵、甜、鲜”的山西醋中佳品。",
+      "本品为发酵产品，允许有少量沉淀，请放心食用"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "b732061235c15f927f0f7b13f08fab84c4bd47763616ad3c81846f5d9a84fb11",
+      "media_ref": "opf-media://sha256/b732061235c15f927f0f7b13f08fab84c4bd47763616ad3c81846f5d9a84fb11",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "specimen_id": "sp-shuita-mature-vinegar-420ml",
+      "evidence_id": "sha256:b732061235c15f927f0f7b13f08fab84c4bd47763616ad3c81846f5d9a84fb11"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "efd9f30eb8ecdf62a986c78aa86cfe4611ef1ab23d83d5a066fe5bf8d8c32449",
+      "media_ref": "opf-media://sha256/efd9f30eb8ecdf62a986c78aa86cfe4611ef1ab23d83d5a066fe5bf8d8c32449",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "specimen_id": "sp-shuita-mature-vinegar-420ml",
+      "evidence_id": "sha256:efd9f30eb8ecdf62a986c78aa86cfe4611ef1ab23d83d5a066fe5bf8d8c32449"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "1b694072da77beb2d2cf268c7e485b19730793d45cc2c058acc3227f9f648f46",
+      "media_ref": "opf-media://sha256/1b694072da77beb2d2cf268c7e485b19730793d45cc2c058acc3227f9f648f46",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "specimen_id": "sp-shuita-mature-vinegar-420ml",
+      "evidence_id": "sha256:1b694072da77beb2d2cf268c7e485b19730793d45cc2c058acc3227f9f648f46"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-14T13:29:03Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:b732061235c15f927f0f7b13f08fab84c4bd47763616ad3c81846f5d9a84fb11",
+        "sha256:efd9f30eb8ecdf62a986c78aa86cfe4611ef1ab23d83d5a066fe5bf8d8c32449",
+        "sha256:1b694072da77beb2d2cf268c7e485b19730793d45cc2c058acc3227f9f648f46"
+      ],
+      "patch": [],
+      "reason": "Initial entry for Shuita Mature Vinegar 420mL (batch 25)"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "gluten_cereals"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "gluten_cereals"
+      ],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'salt_vinegar_spices' (GB 28050 食醋（发酵食醋）豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:bdf4dab47994abacf342933370158ab229d1f8134540e65c3d7f307b9b50ad6b",
+  "label_fingerprint": "sha256:aab315ab25469db9aa637826505f1ada7c2b1980b543ca7a9ef1bef042993cf3"
+}
