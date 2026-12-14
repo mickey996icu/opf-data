@@ -1,0 +1,161 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:mcdonalds/vanilla-cone/regular",
+  "edition_id": "01M9T96RH4QC8BTTK740V9SF26",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/NHC-MENU",
+    "net_content": [],
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "391",
+          "unit": "kJ"
+        },
+        {
+          "nutrient": "energy",
+          "value": "93",
+          "unit": "kcal"
+        },
+        {
+          "nutrient": "protein",
+          "value": "2",
+          "unit": "g"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "3",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "14",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "36",
+          "unit": "mg"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "77",
+          "unit": "mg"
+        }
+      ]
+    },
+    "ingredients_tree": []
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "圆筒冰淇淋"
+      }
+    ],
+    "brand": "麦当劳",
+    "declared_category": "甜品",
+    "serving_size_label": "1份",
+    "ingredients_text": [],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "McDonald's",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "community_report",
+      "provenance": "maintainer",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "evidence_id": "ev:01M9T96RH4H956409VAJQFX0S6"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-14T12:42:25Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "ev:01M9T96RH4H956409VAJQFX0S6"
+      ],
+      "patch": [],
+      "reason": "Official nutrition disclosure from McDonald's China Nutrition Calculator (https://www.mcdonalds.com.cn/nutrition_calculator, captured 2026-12-14)"
+    }
+  ],
+  "normalized": {
+    "basis": "1serving",
+    "nutrients": {
+      "energy_kj": {
+        "value": "391",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "93",
+        "unit": "kcal",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "14",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "36",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "77",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "salt_equivalent": {
+        "value": "0.09",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:c733f9207c5815bc92413a276c07c1f3395d1b47aff05e6ab67ec9a5c3a7e821",
+  "label_fingerprint": "sha256:da2ca19e5456aba5ba16fc938f6bfb74868e0e566328b2388d43c74e099469c0"
+}

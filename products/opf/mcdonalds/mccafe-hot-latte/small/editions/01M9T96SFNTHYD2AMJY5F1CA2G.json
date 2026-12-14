@@ -1,0 +1,161 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:mcdonalds/mccafe-hot-latte/small",
+  "edition_id": "01M9T96SFNTHYD2AMJY5F1CA2G",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/NHC-MENU",
+    "net_content": [],
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "559",
+          "unit": "kJ"
+        },
+        {
+          "nutrient": "energy",
+          "value": "134",
+          "unit": "kcal"
+        },
+        {
+          "nutrient": "protein",
+          "value": "8",
+          "unit": "g"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "6",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "12",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "72",
+          "unit": "mg"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "231",
+          "unit": "mg"
+        }
+      ]
+    },
+    "ingredients_tree": []
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "热奶铁（小杯）"
+      }
+    ],
+    "brand": "麦当劳",
+    "declared_category": "McCafé 饮品及其他",
+    "serving_size_label": "1杯（小杯）",
+    "ingredients_text": [],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "McDonald's",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "community_report",
+      "provenance": "maintainer",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "evidence_id": "ev:01M9T96SFN89K47BWV8ZXY495E"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-14T12:42:26Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "ev:01M9T96SFN89K47BWV8ZXY495E"
+      ],
+      "patch": [],
+      "reason": "Official nutrition disclosure from McDonald's China Nutrition Calculator (https://www.mcdonalds.com.cn/nutrition_calculator, captured 2026-12-14)"
+    }
+  ],
+  "normalized": {
+    "basis": "1serving",
+    "nutrients": {
+      "energy_kj": {
+        "value": "559",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "134",
+        "unit": "kcal",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "12",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "72",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "231",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "salt_equivalent": {
+        "value": "0.18",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:2852fa810d324e5c51cbcdec41513a2ce2732c283571e4557c9136c050cb1f04",
+  "label_fingerprint": "sha256:8db0ff9669aef0d7ac01a96829d445843da8cb72f385640207cfc1c77ffc8e7e"
+}
