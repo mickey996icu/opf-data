@@ -1,0 +1,393 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06930692700138",
+  "edition_id": "01M9WB934ZDCH500D1X1M1ZKBY",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "108",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "889",
+          "unit": "kJ",
+          "nrv_pct": "11"
+        },
+        {
+          "nutrient": "protein",
+          "value": "2.9",
+          "unit": "g",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "13.5",
+          "unit": "g",
+          "nrv_pct": "23"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "20",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "55",
+          "unit": "mg",
+          "nrv_pct": "3"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "eggs",
+        "milk"
+      ],
+      "may_contain": [
+        "gluten_cereals",
+        "peanuts",
+        "soybeans",
+        "tree_nuts"
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "植物油"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "脱脂乳粉",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "麦芽糖"
+          },
+          {
+            "name": "鸡蛋黄",
+            "allergens": [
+              "eggs"
+            ]
+          },
+          {
+            "name": "食品添加剂",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "单，双甘油脂肪酸酯",
+                "ins": "471",
+                "is_additive": true
+              },
+              {
+                "name": "瓜尔胶",
+                "ins": "412",
+                "is_additive": true
+              },
+              {
+                "name": "罗望子多糖胶",
+                "is_additive": true
+              },
+              {
+                "name": "槐豆胶",
+                "ins": "410",
+                "is_additive": true
+              },
+              {
+                "name": "刺云实胶",
+                "is_additive": true
+              },
+              {
+                "name": "卡拉胶",
+                "ins": "407",
+                "is_additive": true
+              },
+              {
+                "name": "黄原胶",
+                "ins": "415",
+                "is_additive": true
+              },
+              {
+                "name": "β-胡萝卜素",
+                "ins": "160a",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "食品用香精"
+          },
+          {
+            "name": "食用盐"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "香草味冰淇淋"
+      }
+    ],
+    "brand": "meiji",
+    "declared_category": "清型植脂冰淇淋",
+    "net_content_label": "108克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、植物油、白砂糖、脱脂乳粉、麦芽糖、鸡蛋黄、食品添加剂(单，双甘油脂肪酸酯、瓜尔胶、罗望子多糖胶、槐豆胶、刺云实胶、卡拉胶、黄原胶、β-胡萝卜素)、食品用香精、食用盐。"
+      }
+    ],
+    "allergens_raw_text": "本产品含有乳制品和蛋制品。该生产设备还加工含有坚果及其果仁类制品、花生制品、含麸质的谷物制品和大豆制品的产品。",
+    "origin": {
+      "country": "CN",
+      "region": "上海市",
+      "raw_text": "上海市"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "(株)明治"
+      },
+      {
+        "role": "commissioner",
+        "name": "明治(中国)投资有限公司广州分公司",
+        "address": "广州市天河区科韵中路11号2501、2502、2506"
+      },
+      {
+        "role": "manufacturer",
+        "name": "明治制果食品工业(上海)有限公司",
+        "address": "上海市松江工业区东部新区新飞路1111号",
+        "license": "SC11331011702493"
+      }
+    ],
+    "product_standard": [
+      "GB/T 31114"
+    ],
+    "lot_code_rule": "生产日期: 见杯底",
+    "shelf_life": {
+      "value": "24",
+      "unit": "month",
+      "label": "24个月"
+    },
+    "storage_text": "≤-18℃"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "19876f070ebf21a4ab99c6f426badfcca24bd50ce72992c70106a540c802f44c",
+      "media_ref": "opf-media://sha256/19876f070ebf21a4ab99c6f426badfcca24bd50ce72992c70106a540c802f44c",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-15",
+      "specimen_id": "sp-meiji-vanilla-ice-cream-108g",
+      "evidence_id": "sha256:19876f070ebf21a4ab99c6f426badfcca24bd50ce72992c70106a540c802f44c"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "736c8b60acc8f32ccb05cddcb8fad849741ce73033c7168534ffebace4e45489",
+      "media_ref": "opf-media://sha256/736c8b60acc8f32ccb05cddcb8fad849741ce73033c7168534ffebace4e45489",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-15",
+      "specimen_id": "sp-meiji-vanilla-ice-cream-108g",
+      "evidence_id": "sha256:736c8b60acc8f32ccb05cddcb8fad849741ce73033c7168534ffebace4e45489"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "669e506cddfbb27a056802726cce33a3529790a320a8faa3c7b40b9960e6f37d",
+      "media_ref": "opf-media://sha256/669e506cddfbb27a056802726cce33a3529790a320a8faa3c7b40b9960e6f37d",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-15",
+      "specimen_id": "sp-meiji-vanilla-ice-cream-108g",
+      "evidence_id": "sha256:669e506cddfbb27a056802726cce33a3529790a320a8faa3c7b40b9960e6f37d"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "ingredients_box",
+      "cropped_sha256": "0910e1cbb0813fc84a6c728d8ab7d63c62b27b8494dc796229511ee02903e393",
+      "media_ref": "opf-media://sha256/0910e1cbb0813fc84a6c728d8ab7d63c62b27b8494dc796229511ee02903e393",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-15",
+      "specimen_id": "sp-meiji-vanilla-ice-cream-108g",
+      "evidence_id": "sha256:0910e1cbb0813fc84a6c728d8ab7d63c62b27b8494dc796229511ee02903e393"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "fd12d4b90be54f9b3da490629f5578078504b07aa8788fe8b448e12a930f8267",
+      "media_ref": "opf-media://sha256/fd12d4b90be54f9b3da490629f5578078504b07aa8788fe8b448e12a930f8267",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-15",
+      "specimen_id": "sp-meiji-vanilla-ice-cream-108g",
+      "evidence_id": "sha256:fd12d4b90be54f9b3da490629f5578078504b07aa8788fe8b448e12a930f8267"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-15T07:57:08Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:19876f070ebf21a4ab99c6f426badfcca24bd50ce72992c70106a540c802f44c",
+        "sha256:736c8b60acc8f32ccb05cddcb8fad849741ce73033c7168534ffebace4e45489",
+        "sha256:669e506cddfbb27a056802726cce33a3529790a320a8faa3c7b40b9960e6f37d",
+        "sha256:0910e1cbb0813fc84a6c728d8ab7d63c62b27b8494dc796229511ee02903e393",
+        "sha256:fd12d4b90be54f9b3da490629f5578078504b07aa8788fe8b448e12a930f8267"
+      ],
+      "patch": [],
+      "reason": "Initial entry for Meiji Vanilla Ice Cream 108g (batch 26)"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "889",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "2.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "13.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "20",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "55",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "212.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.14",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "160a",
+      "407",
+      "410",
+      "412",
+      "415",
+      "471"
+    ],
+    "allergens": {
+      "contains": [
+        "eggs",
+        "milk"
+      ],
+      "declared_contains": [
+        "eggs",
+        "milk"
+      ],
+      "inferred_from_ingredients": [
+        "eggs",
+        "milk"
+      ],
+      "may_contain": [
+        "gluten_cereals",
+        "peanuts",
+        "soybeans",
+        "tree_nuts"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "108",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "960.1",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "3.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "14.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "21.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "59.4",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "229.5",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.15",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:c9600f28a0aed5f57591bc46009673ce47be99fe5793028c00893bcb24819fad",
+  "label_fingerprint": "sha256:ec0264adda3daff8a506388fe0a60782c5393c01f30d5937ab4e28df8c1c48f2"
+}
