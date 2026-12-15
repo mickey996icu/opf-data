@@ -1,0 +1,404 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06974624471321",
+  "edition_id": "01M9WB93JRAB7J27F9RG36FGJ1",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "55",
+        "unit": "g"
+      }
+    ],
+    "serving_size": {
+      "value": "55",
+      "unit": "g"
+    },
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1278",
+          "unit": "kJ",
+          "nrv_pct": "15"
+        },
+        {
+          "nutrient": "protein",
+          "value": "3.1",
+          "unit": "g",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "19.8",
+          "unit": "g",
+          "nrv_pct": "33"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "8.7",
+          "unit": "g",
+          "nrv_pct": "44"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "29",
+          "unit": "g",
+          "nrv_pct": "10"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0.9",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "326",
+          "unit": "mg",
+          "nrv_pct": "16"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "crustaceans",
+        "fish",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "soybeans"
+      ],
+      "may_contain": [
+        "eggs",
+        "tree_nuts"
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "马铃薯",
+            "qualifier": "≥58.6%"
+          },
+          {
+            "name": "植物油"
+          },
+          {
+            "name": "日式咖喱味复合调味粉",
+            "children": [
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "咖喱粉",
+                "qualifier": "≥0.81%"
+              },
+              {
+                "name": "食用盐"
+              },
+              {
+                "name": "味精",
+                "ins": "621",
+                "is_additive": true
+              },
+              {
+                "name": "食用香精"
+              },
+              {
+                "name": "水解植物蛋白复合调味粉"
+              },
+              {
+                "name": "食品加工用酵母"
+              },
+              {
+                "name": "辣椒粉"
+              },
+              {
+                "name": "椰浆粉",
+                "children": [
+                  {
+                    "name": "固体饮料"
+                  }
+                ]
+              },
+              {
+                "name": "二氧化硅",
+                "ins": "551",
+                "is_additive": true
+              },
+              {
+                "name": "酵母抽提物"
+              },
+              {
+                "name": "5'-呈味核苷酸二钠",
+                "ins": "635",
+                "is_additive": true
+              },
+              {
+                "name": "枯茗粉"
+              },
+              {
+                "name": "甜菊糖苷",
+                "ins": "960a",
+                "is_additive": true
+              },
+              {
+                "name": "辣椒红",
+                "ins": "160c",
+                "is_additive": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "Calbee牌日式咖喱味薯片"
+      }
+    ],
+    "brand": "Calbee",
+    "declared_category": "原切马铃薯片",
+    "net_content_label": "55克",
+    "serving_size_label": "每份55克(g)",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "马铃薯(≥58.6%)、植物油、日式咖喱味复合调味粉(白砂糖、咖喱粉(≥0.81%)、食用盐、味精、食用香精、水解植物蛋白复合调味粉、食品加工用酵母、辣椒粉、椰浆粉(固体饮料)、二氧化硅、酵母抽提物、5'-呈味核苷酸二钠、枯茗粉、甜菊糖苷、辣椒红)"
+      }
+    ],
+    "allergens_raw_text": "此产品含有含麸质的谷物及其制品、大豆及其制品、甲壳纲类动物及其制品、鱼类及其制品、花生及其制品和乳及乳制品。生产此产品的厂房亦处理蛋类及坚果制品。",
+    "origin": {
+      "country": "CN",
+      "region": "广东省汕头市",
+      "raw_text": "广东省汕头市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "卡乐比(中国)管理有限公司",
+        "address": "上海市长宁区娄山关路523号金虹桥国际中心I座1101室"
+      },
+      {
+        "role": "manufacturer",
+        "name": "四洲休闲食品(汕头)有限公司",
+        "address": "汕头市金平区月浦南工业区四洲综合大楼一楼及二楼东侧",
+        "license": "SC11244051100740"
+      }
+    ],
+    "product_standard": [
+      "QB/T 2686"
+    ],
+    "lot_code_rule": "生产日期:(年/月/日)见包装背面；保质期至:(年/月/日)见包装背面",
+    "storage_text": "请存放于阴凉干爽处，避免阳光直射及高温。开封后尽快食用，以免受潮变质。"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "ingredients_box",
+      "cropped_sha256": "f7c036f5c5c56af8e0729c8c7503a3855bd15ab97a321929ed2741371093876d",
+      "media_ref": "opf-media://sha256/f7c036f5c5c56af8e0729c8c7503a3855bd15ab97a321929ed2741371093876d",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-15",
+      "specimen_id": "sp-calbee-japanese-curry-chips-55g",
+      "evidence_id": "sha256:f7c036f5c5c56af8e0729c8c7503a3855bd15ab97a321929ed2741371093876d"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "e9f81d070546c0aa7910f462826a32ce4764539153956913005a86e384c773e4",
+      "media_ref": "opf-media://sha256/e9f81d070546c0aa7910f462826a32ce4764539153956913005a86e384c773e4",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-15",
+      "specimen_id": "sp-calbee-japanese-curry-chips-55g",
+      "evidence_id": "sha256:e9f81d070546c0aa7910f462826a32ce4764539153956913005a86e384c773e4"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "65e1a4f5570b4b24dd193c0058b209913e328f91a961108dc0b3a6d574ef8c2e",
+      "media_ref": "opf-media://sha256/65e1a4f5570b4b24dd193c0058b209913e328f91a961108dc0b3a6d574ef8c2e",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-15",
+      "specimen_id": "sp-calbee-japanese-curry-chips-55g",
+      "evidence_id": "sha256:65e1a4f5570b4b24dd193c0058b209913e328f91a961108dc0b3a6d574ef8c2e"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-15T07:57:08Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:f7c036f5c5c56af8e0729c8c7503a3855bd15ab97a321929ed2741371093876d",
+        "sha256:e9f81d070546c0aa7910f462826a32ce4764539153956913005a86e384c773e4",
+        "sha256:65e1a4f5570b4b24dd193c0058b209913e328f91a961108dc0b3a6d574ef8c2e"
+      ],
+      "patch": [],
+      "reason": "Initial entry for Calbee Japanese Curry Potato Chips 55g (batch 26)"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "2323.6",
+        "unit": "kJ",
+        "basis": "derived"
+      },
+      "protein": {
+        "value": "5.6",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "fat_total": {
+        "value": "36",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "fat_saturated": {
+        "value": "15.8",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "carbs_available": {
+        "value": "52.7",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sugars_total": {
+        "value": "1.6",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sodium": {
+        "value": "592.7",
+        "unit": "mg",
+        "basis": "derived"
+      },
+      "energy_kcal": {
+        "value": "555.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.48",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "160c",
+      "551",
+      "621",
+      "635",
+      "960a"
+    ],
+    "allergens": {
+      "contains": [
+        "crustaceans",
+        "fish",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "crustaceans",
+        "fish",
+        "gluten_cereals",
+        "milk",
+        "peanuts",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [],
+      "may_contain": [
+        "eggs",
+        "tree_nuts"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "55",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "1278",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "3.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "19.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "8.7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "29",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "0.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "326",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "305.5",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.81",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "DERIVED_FROM_SERVING_BASIS",
+      "field": "nutrition_declared.basis",
+      "detail": "Normalized to 100g from declared basis 1 serving (55g)"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:45a14bbdc42db8bf9e0fd21c0c48448b6dcb455cb5cf411ff80d6f92ae5775f9",
+  "label_fingerprint": "sha256:e4d9a303b41f2f9cbd442ea8ce1ed282a2be1e45d83fadf67071d9393a9e0b37"
+}

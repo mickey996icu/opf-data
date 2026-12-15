@@ -1,0 +1,315 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06907777790216",
+  "edition_id": "01M9WB7JRCPNPX8TQDWWNJPMT9",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "200",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "780",
+          "unit": "kJ",
+          "nrv_pct": "9"
+        },
+        {
+          "nutrient": "protein",
+          "value": "19.3",
+          "unit": "g",
+          "nrv_pct": "32"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "11.1",
+          "unit": "g",
+          "nrv_pct": "19"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "1.9",
+          "unit": "g",
+          "nrv_pct": "10"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "2.4",
+          "unit": "g",
+          "nrv_pct": "1"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "37",
+          "unit": "mg",
+          "nrv_pct": "2"
+        }
+      ]
+    },
+    "special_indicators": [
+      {
+        "name": "二十碳五烯酸(EPA)",
+        "value": "316",
+        "unit": "mg/100g"
+      },
+      {
+        "name": "二十二碳六烯酸(DHA)",
+        "value": "527",
+        "unit": "mg/100g"
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "fish"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "大西洋鲑鱼",
+            "qualifier": "≥99%",
+            "allergens": [
+              "fish"
+            ],
+            "children": [
+              {
+                "name": "三文鱼",
+                "allergens": [
+                  "fish"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "食用盐"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "挪威三文鱼碎肉"
+      }
+    ],
+    "brand": "沃集鲜",
+    "declared_category": "预制动物性水产制品",
+    "net_content_label": "200克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "大西洋鲑鱼(三文鱼)≥99%、食用盐"
+      }
+    ],
+    "allergens_raw_text": "本产品含有鱼成分，过敏体质者慎食",
+    "origin": {
+      "country": "CN",
+      "region": "广东省佛山市",
+      "raw_text": "三文鱼原料原产国: 挪威; 产地: 广东省佛山市"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
+        "role": "commissioner",
+        "name": "沃尔玛(中国)投资有限公司",
+        "address": "深圳市福田区香蜜湖街道竹园社区农林路69号印力中心2层T3-02-01三号楼负1-12层、二号楼4、5、7层，一号楼9层"
+      },
+      {
+        "role": "manufacturer",
+        "name": "润控食品供应链(广东)有限公司",
+        "address": "佛山市禅城区张槎街道江沙二路12号4号楼1楼8号库",
+        "license": "SC12244060400909"
+      }
+    ],
+    "product_standard": [
+      "GB 10136"
+    ],
+    "lot_code_rule": "生产日期和保质期到期日: 见包装背面上方喷码",
+    "storage_text": "0-4℃冷藏贮存",
+    "usage_text": "烹饪熟制后食用"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "8d06bf4a2b37b70672fae9bf756809ae5fa7d3465b7f28e4541aa0bb1f3ef716",
+      "media_ref": "opf-media://sha256/8d06bf4a2b37b70672fae9bf756809ae5fa7d3465b7f28e4541aa0bb1f3ef716",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-15",
+      "vintage_month": "2026-12",
+      "specimen_id": "sp-marketside-norwegian-salmon-mince-200g",
+      "evidence_id": "sha256:8d06bf4a2b37b70672fae9bf756809ae5fa7d3465b7f28e4541aa0bb1f3ef716"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-15T07:56:18Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:8d06bf4a2b37b70672fae9bf756809ae5fa7d3465b7f28e4541aa0bb1f3ef716"
+      ],
+      "patch": [],
+      "reason": "Initial entry for Marketside Norwegian Salmon Mince 200g (batch 26)"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "780",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "19.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "11.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "1.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "2.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "37",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "186.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.09",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "fish"
+      ],
+      "declared_contains": [
+        "fish"
+      ],
+      "inferred_from_ingredients": [
+        "fish"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "200",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "1560",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "38.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "22.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "3.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "4.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "1",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "74",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "372.8",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.18",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:183f80efb258be6c28a9fe5228cfe298426f2c34817239eacae151b8ec9584ca",
+  "label_fingerprint": "sha256:c4d129f0f8090b1bf5689d6d3ba6e377cd3660014c686defb124fa8c79b366a0"
+}
