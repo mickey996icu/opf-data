@@ -1,0 +1,161 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:mcdonalds/sausage-scrambled-egg-burger/regular",
+  "edition_id": "01M9T96Q9J10P5BBE9ZF58PSYA",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/NHC-MENU",
+    "net_content": [],
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1827",
+          "unit": "kJ"
+        },
+        {
+          "nutrient": "energy",
+          "value": "437",
+          "unit": "kcal"
+        },
+        {
+          "nutrient": "protein",
+          "value": "25",
+          "unit": "g"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "24",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "29",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "705",
+          "unit": "mg"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "116",
+          "unit": "mg"
+        }
+      ]
+    },
+    "ingredients_tree": []
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "猪柳炒双蛋堡"
+      }
+    ],
+    "brand": "麦当劳",
+    "declared_category": "早餐",
+    "serving_size_label": "1份",
+    "ingredients_text": [],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "McDonald's",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "community_report",
+      "provenance": "maintainer",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "evidence_id": "ev:01M9T96Q9J71AMGA7XAEKFR2GT"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-14T12:42:24Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "ev:01M9T96Q9J71AMGA7XAEKFR2GT"
+      ],
+      "patch": [],
+      "reason": "Official nutrition disclosure from McDonald's China Nutrition Calculator (https://www.mcdonalds.com.cn/nutrition_calculator, captured 2026-12-14)"
+    }
+  ],
+  "normalized": {
+    "basis": "1serving",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1827",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "437",
+        "unit": "kcal",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "25",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "24",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "29",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "705",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "116",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "salt_equivalent": {
+        "value": "1.76",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:0f1ee36d68bdfae997f0e2cf0cade4d197d2a1625859a641d3434222e643e7e3",
+  "label_fingerprint": "sha256:6b95178717b7abe77cf76f91607256c154fc30deed9615007e6f80f0b35cc26e"
+}

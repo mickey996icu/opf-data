@@ -1,0 +1,161 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:mcdonalds/strawberry-sundae/mini",
+  "edition_id": "01M9T96RWVHX9PMCA65JX3CVZV",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/NHC-MENU",
+    "net_content": [],
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "511",
+          "unit": "kJ"
+        },
+        {
+          "nutrient": "energy",
+          "value": "122",
+          "unit": "kcal"
+        },
+        {
+          "nutrient": "protein",
+          "value": "2",
+          "unit": "g"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "3",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "21",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "42",
+          "unit": "mg"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "78",
+          "unit": "mg"
+        }
+      ]
+    },
+    "ingredients_tree": []
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "迷你草莓新地"
+      }
+    ],
+    "brand": "麦当劳",
+    "declared_category": "甜品",
+    "serving_size_label": "1份（迷你）",
+    "ingredients_text": [],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "McDonald's",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "community_report",
+      "provenance": "maintainer",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "evidence_id": "ev:01M9T96RWTJH85MKW3WZWC81PM"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-14T12:42:26Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "ev:01M9T96RWTJH85MKW3WZWC81PM"
+      ],
+      "patch": [],
+      "reason": "Official nutrition disclosure from McDonald's China Nutrition Calculator (https://www.mcdonalds.com.cn/nutrition_calculator, captured 2026-12-14)"
+    }
+  ],
+  "normalized": {
+    "basis": "1serving",
+    "nutrients": {
+      "energy_kj": {
+        "value": "511",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "122",
+        "unit": "kcal",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "21",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "42",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "78",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "salt_equivalent": {
+        "value": "0.11",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:0b548ec45d5c22dd563ba85e9951ea821d36089e10974a3f156e59fd41b1b273",
+  "label_fingerprint": "sha256:a2271244d4e280026819bad9006232c21fb203e79fcb541a1a3ff88e60fc683a"
+}

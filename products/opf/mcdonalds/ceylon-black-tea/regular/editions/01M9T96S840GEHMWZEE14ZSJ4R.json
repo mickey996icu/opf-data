@@ -1,0 +1,155 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:mcdonalds/ceylon-black-tea/regular",
+  "edition_id": "01M9T96S840GEHMWZEE14ZSJ4R",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/NHC-MENU",
+    "net_content": [],
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "8",
+          "unit": "kJ"
+        },
+        {
+          "nutrient": "energy",
+          "value": "2",
+          "unit": "kcal"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "0",
+          "unit": "mg"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "5",
+          "unit": "mg"
+        }
+      ]
+    },
+    "ingredients_tree": []
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "锡兰红茶"
+      }
+    ],
+    "brand": "麦当劳",
+    "declared_category": "饮品",
+    "serving_size_label": "1杯",
+    "ingredients_text": [],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "McDonald's",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "community_report",
+      "provenance": "maintainer",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "evidence_id": "ev:01M9T96S84R0KHMXXA218G1WHE"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-14T12:42:26Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "ev:01M9T96S84R0KHMXXA218G1WHE"
+      ],
+      "patch": [],
+      "reason": "Official nutrition disclosure from McDonald's China Nutrition Calculator (https://www.mcdonalds.com.cn/nutrition_calculator, captured 2026-12-14)"
+    }
+  ],
+  "normalized": {
+    "basis": "1serving",
+    "nutrients": {
+      "energy_kj": {
+        "value": "8",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "2",
+        "unit": "kcal",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "0",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "0",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "0",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "0",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "5",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "salt_equivalent": {
+        "value": "0",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [],
+  "core_fingerprint": "sha256:41f359eb482e01200afd39cef0f3fb60fb170612fd1a1f8a5766189425166598",
+  "label_fingerprint": "sha256:c65ae5c7073d085e4089bd0c10a16984d993d7e767d80fb1e04422db66d0947a"
+}

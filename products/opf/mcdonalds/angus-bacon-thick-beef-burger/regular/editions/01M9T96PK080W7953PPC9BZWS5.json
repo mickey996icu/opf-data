@@ -1,0 +1,161 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:mcdonalds/angus-bacon-thick-beef-burger/regular",
+  "edition_id": "01M9T96PK080W7953PPC9BZWS5",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/NHC-MENU",
+    "net_content": [],
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "2959",
+          "unit": "kJ"
+        },
+        {
+          "nutrient": "energy",
+          "value": "707",
+          "unit": "kcal"
+        },
+        {
+          "nutrient": "protein",
+          "value": "34",
+          "unit": "g"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "44",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "43",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "1037",
+          "unit": "mg"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "161",
+          "unit": "mg"
+        }
+      ]
+    },
+    "ingredients_tree": []
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "培根安格斯厚牛堡"
+      }
+    ],
+    "brand": "麦当劳",
+    "declared_category": "汉堡和卷",
+    "serving_size_label": "1份",
+    "ingredients_text": [],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "McDonald's",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "community_report",
+      "provenance": "maintainer",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "evidence_id": "ev:01M9T96PK0Y3T689ZMNSH9SF70"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-14T12:42:23Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "ev:01M9T96PK0Y3T689ZMNSH9SF70"
+      ],
+      "patch": [],
+      "reason": "Official nutrition disclosure from McDonald's China Nutrition Calculator (https://www.mcdonalds.com.cn/nutrition_calculator, captured 2026-12-14)"
+    }
+  ],
+  "normalized": {
+    "basis": "1serving",
+    "nutrients": {
+      "energy_kj": {
+        "value": "2959",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "707",
+        "unit": "kcal",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "34",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "44",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "43",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "1037",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "161",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "salt_equivalent": {
+        "value": "2.59",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:6ab5e97c1e72c4367c126c9b4a2702fac6832e5e87da585e0511a480c40920ec",
+  "label_fingerprint": "sha256:20a123150a8d4c32801169be8047fd11ae239df78fc929ab6ff20bc32a83e6b8"
+}

@@ -1,0 +1,161 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:mcdonalds/kids-fish-burger/regular",
+  "edition_id": "01M9T96PRKMFBR189EPJFP4APM",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/NHC-MENU",
+    "net_content": [],
+    "nutrition_declared": {
+      "basis": {
+        "value": "1",
+        "unit": "serving"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1126",
+          "unit": "kJ"
+        },
+        {
+          "nutrient": "energy",
+          "value": "269",
+          "unit": "kcal"
+        },
+        {
+          "nutrient": "protein",
+          "value": "15",
+          "unit": "g"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "6",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "36",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "442",
+          "unit": "mg"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "58",
+          "unit": "mg"
+        }
+      ]
+    },
+    "ingredients_tree": []
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "儿童鱼排堡"
+      }
+    ],
+    "brand": "麦当劳",
+    "declared_category": "开心乐园餐",
+    "serving_size_label": "1份",
+    "ingredients_text": [],
+    "translations": [
+      {
+        "lang": "en",
+        "field": "brand",
+        "text": "McDonald's",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "community_report",
+      "provenance": "maintainer",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-14",
+      "evidence_id": "ev:01M9T96PRKXT9FDSFZ0EFP46EW"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-14T12:42:23Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "ev:01M9T96PRKXT9FDSFZ0EFP46EW"
+      ],
+      "patch": [],
+      "reason": "Official nutrition disclosure from McDonald's China Nutrition Calculator (https://www.mcdonalds.com.cn/nutrition_calculator, captured 2026-12-14)"
+    }
+  ],
+  "normalized": {
+    "basis": "1serving",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1126",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "269",
+        "unit": "kcal",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "15",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "36",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "442",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "58",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "salt_equivalent": {
+        "value": "1.11",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:26ce0dae3772d974b875bc1f03312516e8cc2b92fb95f0c9b4861ad46abbeb62",
+  "label_fingerprint": "sha256:a9706a4d89b20c18b544a36b1480bc7b5e64fd290e254f240cd87bfce8e1e6b1"
+}
