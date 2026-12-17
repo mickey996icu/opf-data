@@ -1,0 +1,288 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06921355241266",
+  "edition_id": "01MA1DBB7ME1233P67PXE35PFN",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "200",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "261",
+          "unit": "kJ",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "protein",
+          "value": "3",
+          "unit": "g",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "3.6",
+          "unit": "g",
+          "nrv_pct": "6"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "4.5",
+          "unit": "g",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "60",
+          "unit": "mg",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "100",
+          "unit": "mg",
+          "nrv_pct": "12"
+        }
+      ]
+    },
+    "special_indicators": [
+      {
+        "name": "非脂乳固体",
+        "qualifier": ">=",
+        "value": "8.1",
+        "unit": "%"
+      }
+    ],
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "生牛乳",
+            "allergens": [
+              "milk"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "纯牛奶"
+      }
+    ],
+    "brand": "McDonald's",
+    "net_content_label": "200ml",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "生牛乳"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "河北省石家庄市",
+      "raw_text": "河北省石家庄市"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "河北三元食品有限公司",
+        "address": "河北省石家庄市新乐市三元路6号",
+        "plant_code": "S6",
+        "license": "SC10513018400046"
+      }
+    ],
+    "product_standard": [
+      "GB 25190"
+    ],
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "六个月"
+    },
+    "storage_text": "常温。未开启前，勿需冷藏；开启后，须冷藏并及时饮用。",
+    "translations": [
+      {
+        "lang": "zh-Hans",
+        "field": "brand",
+        "text": "麦当劳",
+        "source": "contributor_translated",
+        "contributor": "github:mickey996icu"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "ingredients_box",
+      "cropped_sha256": "1fcb9181baedde7d971b526c3ef7d7c38676e1190fa1a34641959d00bf8cca41",
+      "media_ref": "opf-media://sha256/1fcb9181baedde7d971b526c3ef7d7c38676e1190fa1a34641959d00bf8cca41",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-17",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-mcdonalds-pure-milk-200ml",
+      "evidence_id": "sha256:1fcb9181baedde7d971b526c3ef7d7c38676e1190fa1a34641959d00bf8cca41"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "f1cbd44ba4886ba48c1a9d32681ae15f5b4672bf056e39a8e8f3c82f210d6a27",
+      "media_ref": "opf-media://sha256/f1cbd44ba4886ba48c1a9d32681ae15f5b4672bf056e39a8e8f3c82f210d6a27",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-17",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-mcdonalds-pure-milk-200ml",
+      "evidence_id": "sha256:f1cbd44ba4886ba48c1a9d32681ae15f5b4672bf056e39a8e8f3c82f210d6a27"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "69cd87c40313461c5e82c2d837fc6ae302672b90e5cceb988dea612c38ace78c",
+      "media_ref": "opf-media://sha256/69cd87c40313461c5e82c2d837fc6ae302672b90e5cceb988dea612c38ace78c",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-17",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-mcdonalds-pure-milk-200ml",
+      "evidence_id": "sha256:69cd87c40313461c5e82c2d837fc6ae302672b90e5cceb988dea612c38ace78c"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "manufacturer_block",
+      "cropped_sha256": "66fddbcf2f2afdb9435c66bfa6fcab0794e36702b030e7949d578005d342c828",
+      "media_ref": "opf-media://sha256/66fddbcf2f2afdb9435c66bfa6fcab0794e36702b030e7949d578005d342c828",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-17",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-mcdonalds-pure-milk-200ml",
+      "evidence_id": "sha256:66fddbcf2f2afdb9435c66bfa6fcab0794e36702b030e7949d578005d342c828"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "b43c8beed6802a07160588af7c77dbb8ce0dc7194ba248544cdeb108fe1a6464",
+      "media_ref": "opf-media://sha256/b43c8beed6802a07160588af7c77dbb8ce0dc7194ba248544cdeb108fe1a6464",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-17",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-mcdonalds-pure-milk-200ml",
+      "evidence_id": "sha256:b43c8beed6802a07160588af7c77dbb8ce0dc7194ba248544cdeb108fe1a6464"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "af3d63d371b49acd08f7d101e4837c66133e4939bb6e9e8f68bedc60ae232a21",
+      "media_ref": "opf-media://sha256/af3d63d371b49acd08f7d101e4837c66133e4939bb6e9e8f68bedc60ae232a21",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-17",
+      "vintage_month": "2026-11",
+      "specimen_id": "sp-mcdonalds-pure-milk-200ml",
+      "evidence_id": "sha256:af3d63d371b49acd08f7d101e4837c66133e4939bb6e9e8f68bedc60ae232a21"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-17T07:09:31Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:1fcb9181baedde7d971b526c3ef7d7c38676e1190fa1a34641959d00bf8cca41",
+        "sha256:f1cbd44ba4886ba48c1a9d32681ae15f5b4672bf056e39a8e8f3c82f210d6a27",
+        "sha256:69cd87c40313461c5e82c2d837fc6ae302672b90e5cceb988dea612c38ace78c",
+        "sha256:66fddbcf2f2afdb9435c66bfa6fcab0794e36702b030e7949d578005d342c828",
+        "sha256:b43c8beed6802a07160588af7c77dbb8ce0dc7194ba248544cdeb108fe1a6464",
+        "sha256:af3d63d371b49acd08f7d101e4837c66133e4939bb6e9e8f68bedc60ae232a21"
+      ],
+      "patch": [],
+      "reason": "Initial entry for McDonald's Pure Milk 200mL (batch 28)"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "261",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "3.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "4.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "60",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "100",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "62.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.15",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "milk"
+      ],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:071791f1b2910b73f48eda984cdf1430663e930d71e916b234003fee8d282ed5",
+  "label_fingerprint": "sha256:d2bdf47022f92ca4586cad2b00a96cfaa4133047e0d2371a14203e20822867ec"
+}
