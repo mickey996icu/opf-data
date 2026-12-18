@@ -1,0 +1,394 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06926475213445",
+  "edition_id": "01M9X4NYJ4Q0E00J5TC41F58R3",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "135",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "230",
+          "unit": "kJ",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "13.5",
+          "unit": "g",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "11.8",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "39",
+          "unit": "mg",
+          "nrv_pct": "2"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "果汁",
+            "qualifier": "≥15%",
+            "children": [
+              {
+                "name": "葡萄汁+苹果汁"
+              }
+            ]
+          },
+          {
+            "name": "果葡糖浆"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "椰果",
+            "qualifier": "≥3.5%",
+            "children": [
+              {
+                "name": "椰纤果"
+              }
+            ]
+          },
+          {
+            "name": "魔芋粉"
+          },
+          {
+            "name": "食用葡萄糖"
+          },
+          {
+            "name": "卡拉胶",
+            "ins": "407",
+            "is_additive": true
+          },
+          {
+            "name": "氯化钾",
+            "ins": "508",
+            "is_additive": true
+          },
+          {
+            "name": "柠檬酸",
+            "ins": "330",
+            "is_additive": true
+          },
+          {
+            "name": "柠檬酸钠",
+            "ins": "331(iii)",
+            "is_additive": true
+          },
+          {
+            "name": "DL-苹果酸",
+            "ins": "296",
+            "is_additive": true
+          },
+          {
+            "name": "山梨酸钾",
+            "ins": "202",
+            "is_additive": true
+          },
+          {
+            "name": "食用香精"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "果汁果冻爽(红葡萄味)"
+      }
+    ],
+    "brand": "喜之郎",
+    "declared_category": "果汁型可吸果冻",
+    "net_content_label": "135克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、果汁(葡萄汁+苹果汁)≥15%、果葡糖浆、白砂糖、椰果(椰纤果)(≥3.5%)、魔芋粉、食用葡萄糖、卡拉胶、氯化钾、柠檬酸、柠檬酸钠、DL-苹果酸、山梨酸钾、食用香精"
+      }
+    ],
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "广东喜之郎集团有限公司",
+        "address": "深圳市南山区粤海街道蔚蓝海岸社区中心路3033号喜之郎大厦701"
+      },
+      {
+        "role": "manufacturer",
+        "name": "阳江喜之郎果冻制造有限公司",
+        "address": "广东省阳江市阳东区湖滨南路1号",
+        "plant_code": "阳",
+        "license": "SC11344172300010"
+      },
+      {
+        "role": "manufacturer",
+        "name": "南京喜之郎食品有限公司",
+        "address": "南京市溧水区经济开发区红光西路5号、6号",
+        "plant_code": "宁",
+        "license": "SC11332012400231"
+      },
+      {
+        "role": "manufacturer",
+        "name": "河北喜之郎食品有限公司",
+        "address": "河北省保定市定兴县华建路南侧国泰街西侧",
+        "plant_code": "保",
+        "license": "SC11313062600043"
+      },
+      {
+        "role": "manufacturer",
+        "name": "四川喜之郎食品有限公司",
+        "address": "四川省遂宁市经济技术开发区南区内",
+        "plant_code": "川",
+        "license": "SC11351090100010"
+      }
+    ],
+    "product_standard": [
+      "GB/T 19883"
+    ],
+    "packaging_code": "KDW2 303361329",
+    "lot_code_rule": "生产日期、保质期到期日及工厂代码: 见背面上部",
+    "shelf_life": {
+      "value": "365",
+      "unit": "day",
+      "label": "365天"
+    },
+    "storage_text": "避晒，置于阴凉干燥处",
+    "claims_text": [
+      "如有破损，请勿食用!"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "62bf3b5f1b2afdef0db72504b6e103f022484096fef24ac24877ca59cd6d7699",
+      "media_ref": "opf-media://sha256/62bf3b5f1b2afdef0db72504b6e103f022484096fef24ac24877ca59cd6d7699",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-15",
+      "specimen_id": "sp-cici-red-grape-jelly-135g",
+      "evidence_id": "sha256:62bf3b5f1b2afdef0db72504b6e103f022484096fef24ac24877ca59cd6d7699"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "2b4e26a9f3b835f0e8915159536bb453a5d8fb463d816358db59b133db678df3",
+      "media_ref": "opf-media://sha256/2b4e26a9f3b835f0e8915159536bb453a5d8fb463d816358db59b133db678df3",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-15",
+      "specimen_id": "sp-cici-red-grape-jelly-135g",
+      "evidence_id": "sha256:2b4e26a9f3b835f0e8915159536bb453a5d8fb463d816358db59b133db678df3"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-15T15:21:03Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:62bf3b5f1b2afdef0db72504b6e103f022484096fef24ac24877ca59cd6d7699",
+        "sha256:2b4e26a9f3b835f0e8915159536bb453a5d8fb463d816358db59b133db678df3"
+      ],
+      "patch": [],
+      "reason": "Initial entry for Strongfood/CiCi Red Grape Jelly Drink 135g (batch 27)"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "230",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "qualifier": "<",
+        "value": "0.1",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "13.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "11.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "39",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "55",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.1",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "202",
+      "296",
+      "330",
+      "331(iii)",
+      "407",
+      "508"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "135",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "310.5",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "0.68",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "0.68",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "0.14",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "18.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "15.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "52.7",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "74.3",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.14",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_saturated",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.1 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:4fe333fcedcb45d15efb59ffe6da660a9b2551784fcfe46b4c4ee3351dc3e00a",
+  "label_fingerprint": "sha256:f3f749d1f76bfd78a54fe4fa29a42c96edd34807b0db98a0c8e0fe8deb011e5b"
+}
