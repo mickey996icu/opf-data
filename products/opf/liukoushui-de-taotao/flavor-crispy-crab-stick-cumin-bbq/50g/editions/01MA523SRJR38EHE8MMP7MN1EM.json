@@ -1,0 +1,365 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:liukoushui-de-taotao/flavor-crispy-crab-stick-cumin-bbq/50g",
+  "edition_id": "01MA523SRJR38EHE8MMP7MN1EM",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "50",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1985",
+          "unit": "kJ",
+          "nrv_pct": "24"
+        },
+        {
+          "nutrient": "protein",
+          "value": "11",
+          "unit": "g",
+          "nrv_pct": "18"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "22",
+          "unit": "g",
+          "nrv_pct": "37"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "2.8",
+          "unit": "g",
+          "nrv_pct": "14"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "57.9",
+          "unit": "g",
+          "nrv_pct": "19"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "7.8",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "1000",
+          "unit": "mg",
+          "nrv_pct": "50"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "crustaceans",
+        "fish",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "鱼糜",
+            "allergens": [
+              "fish"
+            ],
+            "children": [
+              {
+                "name": "鱼肉",
+                "allergens": [
+                  "fish"
+                ]
+              },
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "山梨糖醇",
+                "ins": "420",
+                "is_additive": true
+              },
+              {
+                "name": "三聚磷酸钠",
+                "ins": "451(i)",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "土豆淀粉"
+          },
+          {
+            "name": "大豆分离蛋白",
+            "allergens": [
+              "soybeans"
+            ]
+          },
+          {
+            "name": "植物油"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "谷氨酸钠",
+            "ins": "621",
+            "is_additive": true
+          },
+          {
+            "name": "蟹抽提液",
+            "allergens": [
+              "crustaceans"
+            ],
+            "children": [
+              {
+                "name": "海蟹",
+                "allergens": [
+                  "crustaceans"
+                ]
+              },
+              {
+                "name": "饮用水"
+              },
+              {
+                "name": "麦芽糊精"
+              },
+              {
+                "name": "盐"
+              },
+              {
+                "name": "糖"
+              }
+            ]
+          },
+          {
+            "name": "精制盐"
+          },
+          {
+            "name": "食用香精"
+          },
+          {
+            "name": "孜然烧烤调味料"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "风味酥脆蟹柳(孜然烧烤)"
+      }
+    ],
+    "brand": "流口水的淘淘",
+    "net_content_label": "50g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "鱼糜(鱼肉、白砂糖、山梨糖醇、三聚磷酸钠)、水、土豆淀粉、大豆分离蛋白、植物油、白砂糖、谷氨酸钠、蟹抽提液(海蟹、饮用水、麦芽糊精、盐、糖)、精制盐、食用香精、孜然烧烤调味料"
+      }
+    ],
+    "allergens_raw_text": "鱼类制品、大豆制品、甲壳纲类制品",
+    "origin": {
+      "country": "CN",
+      "region": "山东省日照市",
+      "raw_text": "山东日照"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "日照梁华食品有限公司",
+        "address": "山东省日照市岚山区碑廓镇王家庄东山村",
+        "license": "SC12237110300515"
+      }
+    ],
+    "product_standard": [
+      "GB10136"
+    ],
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "6个月"
+    },
+    "storage_text": "常温下通风、干燥、阴凉处贮存,避免高温和阳光照射",
+    "usage_text": "开袋即食"
+  },
+  "evidence": [
+    {
+      "evidence_id": "sha256:623289cbc344c557c3a5b1fa781e821a23b4bfc077a87886268116ac25be4a33",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "623289cbc344c557c3a5b1fa781e821a23b4bfc077a87886268116ac25be4a33",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-18T17:10:07Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:623289cbc344c557c3a5b1fa781e821a23b4bfc077a87886268116ac25be4a33"
+      ],
+      "patch": [],
+      "reason": "网图无条码小袋装参考录入（整袋背标未印条码；原袋印刷将SC误印为S0，按同厂同证 SC12237110300515 勘误，来源 ./todo-web/ 私有L0哈希存证）"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1985",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "11",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "22",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "2.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "57.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "7.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "1000",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "474.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "2.5",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "420",
+      "451(i)",
+      "621"
+    ],
+    "allergens": {
+      "contains": [
+        "crustaceans",
+        "fish",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "crustaceans",
+        "fish",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "crustaceans",
+        "fish",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "50",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "992.5",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "5.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "11",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "1.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "29",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "3.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "500",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "237.2",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "1.25",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:8ce666d266e99e1a42fba9ce248d63d69224a9f69e28b9bfc4a14dcf6e78e020",
+  "label_fingerprint": "sha256:20c27abae9df2f09c8a76fbbc06007bbc2022aa86d828c44feedd87adc3eabb7"
+}

@@ -1,0 +1,343 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:liukoushui-de-taotao/crispy-crab-stick-spicy/50g",
+  "edition_id": "01MA523SHJ443CR1MJHSF88D3G",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "50",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1759",
+          "unit": "kJ",
+          "nrv_pct": "21"
+        },
+        {
+          "nutrient": "protein",
+          "value": "12.7",
+          "unit": "g",
+          "nrv_pct": "21"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "14.6",
+          "unit": "g",
+          "nrv_pct": "24"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "59",
+          "unit": "g",
+          "nrv_pct": "20"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "1377",
+          "unit": "mg",
+          "nrv_pct": "69"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "crustaceans",
+        "fish",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "鱼糜",
+            "allergens": [
+              "fish"
+            ],
+            "children": [
+              {
+                "name": "鱼肉",
+                "allergens": [
+                  "fish"
+                ]
+              },
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "山梨糖醇",
+                "ins": "420",
+                "is_additive": true
+              },
+              {
+                "name": "三聚磷酸钠",
+                "ins": "451(i)",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "土豆淀粉"
+          },
+          {
+            "name": "大豆分离蛋白",
+            "allergens": [
+              "soybeans"
+            ]
+          },
+          {
+            "name": "植物油"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "谷氨酸钠",
+            "ins": "621",
+            "is_additive": true
+          },
+          {
+            "name": "蟹抽提液",
+            "allergens": [
+              "crustaceans"
+            ],
+            "children": [
+              {
+                "name": "海蟹",
+                "allergens": [
+                  "crustaceans"
+                ]
+              },
+              {
+                "name": "饮用水"
+              },
+              {
+                "name": "麦芽糊精"
+              },
+              {
+                "name": "食用盐"
+              },
+              {
+                "name": "白砂糖"
+              }
+            ]
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "食用香精"
+          },
+          {
+            "name": "辣椒红",
+            "ins": "160c",
+            "is_additive": true
+          },
+          {
+            "name": "香辣味调味料"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "酥脆蟹柳(香辣味)风味"
+      }
+    ],
+    "brand": "流口水的淘淘",
+    "net_content_label": "50g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "鱼糜(鱼肉、白砂糖、山梨糖醇、三聚磷酸钠)、水、土豆淀粉、大豆分离蛋白、植物油、白砂糖、谷氨酸钠、蟹抽提液(海蟹、饮用水、麦芽糊精、食用盐、白砂糖)、食用盐、食用香精、辣椒红、香辣味调味料"
+      }
+    ],
+    "allergens_raw_text": "鱼类制品、大豆制品、甲壳纲类制品",
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "莒南县雪玉食品有限公司",
+        "address": "山东省临沂市莒南县大店镇狮子口村326号"
+      },
+      {
+        "role": "manufacturer",
+        "name": "日照梁华食品有限公司",
+        "address": "山东省日照市岚山区碑廓镇王家庄东山村",
+        "license": "SC12237110300515"
+      }
+    ],
+    "product_standard": [
+      "GB10136"
+    ],
+    "shelf_life": {
+      "value": "9",
+      "unit": "month",
+      "label": "9个月"
+    },
+    "storage_text": "常温下通风、干燥、阴凉处贮存,避免高温和阳光照射",
+    "usage_text": "开袋即食。开封后尽早食用,以防产品变软影响口感"
+  },
+  "evidence": [
+    {
+      "evidence_id": "sha256:9946e4922918ace45404c156b01baad44062f3c74d7b0678dc0598acbb0e9f2a",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "9946e4922918ace45404c156b01baad44062f3c74d7b0678dc0598acbb0e9f2a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-18T17:10:07Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:9946e4922918ace45404c156b01baad44062f3c74d7b0678dc0598acbb0e9f2a"
+      ],
+      "patch": [],
+      "reason": "网图无条码小袋装参考录入（整袋背标未印条码，来源 ./todo-web/ 私有L0哈希存证）"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1759",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "12.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "14.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "59",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "1377",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "420.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "3.44",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "160c",
+      "420",
+      "451(i)",
+      "621"
+    ],
+    "allergens": {
+      "contains": [
+        "crustaceans",
+        "fish",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "crustaceans",
+        "fish",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "crustaceans",
+        "fish",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "50",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "879.5",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "6.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "7.3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "29.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "688.5",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "210.2",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "1.72",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:0001665b7d3981e75c9ac9e8509d71121526d485a285317d76af757ba2047082",
+  "label_fingerprint": "sha256:e8dad33a150f75dfc735a0ff7aa1a9f8a186cdd3b67434a8489d2d0d5bdb951b"
+}
