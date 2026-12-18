@@ -1,0 +1,409 @@
+{
+  "opf_schema": "0.3",
+  "id": "opf:youchen/pork-floss-cake/variable",
+  "edition_id": "01MA4XCXRGXAVJMW3ABX2C70ZS",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1701",
+          "unit": "kJ",
+          "nrv_pct": "20"
+        },
+        {
+          "nutrient": "protein",
+          "value": "7.3",
+          "unit": "g",
+          "nrv_pct": "12"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "19.7",
+          "unit": "g",
+          "nrv_pct": "33"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "4.5",
+          "unit": "g",
+          "nrv_pct": "23"
+        },
+        {
+          "nutrient": "fat_trans",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "49.9",
+          "unit": "g",
+          "nrv_pct": "17"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "11.3",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "481",
+          "unit": "mg",
+          "nrv_pct": "24"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "eggs",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "鸡蛋",
+            "allergens": [
+              "eggs"
+            ]
+          },
+          {
+            "name": "小麦粉",
+            "allergens": [
+              "gluten_cereals"
+            ]
+          },
+          {
+            "name": "沙拉酱",
+            "qualifier": "≥10%"
+          },
+          {
+            "name": "鸡肉松",
+            "qualifier": "≥10%",
+            "allergens": [
+              "chicken"
+            ]
+          },
+          {
+            "name": "麦芽糖浆"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "植物油"
+          },
+          {
+            "name": "海藻糖"
+          },
+          {
+            "name": "山梨糖醇液",
+            "ins": "420",
+            "is_additive": true
+          },
+          {
+            "name": "甘油",
+            "ins": "422",
+            "is_additive": true
+          },
+          {
+            "name": "海苔",
+            "qualifier": "≥0.8%"
+          },
+          {
+            "name": "复配乳化剂",
+            "children": [
+              {
+                "name": "山梨糖醇液",
+                "ins": "420",
+                "is_additive": true
+              },
+              {
+                "name": "单，双甘油脂肪酸酯",
+                "ins": "471",
+                "is_additive": true
+              },
+              {
+                "name": "丙二醇"
+              },
+              {
+                "name": "甘油",
+                "ins": "422",
+                "is_additive": true
+              },
+              {
+                "name": "聚甘油脂肪酸酯",
+                "ins": "475",
+                "is_additive": true
+              },
+              {
+                "name": "山梨醇酐单硬脂酸酯",
+                "ins": "491",
+                "is_additive": true
+              },
+              {
+                "name": "丙二醇脂肪酸酯",
+                "ins": "477",
+                "is_additive": true
+              },
+              {
+                "name": "蔗糖脂肪酸酯",
+                "ins": "473",
+                "is_additive": true
+              },
+              {
+                "name": "硬脂酸钾"
+              }
+            ]
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "复配膨松剂",
+            "children": [
+              {
+                "name": "碳酸氢钠",
+                "ins": "500(ii)",
+                "is_additive": true
+              },
+              {
+                "name": "碳酸钙",
+                "ins": "170(i)",
+                "is_additive": true
+              },
+              {
+                "name": "焦磷酸二氢二钠",
+                "ins": "450",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "复配防腐剂",
+            "children": [
+              {
+                "name": "柠檬酸",
+                "ins": "330",
+                "is_additive": true
+              },
+              {
+                "name": "山梨酸钾",
+                "ins": "202",
+                "is_additive": true
+              },
+              {
+                "name": "丙酸钠",
+                "ins": "281",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "富马酸"
+          },
+          {
+            "name": "乳酸链球菌素",
+            "ins": "234",
+            "is_additive": true
+          },
+          {
+            "name": "纳他霉素"
+          },
+          {
+            "name": "食用香精"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "肉松小贝蛋糕"
+      }
+    ],
+    "brand": "友臣",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "鸡蛋、小麦粉、沙拉酱≥10%、鸡肉松≥10%、麦芽糖浆、白砂糖、水、植物油、海藻糖、山梨糖醇液、甘油、海苔≥0.8%、复配乳化剂(山梨糖醇液、单，双甘油脂肪酸酯、丙二醇、甘油、聚甘油脂肪酸酯、山梨醇酐单硬脂酸酯、丙二醇脂肪酸酯、蔗糖脂肪酸酯、硬脂酸钾)、食用盐、复配膨松剂(碳酸氢钠、碳酸钙、焦磷酸二氢二钠)、复配防腐剂(柠檬酸、山梨酸钾、丙酸钠)、富马酸、乳酸链球菌素、纳他霉素、食用香精"
+      }
+    ],
+    "allergens_raw_text": "含有麸质的谷物及其制品,蛋类及其制品,大豆及其制品。",
+    "origin": {
+      "country": "CN",
+      "region": "福建省泉州市",
+      "raw_text": "福建省泉州市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "友臣集团有限公司",
+        "address": "福建省泉州经济技术开发区崇文街388号"
+      },
+      {
+        "role": "manufacturer",
+        "name": "福建臣美食品有限公司",
+        "address": "福建省泉州经济技术开发区崇文街388号厂房B栋5F，厂房C栋1F南侧、2F南侧、4F、5F、6F",
+        "license": "SC12435059810006"
+      }
+    ],
+    "product_standard": [
+      "GB/T 20977"
+    ],
+    "shelf_life": {
+      "value": "3",
+      "unit": "month",
+      "label": "3个月"
+    },
+    "storage_text": "请置于阴凉干燥处保存,避免阳光照射。",
+    "usage_text": "开封后请立即食用"
+  },
+  "evidence": [
+    {
+      "evidence_id": "sha256:e8421b479ddcb44b5c7f9b70b84eb658323f4902801f9148093fd8dbf0019f99",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "e8421b479ddcb44b5c7f9b70b84eb658323f4902801f9148093fd8dbf0019f99",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-18T15:47:43Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:e8421b479ddcb44b5c7f9b70b84eb658323f4902801f9148093fd8dbf0019f99"
+      ],
+      "patch": [],
+      "reason": "网图无条码散装规格参考录入（来源 ./todo-web/ 私有L0哈希存证）"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1701",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "7.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "19.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "4.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_trans": {
+        "qualifier": "<",
+        "value": "0.3",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "49.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "11.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "481",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "406.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.2",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "170(i)",
+      "202",
+      "234",
+      "281",
+      "330",
+      "420",
+      "422",
+      "450",
+      "471",
+      "473",
+      "475",
+      "477",
+      "491",
+      "500(ii)"
+    ],
+    "allergens": {
+      "contains": [
+        "chicken",
+        "eggs",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "eggs",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "chicken",
+        "eggs",
+        "gluten_cereals"
+      ],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_trans",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.3 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:e187f0fe17a2069551e80a25577d9befb1333a9204634f954b3b43c6ad3de615",
+  "label_fingerprint": "sha256:bac4a47beed77eec66574de50a6d612cabdebdeb05c12db565fffb1f1e3379a1"
+}
