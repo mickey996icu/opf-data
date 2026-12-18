@@ -1,0 +1,282 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06975307853816",
+  "edition_id": "01MA4X7MTEAMT1V5BGM1XY9TBB",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "30",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1559",
+          "unit": "kJ",
+          "nrv_pct": "19"
+        },
+        {
+          "nutrient": "protein",
+          "value": "2.7",
+          "unit": "g",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "89",
+          "unit": "g",
+          "nrv_pct": "30"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "12",
+          "unit": "mg",
+          "nrv_pct": "1"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "苹果"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "冻干苹果"
+      }
+    ],
+    "brand": "扎吉扎",
+    "declared_category": "水果干制品",
+    "net_content_label": "30克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "苹果"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "四川省乐山市",
+      "raw_text": "四川省乐山市"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "四川德顺源食品有限公司",
+        "address": "四川省乐山市马边彝族自治县民建镇光明社区三组1623号",
+        "license": "SC11751113300013"
+      }
+    ],
+    "product_standard": [
+      "Q/DSY 0002S"
+    ],
+    "lot_code_rule": "生产日期:见喷码",
+    "shelf_life": {
+      "value": "18",
+      "unit": "month",
+      "label": "18个月"
+    },
+    "storage_text": "避光,阴凉干燥处保存",
+    "usage_text": "开袋即食",
+    "claims_text": [
+      "温馨提示:冻干产品极易受潮,开袋后请尽快食用"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "b136d6b13dbf78ea661c43487f37f2206629eeb409c903b7a1df543f284bb292",
+      "media_ref": "opf-media://sha256/b136d6b13dbf78ea661c43487f37f2206629eeb409c903b7a1df543f284bb292",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:b136d6b13dbf78ea661c43487f37f2206629eeb409c903b7a1df543f284bb292",
+      "specimen_id": "sp-01ma4x7mte"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "aff5bd38d6f906027bd64d67de9d90ac0e714e07da1b63e218488c10bdda967e",
+      "media_ref": "opf-media://sha256/aff5bd38d6f906027bd64d67de9d90ac0e714e07da1b63e218488c10bdda967e",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:aff5bd38d6f906027bd64d67de9d90ac0e714e07da1b63e218488c10bdda967e",
+      "specimen_id": "sp-01ma4x7mte"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "e8c4cbb249dc3f0af8e6ccd5c356d2eaa05a0eb0e430c683d389d10e5c2c4ad5",
+      "media_ref": "opf-media://sha256/e8c4cbb249dc3f0af8e6ccd5c356d2eaa05a0eb0e430c683d389d10e5c2c4ad5",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:e8c4cbb249dc3f0af8e6ccd5c356d2eaa05a0eb0e430c683d389d10e5c2c4ad5",
+      "specimen_id": "sp-01ma4x7mte"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "c844a467eb88a296a6b41a9caafba9d858abb9f0a97a7ef84eee388116d3e9d4",
+      "media_ref": "opf-media://sha256/c844a467eb88a296a6b41a9caafba9d858abb9f0a97a7ef84eee388116d3e9d4",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "vintage_month": "2026-09",
+      "evidence_id": "sha256:c844a467eb88a296a6b41a9caafba9d858abb9f0a97a7ef84eee388116d3e9d4",
+      "specimen_id": "sp-01ma4x7mte"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-18T15:44:50Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:b136d6b13dbf78ea661c43487f37f2206629eeb409c903b7a1df543f284bb292",
+        "sha256:aff5bd38d6f906027bd64d67de9d90ac0e714e07da1b63e218488c10bdda967e",
+        "sha256:e8c4cbb249dc3f0af8e6ccd5c356d2eaa05a0eb0e430c683d389d10e5c2c4ad5",
+        "sha256:c844a467eb88a296a6b41a9caafba9d858abb9f0a97a7ef84eee388116d3e9d4"
+      ],
+      "patch": [],
+      "reason": "Batch 29 实拍裁图首发录入"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1559",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "2.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "89",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "12",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "372.6",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.03",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "30",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "467.7",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "0.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "0.15",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "26.7",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "3.6",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "111.8",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.009",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:b494aa7a0af4109fabb06fe680debe9c043606ce3f2da89dab4da1c43b1512cf",
+  "label_fingerprint": "sha256:afcbbacbcc8c6d5dd3347d230397e23d422f81205d6cede1634cbdad2dfb5530"
+}
