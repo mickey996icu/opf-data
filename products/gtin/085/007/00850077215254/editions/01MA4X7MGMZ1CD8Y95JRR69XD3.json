@@ -1,0 +1,550 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:00850077215254",
+  "edition_id": "01MA4X7MGMZ1CD8Y95JRR69XD3",
+  "rev": 1,
+  "track": "US/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "US/FDA-NLEA",
+    "net_content": [
+      {
+        "value": "100",
+        "unit": "g"
+      }
+    ],
+    "serving_size": {
+      "value": "28",
+      "unit": "g"
+    },
+    "nutrition_declared": {
+      "basis": {
+        "value": "28",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "100",
+          "unit": "kcal"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_trans",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "cholesterol",
+          "value": "0",
+          "unit": "mg",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_total",
+          "value": "26",
+          "unit": "g",
+          "nrv_pct": "9"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "21",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sugars_added",
+          "value": "8",
+          "unit": "g",
+          "nrv_pct": "16"
+        },
+        {
+          "nutrient": "dietary_fiber",
+          "value": "1",
+          "unit": "g",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "1",
+          "unit": "mg",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "25",
+          "unit": "mg",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "iron",
+          "value": "0",
+          "unit": "mg",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "potassium",
+          "value": "100",
+          "unit": "mg",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "vitamin_d",
+          "value": "0",
+          "unit": "ug",
+          "nrv_pct": "0"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "en",
+        "nodes": [
+          {
+            "name": "Dried Kiwi"
+          },
+          {
+            "name": "Cane Sugar"
+          },
+          {
+            "name": "Citric Acid",
+            "ins": "330",
+            "is_additive": true
+          },
+          {
+            "name": "Malic Acid",
+            "ins": "296",
+            "is_additive": true
+          },
+          {
+            "name": "Malt Sugar",
+            "allergens": [
+              "gluten_cereals"
+            ]
+          },
+          {
+            "name": "Salt"
+          },
+          {
+            "name": "Potassium Sorbate",
+            "ins": "202",
+            "is_additive": true
+          },
+          {
+            "name": "Sodium Metabisulphite",
+            "ins": "223",
+            "is_additive": true,
+            "allergens": [
+              "sulphites"
+            ]
+          },
+          {
+            "name": "Rice Flour"
+          },
+          {
+            "name": "MCT Oil",
+            "children": [
+              {
+                "name": "from Coconut"
+              }
+            ]
+          },
+          {
+            "name": "Natural Color"
+          },
+          {
+            "name": "Natural Watermelon Flavor"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "en",
+        "text": "SOUR WATERMELON KIWIS"
+      }
+    ],
+    "brand": "Final Boss",
+    "net_content_label": "3.52oz (100g)",
+    "serving_size_label": "1oz (28g)",
+    "ingredients_text": [
+      {
+        "lang": "en",
+        "text": "Dried Kiwi, Cane Sugar, Citric Acid, Malic Acid, Malt Sugar, Salt, Potassium Sorbate, Sodium Metabisulphite, Rice Flour, MCT Oil (from Coconut), Natural Color, Natural Watermelon Flavor"
+      }
+    ],
+    "origin": {
+      "country": "US",
+      "raw_text": "Made In U.S.A. With Imported Fruit"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "Final Boss Snacks Inc.",
+        "address": "Santa Monica, CA"
+      }
+    ],
+    "claims_text": [
+      "With Imported Fruit",
+      "Eating multiple pieces within a short time period may cause a temporary irritation to sensitive tongues and mouths"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "4f9ac8b2dd03a10736c8a945ea66e124a37d3c194e19096931d4f26a5ac97941",
+      "media_ref": "opf-media://sha256/4f9ac8b2dd03a10736c8a945ea66e124a37d3c194e19096931d4f26a5ac97941",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:4f9ac8b2dd03a10736c8a945ea66e124a37d3c194e19096931d4f26a5ac97941",
+      "specimen_id": "sp-01ma4x7mgm"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "ingredients_box",
+      "cropped_sha256": "fd6b52ee57ad0cabbbc7e6e76cdecac2f99039aff0b859f40aaada9ffd5661b0",
+      "media_ref": "opf-media://sha256/fd6b52ee57ad0cabbbc7e6e76cdecac2f99039aff0b859f40aaada9ffd5661b0",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:fd6b52ee57ad0cabbbc7e6e76cdecac2f99039aff0b859f40aaada9ffd5661b0",
+      "specimen_id": "sp-01ma4x7mgm"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "manufacturer_block",
+      "cropped_sha256": "5a80e50d1087065608ba44cb7d123b4692ee8a9bb6a927a3657b818ea008c4be",
+      "media_ref": "opf-media://sha256/5a80e50d1087065608ba44cb7d123b4692ee8a9bb6a927a3657b818ea008c4be",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:5a80e50d1087065608ba44cb7d123b4692ee8a9bb6a927a3657b818ea008c4be",
+      "specimen_id": "sp-01ma4x7mgm"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "8825e74d3115a3dc9fbfd9c6823aa5b001fb987f5a41450476c4255e27596b15",
+      "media_ref": "opf-media://sha256/8825e74d3115a3dc9fbfd9c6823aa5b001fb987f5a41450476c4255e27596b15",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:8825e74d3115a3dc9fbfd9c6823aa5b001fb987f5a41450476c4255e27596b15",
+      "specimen_id": "sp-01ma4x7mgm"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "017e2b4b7b692ee15fd001907ebf52da994dac38d8c822c3fbfecbd05e35fa53",
+      "media_ref": "opf-media://sha256/017e2b4b7b692ee15fd001907ebf52da994dac38d8c822c3fbfecbd05e35fa53",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:017e2b4b7b692ee15fd001907ebf52da994dac38d8c822c3fbfecbd05e35fa53",
+      "specimen_id": "sp-01ma4x7mgm"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-18T15:44:50Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:4f9ac8b2dd03a10736c8a945ea66e124a37d3c194e19096931d4f26a5ac97941",
+        "sha256:fd6b52ee57ad0cabbbc7e6e76cdecac2f99039aff0b859f40aaada9ffd5661b0",
+        "sha256:5a80e50d1087065608ba44cb7d123b4692ee8a9bb6a927a3657b818ea008c4be",
+        "sha256:8825e74d3115a3dc9fbfd9c6823aa5b001fb987f5a41450476c4255e27596b15",
+        "sha256:017e2b4b7b692ee15fd001907ebf52da994dac38d8c822c3fbfecbd05e35fa53"
+      ],
+      "patch": [],
+      "reason": "Batch 29 实拍裁图首发录入"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kcal": {
+        "value": "357.1",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "1.79",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "1.79",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "qualifier": "<",
+        "value": "1.79",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_trans": {
+        "qualifier": "<",
+        "value": "1.79",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "cholesterol": {
+        "qualifier": "<",
+        "value": "7.14",
+        "unit": "mg",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_total": {
+        "value": "92.9",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sugars_total": {
+        "value": "75",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sugars_added": {
+        "value": "28.6",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "dietary_fiber": {
+        "value": "3.6",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "sodium": {
+        "value": "3.6",
+        "unit": "mg",
+        "basis": "derived"
+      },
+      "calcium": {
+        "value": "89.3",
+        "unit": "mg",
+        "basis": "derived"
+      },
+      "iron": {
+        "value": "0",
+        "unit": "mg",
+        "basis": "derived"
+      },
+      "potassium": {
+        "value": "357.1",
+        "unit": "mg",
+        "basis": "derived"
+      },
+      "vitamin_d": {
+        "value": "0",
+        "unit": "ug",
+        "basis": "derived"
+      },
+      "energy_kj": {
+        "value": "1494.1",
+        "unit": "kJ",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.01",
+        "unit": "g",
+        "basis": "derived"
+      },
+      "carbs_available": {
+        "value": "89.3",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "202",
+      "223",
+      "296",
+      "330"
+    ],
+    "allergens": {
+      "contains": [
+        "gluten_cereals",
+        "sulphites"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "gluten_cereals",
+        "sulphites"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "28",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kcal": {
+          "value": "100",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "0.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "0.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "0.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_trans": {
+          "value": "0.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "cholesterol": {
+          "value": "2",
+          "unit": "mg",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_total": {
+          "value": "26",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "21",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_added": {
+          "value": "8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "dietary_fiber": {
+          "value": "1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "1",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "calcium": {
+          "value": "25",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "iron": {
+          "value": "0",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "potassium": {
+          "value": "100",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "vitamin_d": {
+          "value": "0",
+          "unit": "ug",
+          "basis": "derived"
+        },
+        "energy_kj": {
+          "value": "418.3",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.003",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "25",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "DERIVED_FROM_SERVING_BASIS",
+      "field": "nutrition_declared.basis",
+      "detail": "Normalized to 100g from declared basis 28g"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g per 28g under US/FDA-NLEA implies <0.5 g/serving (<1.79 g/100g)"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g per 28g under US/FDA-NLEA implies <0.5 g/serving (<1.79 g/100g)"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_saturated",
+      "detail": "Declared 0 g per 28g under US/FDA-NLEA implies <0.5 g/serving (<1.79 g/100g)"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_trans",
+      "detail": "Declared 0 g per 28g under US/FDA-NLEA implies <0.5 g/serving (<1.79 g/100g)"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "cholesterol",
+      "detail": "Declared 0 mg per 28g under US/FDA-NLEA implies <2 mg/serving (<7.14 mg/100g)"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    },
+    {
+      "code": "CARBS_TOTAL_INCLUDES_FIBER",
+      "field": "carbs_total",
+      "detail": "US/FDA-NLEA declares total carbohydrates including dietary fiber"
+    }
+  ],
+  "core_fingerprint": "sha256:89863a60cefe6326e39229180246a2150d467a4b7bf03c54a783b41e4478eaf7",
+  "label_fingerprint": "sha256:e758929380d934f1761fddcc1c4f5490577e1a7f6620d053129dbcae05d0f125"
+}

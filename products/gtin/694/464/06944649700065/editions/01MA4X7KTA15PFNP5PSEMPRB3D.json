@@ -1,0 +1,146 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06944649700065",
+  "edition_id": "01MA4X7KTA15PFNP5PSEMPRB3D",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "560",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "packaged_water",
+      "legal_basis": "GB 28050 饮用纯净水豁免强制标示营养成分表"
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "饮用纯净水"
+      }
+    ],
+    "brand": "景田",
+    "net_content_label": "560ml",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水"
+      }
+    ],
+    "origin": {
+      "country": "CN",
+      "region": "广东省惠州市",
+      "raw_text": "广东省惠州市"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "景田(深圳)食品饮料集团有限公司"
+      },
+      {
+        "role": "manufacturer",
+        "name": "惠州景田食品饮料有限公司",
+        "address": "博罗县石湾镇西埔工业区",
+        "license": "SC10644132200319"
+      }
+    ],
+    "product_standard": [
+      "GB 19298"
+    ],
+    "lot_code_rule": "生产日期:见瓶盖或瓶身",
+    "shelf_life": {
+      "value": "12",
+      "unit": "month",
+      "label": "12个月(检验合格)"
+    },
+    "storage_text": "常温或冷藏保存"
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "302d023ccf9721d1eeea4663ed0e15f51e68f9bb33740da1d35d969d4f662e42",
+      "media_ref": "opf-media://sha256/302d023ccf9721d1eeea4663ed0e15f51e68f9bb33740da1d35d969d4f662e42",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:302d023ccf9721d1eeea4663ed0e15f51e68f9bb33740da1d35d969d4f662e42",
+      "specimen_id": "sp-01ma4x7kta"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "30cce760333211b04cfa086bcacf49d099eb00ffd1af0325eea5a125a511a513",
+      "media_ref": "opf-media://sha256/30cce760333211b04cfa086bcacf49d099eb00ffd1af0325eea5a125a511a513",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:30cce760333211b04cfa086bcacf49d099eb00ffd1af0325eea5a125a511a513",
+      "specimen_id": "sp-01ma4x7kta"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "1e8ce7cad6efa643d5585bbdb2736872a998001f72a72d0e0f743a1b1fbb1635",
+      "media_ref": "opf-media://sha256/1e8ce7cad6efa643d5585bbdb2736872a998001f72a72d0e0f743a1b1fbb1635",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:1e8ce7cad6efa643d5585bbdb2736872a998001f72a72d0e0f743a1b1fbb1635",
+      "specimen_id": "sp-01ma4x7kta"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-18T15:44:49Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:302d023ccf9721d1eeea4663ed0e15f51e68f9bb33740da1d35d969d4f662e42",
+        "sha256:30cce760333211b04cfa086bcacf49d099eb00ffd1af0325eea5a125a511a513",
+        "sha256:1e8ce7cad6efa643d5585bbdb2736872a998001f72a72d0e0f743a1b1fbb1635"
+      ],
+      "patch": [],
+      "reason": "Batch 29 实拍裁图首发录入"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'packaged_water' (GB 28050 饮用纯净水豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:c4a46af286e1fe90c14a7011bee81f15bbd6f40d49158a37db5fc2a782992a96",
+  "label_fingerprint": "sha256:43c6a15df69a40c26d9f61b309260525373d6de3f0da354e89c779525e11ec0c"
+}

@@ -1,0 +1,373 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06907777788558",
+  "edition_id": "01MA4X7KJ001HS3ZA343EP45EK",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "950",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "362",
+          "unit": "kJ",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "protein",
+          "value": "5",
+          "unit": "g",
+          "nrv_pct": "8"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "4",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "3.2",
+          "unit": "g",
+          "nrv_pct": "16"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "7.6",
+          "unit": "g",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "7.2",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "55",
+          "unit": "mg",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "150",
+          "unit": "mg",
+          "nrv_pct": "19"
+        }
+      ]
+    },
+    "special_indicators": [
+      {
+        "name": "非脂乳固体",
+        "qualifier": ">=",
+        "value": "9.5",
+        "unit": "%"
+      }
+    ],
+    "allergens_declared": {
+      "contains": [
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "生牛乳",
+            "allergens": [
+              "milk"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "5.0牛奶"
+      }
+    ],
+    "brand": "沃集鲜",
+    "declared_category": "浓缩高温杀菌乳",
+    "net_content_label": "950mL",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "生牛乳"
+      }
+    ],
+    "allergens_raw_text": "本产品含有乳成分。",
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "沃尔玛(中国)投资有限公司"
+      },
+      {
+        "role": "commissioner",
+        "name": "沃尔玛(中国)投资有限公司",
+        "address": "深圳市福田区香蜜湖街道竹园社区农林路69号印力中心2层T3-02-01三号楼负1-12层、二号楼4、5、7层，一号楼9层"
+      },
+      {
+        "role": "manufacturer",
+        "name": "光明乳业股份有限公司",
+        "address": "上海市闵行区紫东路489号",
+        "plant_code": "Z",
+        "license": "SC10531011207377"
+      },
+      {
+        "role": "manufacturer",
+        "name": "金华市海华乳业有限公司",
+        "address": "浙江省金华市婺城区秋滨街道工业园区熟溪路99号",
+        "plant_code": "F",
+        "license": "SC10533070202334"
+      }
+    ],
+    "product_standard": [
+      "Q/ABAC 0043S",
+      "Q/JHH 0003S"
+    ],
+    "lot_code_rule": "生产日期末端英文字母代表此产品的受托方",
+    "shelf_life": {
+      "value": "15",
+      "unit": "day",
+      "label": "15天"
+    },
+    "storage_text": "2℃~6℃冷藏，并贮存于清洁处",
+    "usage_text": "开封即饮，开启后请冷藏保存并尽早饮完",
+    "claims_text": [
+      "100%生牛乳",
+      "5.0g/100mL 优质乳蛋白",
+      "150mg/100mL 原生高钙",
+      "如发现胀包、漏包、异味等现象，请勿饮用! 请勿带包装置于微波炉加热。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "66293cb9f898624e678eab9a3c9a5fafcfb62b64e12d9cc80fe3341716b56d69",
+      "media_ref": "opf-media://sha256/66293cb9f898624e678eab9a3c9a5fafcfb62b64e12d9cc80fe3341716b56d69",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:66293cb9f898624e678eab9a3c9a5fafcfb62b64e12d9cc80fe3341716b56d69",
+      "specimen_id": "sp-01ma4x7kj0"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "8bb2b5294970a68142b9680e7bb30552288cb8a8bb3ea397a33e522d67cf26ba",
+      "media_ref": "opf-media://sha256/8bb2b5294970a68142b9680e7bb30552288cb8a8bb3ea397a33e522d67cf26ba",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:8bb2b5294970a68142b9680e7bb30552288cb8a8bb3ea397a33e522d67cf26ba",
+      "specimen_id": "sp-01ma4x7kj0"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "b5b88834b250a7c31341390a38c5892a53439b606f08c858e0447952fcf7e68a",
+      "media_ref": "opf-media://sha256/b5b88834b250a7c31341390a38c5892a53439b606f08c858e0447952fcf7e68a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:b5b88834b250a7c31341390a38c5892a53439b606f08c858e0447952fcf7e68a",
+      "specimen_id": "sp-01ma4x7kj0"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "201ea9b22dc1b4875b0825f1bde463ccf2716e1d5efcf9172361c66ffec92a3a",
+      "media_ref": "opf-media://sha256/201ea9b22dc1b4875b0825f1bde463ccf2716e1d5efcf9172361c66ffec92a3a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:201ea9b22dc1b4875b0825f1bde463ccf2716e1d5efcf9172361c66ffec92a3a",
+      "specimen_id": "sp-01ma4x7kj0"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "e48a227d2d8f71d880c959801d9c995c457f2d598538264b08fb6a9cc7aa6c91",
+      "media_ref": "opf-media://sha256/e48a227d2d8f71d880c959801d9c995c457f2d598538264b08fb6a9cc7aa6c91",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18",
+      "evidence_id": "sha256:e48a227d2d8f71d880c959801d9c995c457f2d598538264b08fb6a9cc7aa6c91",
+      "specimen_id": "sp-01ma4x7kj0"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-18T15:44:49Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:66293cb9f898624e678eab9a3c9a5fafcfb62b64e12d9cc80fe3341716b56d69",
+        "sha256:8bb2b5294970a68142b9680e7bb30552288cb8a8bb3ea397a33e522d67cf26ba",
+        "sha256:b5b88834b250a7c31341390a38c5892a53439b606f08c858e0447952fcf7e68a",
+        "sha256:201ea9b22dc1b4875b0825f1bde463ccf2716e1d5efcf9172361c66ffec92a3a",
+        "sha256:e48a227d2d8f71d880c959801d9c995c457f2d598538264b08fb6a9cc7aa6c91"
+      ],
+      "patch": [],
+      "reason": "Batch 29 实拍裁图首发录入"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "value": "362",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "3.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "7.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "7.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "55",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "150",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "86.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.14",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "declared_contains": [
+        "milk"
+      ],
+      "inferred_from_ingredients": [
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "950",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "3439",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "47.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "38",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "30.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "72.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "68.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "522.5",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "calcium": {
+          "value": "1425",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "821.8",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "1.33",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:fe77957c77801973713a55b6d9de32439f0a79b4e3e1f31392a557f74e51166e",
+  "label_fingerprint": "sha256:4dd7b22346e9f96f84b5153f174c49be3d9378dee663b4f629b12a9321c95db8"
+}
