@@ -1,0 +1,358 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06920907834017",
+  "edition_id": "01MA511FXSFKD6C0P1FAM43VX9",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "1801",
+          "unit": "kJ",
+          "nrv_pct": "21"
+        },
+        {
+          "nutrient": "protein",
+          "value": "4.3",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "16.5",
+          "unit": "g",
+          "nrv_pct": "28"
+        },
+        {
+          "nutrient": "fat_trans",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "65.7",
+          "unit": "g",
+          "nrv_pct": "22"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "255",
+          "unit": "mg",
+          "nrv_pct": "13"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "eggs",
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "may_contain": [
+        "peanuts",
+        "tree_nuts"
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "小麦粉",
+            "allergens": [
+              "gluten_cereals"
+            ]
+          },
+          {
+            "name": "葡萄糖浆"
+          },
+          {
+            "name": "起酥油"
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "可可粉"
+          },
+          {
+            "name": "乳粉",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "食用葡萄糖"
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "鸡蛋",
+            "allergens": [
+              "eggs"
+            ]
+          },
+          {
+            "name": "蛋白粉",
+            "allergens": [
+              "eggs"
+            ]
+          },
+          {
+            "name": "可可液块"
+          },
+          {
+            "name": "乳糖",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "食品添加剂",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "磷酸二氢钙",
+                "ins": "341",
+                "is_additive": true
+              },
+              {
+                "name": "碳酸氢钠",
+                "ins": "500(ii)",
+                "is_additive": true
+              },
+              {
+                "name": "碳酸氢铵",
+                "ins": "503(ii)",
+                "is_additive": true
+              },
+              {
+                "name": "黄原胶",
+                "ins": "415",
+                "is_additive": true
+              },
+              {
+                "name": "明胶",
+                "is_additive": true
+              },
+              {
+                "name": "酪蛋白酸钠",
+                "is_additive": true,
+                "allergens": [
+                  "milk"
+                ]
+              },
+              {
+                "name": "阿拉伯胶",
+                "ins": "414",
+                "is_additive": true
+              },
+              {
+                "name": "磷脂",
+                "ins": "322",
+                "is_additive": true
+              },
+              {
+                "name": "食用香精香料",
+                "is_additive": true
+              },
+              {
+                "name": "甘油",
+                "ins": "422",
+                "is_additive": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "好丽友·派 涂饰蛋类芯饼 巧克力味"
+      }
+    ],
+    "brand": "好丽友",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "白砂糖，小麦粉，葡萄糖浆，起酥油，水，可可粉，乳粉，食用葡萄糖，食用盐，鸡蛋，蛋白粉，可可液块，乳糖，食品添加剂（磷酸二氢钙，碳酸氢钠，碳酸氢铵，黄原胶，明胶，酪蛋白酸钠，阿拉伯胶，磷脂，食用香精香料，甘油）"
+      }
+    ],
+    "allergens_raw_text": "本产品含有蛋类及其制品、乳及乳制品、大豆制品和含麸质的谷物及其制品。可能含有花生制品、坚果制品。",
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "好丽友食品有限公司",
+        "address": "河北省廊坊经济技术开发区全兴路11号"
+      },
+      {
+        "role": "manufacturer",
+        "name": "好丽友食品有限公司",
+        "address": "河北省廊坊经济技术开发区全兴路11号",
+        "plant_code": "A",
+        "license": "SC12413100400013"
+      },
+      {
+        "role": "manufacturer",
+        "name": "好丽友食品(上海)有限公司",
+        "address": "上海市青浦工业园区外青松公路5151号",
+        "plant_code": "B",
+        "license": "SC12431011800272"
+      },
+      {
+        "role": "manufacturer",
+        "name": "好丽友食品(广州)有限公司",
+        "address": "广州市花都区花东镇金谷南路15号",
+        "plant_code": "C",
+        "license": "SC11244011400080"
+      }
+    ],
+    "product_standard": [
+      "QB/T 8012"
+    ],
+    "lot_code_rule": "为区分生产厂商，在打印日期的同时打印A、B、C字样",
+    "shelf_life": {
+      "value": "6",
+      "unit": "month",
+      "label": "6个月"
+    },
+    "storage_text": "阴凉干燥处，避免阳光直射",
+    "usage_text": "开封即食"
+  },
+  "evidence": [
+    {
+      "evidence_id": "sha256:81f14117575bb52a23ae5bc5730e9ce184fce05fae1d6b55f4de2390f91d631d",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "81f14117575bb52a23ae5bc5730e9ce184fce05fae1d6b55f4de2390f91d631d",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-18"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-18T16:51:23Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:81f14117575bb52a23ae5bc5730e9ce184fce05fae1d6b55f4de2390f91d631d"
+      ],
+      "patch": [],
+      "reason": "网图背标参数录入（来源 ./todo-web/ 私有L0哈希存证）"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "1801",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "4.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "16.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_trans": {
+        "qualifier": "<",
+        "value": "0.3",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "65.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "255",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "430.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.64",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "322",
+      "341",
+      "414",
+      "415",
+      "422",
+      "500(ii)",
+      "503(ii)"
+    ],
+    "allergens": {
+      "contains": [
+        "eggs",
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "eggs",
+        "gluten_cereals",
+        "milk",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "eggs",
+        "gluten_cereals",
+        "milk"
+      ],
+      "may_contain": [
+        "peanuts",
+        "tree_nuts"
+      ]
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_trans",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.3 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:453e6cf8a0f005ede5ef856ab1de7bfd2a36033c0ce438ce2e938bc241c6f03e",
+  "label_fingerprint": "sha256:2699db9e0ca530f5fad8ba81e05cb8e5ad52995696e0f7f9f7e056c50969f05e"
+}
