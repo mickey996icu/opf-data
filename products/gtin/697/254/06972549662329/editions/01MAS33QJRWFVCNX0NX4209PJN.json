@@ -1,0 +1,384 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06972549662329",
+  "edition_id": "01MAS33QJRWFVCNX0NX4209PJN",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "500",
+        "unit": "ml"
+      }
+    ],
+    "special_indicators": [
+      {
+        "name": "乌龙茶叶添加量",
+        "qualifier": ">=",
+        "value": "3",
+        "unit": "g/L"
+      },
+      {
+        "name": "重瓣红玫瑰浓缩液添加量",
+        "qualifier": ">=",
+        "value": "1",
+        "unit": "g/L"
+      },
+      {
+        "name": "茶多酚",
+        "qualifier": ">=",
+        "value": "150",
+        "unit": "mg/kg"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "0",
+          "unit": "kJ",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "12",
+          "unit": "mg",
+          "nrv_pct": "1"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "乌龙茶叶"
+          },
+          {
+            "name": "重瓣红玫瑰浓缩液"
+          },
+          {
+            "name": "食品添加剂",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "维生素C",
+                "ins": "300",
+                "is_additive": true
+              },
+              {
+                "name": "碳酸氢钠",
+                "ins": "500(ii)",
+                "is_additive": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "三得利",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "玫瑰乌龙 复合茶饮料(无糖)"
+      }
+    ],
+    "net_content_label": "500毫升",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、乌龙茶叶、重瓣红玫瑰浓缩液、食品添加剂(维生素C、碳酸氢钠)"
+      }
+    ],
+    "product_standard": [
+      "GB/T 21733"
+    ],
+    "packaging_code": "S-DZQ-001",
+    "lot_code_rule": "具体生产单位详见保质日期后字母代码；生产日期(第一行)/保质日期(第二行):标于瓶盖",
+    "storage_text": "请保存于室温干燥处，避免阳光直晒及高温。瓶中沉淀物为茶成分，并无品质问题，饮用时请先摇匀。请不要加热或冷冻。开瓶后请及时饮用，或于0-6℃冷藏并在12小时内饮用完毕。",
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "三得利(中国)投资有限公司",
+        "address": "上海市静安区恒丰路329号2302单元"
+      },
+      {
+        "role": "manufacturer",
+        "name": "东洋饮料(常熟)有限公司",
+        "address": "江苏省苏州市常熟市高新技术产业开发区银丰路88号",
+        "plant_code": "D",
+        "license": "SC10632058100011"
+      },
+      {
+        "role": "manufacturer",
+        "name": "上海紫泉饮料工业有限公司",
+        "address": "上海市闵行区颛兴路1188号",
+        "plant_code": "ZQ",
+        "license": "SC10631011200841"
+      }
+    ],
+    "claims_text": [
+      "1g重瓣红玫瑰浓缩液由4-6g重瓣红玫瑰加工浓缩而成。"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "18b79096974071440e5c32c8ddd824f918c7bf0463a60863876bb6bd7eaf672a",
+      "media_ref": "opf-media://sha256/18b79096974071440e5c32c8ddd824f918c7bf0463a60863876bb6bd7eaf672a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26",
+      "evidence_id": "sha256:18b79096974071440e5c32c8ddd824f918c7bf0463a60863876bb6bd7eaf672a",
+      "specimen_id": "sp-01mas33qjr"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "bc22cf7c1f2bb7477dec241449f4f01887002ea94887fa4fa2c35bb59933b00f",
+      "media_ref": "opf-media://sha256/bc22cf7c1f2bb7477dec241449f4f01887002ea94887fa4fa2c35bb59933b00f",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26",
+      "evidence_id": "sha256:bc22cf7c1f2bb7477dec241449f4f01887002ea94887fa4fa2c35bb59933b00f",
+      "specimen_id": "sp-01mas33qjr"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "86827337758998180ac96752fb8f44e64e68288affcab223de5e33675003f38b",
+      "media_ref": "opf-media://sha256/86827337758998180ac96752fb8f44e64e68288affcab223de5e33675003f38b",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26",
+      "evidence_id": "sha256:86827337758998180ac96752fb8f44e64e68288affcab223de5e33675003f38b",
+      "specimen_id": "sp-01mas33qjr"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-26T11:52:22Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:18b79096974071440e5c32c8ddd824f918c7bf0463a60863876bb6bd7eaf672a",
+        "sha256:bc22cf7c1f2bb7477dec241449f4f01887002ea94887fa4fa2c35bb59933b00f",
+        "sha256:86827337758998180ac96752fb8f44e64e68288affcab223de5e33675003f38b"
+      ],
+      "patch": [],
+      "reason": "Batch 32 实拍裁图首发录入"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "qualifier": "<",
+        "value": "17",
+        "unit": "kJ",
+        "basis": "regulatory_upper_bound"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "qualifier": "<",
+        "value": "0.1",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "12",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "4.06",
+        "unit": "kcal",
+        "basis": "regulatory_upper_bound",
+        "qualifier": "<"
+      },
+      "salt_equivalent": {
+        "value": "0.03",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "300",
+      "500(ii)"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "500",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "85",
+          "unit": "kJ",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "protein": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "0.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sugars_total": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "60",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "20.3",
+          "unit": "kcal",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "salt_equivalent": {
+          "value": "0.15",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "energy_kj",
+      "detail": "Declared 0 kJ under CN/GB28050-2025 zero-threshold rule implies <17 kJ/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_saturated",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.1 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "carbs_available",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:35076b470aa083bae97e47fa2af9720b4eb08c4ec4e8780876419ad21f9828f8",
+  "label_fingerprint": "sha256:9d7bac4040c1750a773ef3590550616bf2c0d085c1f1c0112261c712e93d80cc"
+}
