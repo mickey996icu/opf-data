@@ -1,0 +1,299 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06978803810314",
+  "edition_id": "01MASPYN75W6H5TS3Y4G26BSN5",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [],
+    "special_indicators": [
+      {
+        "name": "鸡蛋添加量",
+        "qualifier": ">=",
+        "value": "76",
+        "unit": "%"
+      },
+      {
+        "name": "牛肉丸添加量",
+        "qualifier": ">=",
+        "value": "21",
+        "unit": "%"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "553",
+          "unit": "kJ",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "protein",
+          "value": "15.3",
+          "unit": "g",
+          "nrv_pct": "26"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "7.5",
+          "unit": "g",
+          "nrv_pct": "12"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "2.8",
+          "unit": "g",
+          "nrv_pct": "14"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "0.9",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "564",
+          "unit": "mg",
+          "nrv_pct": "28"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "eggs",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "鸡蛋",
+            "qualifier": "添加量≥76%",
+            "allergens": [
+              "eggs"
+            ]
+          },
+          {
+            "name": "牛肉丸",
+            "qualifier": "添加量≥21%",
+            "allergens": [
+              "beef"
+            ]
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "赤藓糖醇",
+            "ins": "968",
+            "is_additive": true
+          },
+          {
+            "name": "酿造酱油",
+            "allergens": [
+              "soybeans"
+            ],
+            "children": [
+              {
+                "name": "焦糖色",
+                "functional_class": "含",
+                "ins": "150a",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "味精",
+            "ins": "621",
+            "is_additive": true
+          },
+          {
+            "name": "辣椒"
+          },
+          {
+            "name": "香辛料"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "炭食光",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "蛋夹牛肉丸(香辣味)"
+      }
+    ],
+    "declared_category": "夹心热凝固蛋制品",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "鸡蛋(添加量≥76%)、牛肉丸(添加量≥21%)、食用盐、赤藓糖醇、酿造酱油(含焦糖色)、味精、辣椒、香辛料"
+      }
+    ],
+    "allergens_raw_text": "本产品配料含鸡蛋、大豆制品、麸质谷物及其制品，请谨慎食用",
+    "product_standard": [
+      "Q/HXS 0002S"
+    ],
+    "shelf_life": {
+      "value": "9",
+      "unit": "month",
+      "label": "9个月"
+    },
+    "storage_text": "避光常温保存",
+    "usage_text": "开袋即食",
+    "origin": {
+      "country": "CN",
+      "region": "河南省驻马店市",
+      "raw_text": "河南省驻马店市"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "河南小卡食品有限公司",
+        "address": "新蔡县月亮湾街道月亮湾大道与兴业路交叉口西北角001号",
+        "license": "SC11941172910894"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "sha256:db751069b006a21dc513812871df955c5a2bb6afddbc91b682f9c6ca72de5088",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "db751069b006a21dc513812871df955c5a2bb6afddbc91b682f9c6ca72de5088",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26"
+    },
+    {
+      "evidence_id": "sha256:19b5a6b94f80f41a982c35a2265f628621f295895550124a57c910fa7fe38e3e",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "19b5a6b94f80f41a982c35a2265f628621f295895550124a57c910fa7fe38e3e",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-26T17:39:07Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:db751069b006a21dc513812871df955c5a2bb6afddbc91b682f9c6ca72de5088",
+        "sha256:19b5a6b94f80f41a982c35a2265f628621f295895550124a57c910fa7fe38e3e"
+      ],
+      "patch": [],
+      "reason": "Batch 33-web 网图参考录入（私有L0哈希存证）"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "553",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "15.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "7.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "2.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "0.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "564",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "132.2",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.41",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "150a",
+      "621",
+      "968"
+    ],
+    "allergens": {
+      "contains": [
+        "beef",
+        "eggs",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "eggs",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "beef",
+        "eggs",
+        "soybeans"
+      ],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:435d209c54246d0f759f7891de8f1030a910ef450d804094402951258e41bf31",
+  "label_fingerprint": "sha256:73222146dc3841ce10ce0620b259bae872e4b0477fb317b9bb674351e20dc745"
+}

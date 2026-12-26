@@ -1,0 +1,341 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06979544832290",
+  "edition_id": "01MASPYK5GKCAJXC7T90W9ACZC",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "90",
+        "unit": "g"
+      }
+    ],
+    "special_indicators": [
+      {
+        "name": "鸡腿肉",
+        "qualifier": ">=",
+        "value": "45",
+        "unit": "%"
+      },
+      {
+        "name": "鹌鹑蛋",
+        "qualifier": ">=",
+        "value": "20",
+        "unit": "%"
+      },
+      {
+        "name": "燕麦",
+        "qualifier": ">=",
+        "value": "10",
+        "unit": "%"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "610",
+          "unit": "kJ",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "protein",
+          "value": "13.2",
+          "unit": "g",
+          "nrv_pct": "22"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "2.7",
+          "unit": "g",
+          "nrv_pct": "5"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0.7",
+          "unit": "g",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "16.8",
+          "unit": "g",
+          "nrv_pct": "6"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "3.2",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "70",
+          "unit": "mg",
+          "nrv_pct": "4"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "eggs",
+        "gluten_cereals"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "鸡腿肉",
+            "qualifier": "≥45%",
+            "allergens": [
+              "chicken"
+            ]
+          },
+          {
+            "name": "鹌鹑蛋",
+            "qualifier": "≥20%",
+            "allergens": [
+              "eggs"
+            ]
+          },
+          {
+            "name": "燕麦",
+            "qualifier": "≥10%",
+            "allergens": [
+              "gluten_cereals"
+            ]
+          },
+          {
+            "name": "胡萝卜"
+          },
+          {
+            "name": "玉米粒"
+          },
+          {
+            "name": "复合调味料",
+            "children": [
+              {
+                "name": "五香口味"
+              }
+            ]
+          },
+          {
+            "name": "饮用水"
+          },
+          {
+            "name": "糯米"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "兵王的炊事班",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "燕麦肉包蛋"
+      }
+    ],
+    "declared_category": "热加工糕点",
+    "net_content_label": "90克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "鸡腿肉(≥45%)、鹌鹑蛋(≥20%)、燕麦(≥10%)、胡萝卜、玉米粒、复合调味料(五香口味)、饮用水、糯米"
+      }
+    ],
+    "allergens_raw_text": "本品含有麸质的谷物及其制品、蛋类及其制品",
+    "product_standard": [
+      "GB 7099"
+    ],
+    "shelf_life": {
+      "value": "2",
+      "unit": "month",
+      "label": "2个月"
+    },
+    "storage_text": "阴凉干燥通风处常温保存",
+    "usage_text": "开袋即食，蒸锅加热后口感更佳",
+    "origin": {
+      "country": "CN",
+      "region": "山东省聊城市",
+      "raw_text": "山东省聊城市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "山东健本经贸有限公司",
+        "address": "山东省潍坊市奎文区潍州路街道宏伟小区17号楼沿街商铺3号"
+      },
+      {
+        "role": "manufacturer",
+        "name": "唯德(山东)食品有限公司",
+        "address": "山东省聊城市高新区九州街道黄山路高端智能装备信息产业园一期6号楼6室",
+        "license": "SC12437150101293"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "sha256:ce6fb498acd2dc47b895db68b82055f589de01d6da096c63c886f815722bdf5a",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "ce6fb498acd2dc47b895db68b82055f589de01d6da096c63c886f815722bdf5a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-26T17:39:05Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:ce6fb498acd2dc47b895db68b82055f589de01d6da096c63c886f815722bdf5a"
+      ],
+      "patch": [],
+      "reason": "Batch 33-web 网图参考录入（私有L0哈希存证）"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "610",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "13.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "2.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_saturated": {
+        "value": "0.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "16.8",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "3.2",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "70",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "145.8",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.18",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "chicken",
+        "eggs",
+        "gluten_cereals"
+      ],
+      "declared_contains": [
+        "eggs",
+        "gluten_cereals"
+      ],
+      "inferred_from_ingredients": [
+        "chicken",
+        "eggs",
+        "gluten_cereals"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "90",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "549",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "11.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "2.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_saturated": {
+          "value": "0.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "15.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "2.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "63",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "131.2",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.16",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:066f3ac26ca86c67fbf33e3eec774c6d7a23dc2cbcf7d962080d0db571289a9c",
+  "label_fingerprint": "sha256:7fdc502feb8d13628a919333ef7f43a1a299877bf64c75e05e4db851bc14a528"
+}

@@ -1,0 +1,294 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06972377240904",
+  "edition_id": "01MASPYK06GPMQ7V2RJ17KTMXG",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "130",
+        "unit": "g"
+      }
+    ],
+    "special_indicators": [
+      {
+        "name": "鸡胸肉添加量",
+        "qualifier": ">=",
+        "value": "85",
+        "unit": "%"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "462",
+          "unit": "kJ",
+          "nrv_pct": "6"
+        },
+        {
+          "nutrient": "protein",
+          "value": "16.4",
+          "unit": "g",
+          "nrv_pct": "27"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "2.6",
+          "unit": "g",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "5.1",
+          "unit": "g",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "522",
+          "unit": "mg",
+          "nrv_pct": "26"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "鸡胸肉",
+            "qualifier": "添加量≥85%",
+            "allergens": [
+              "chicken"
+            ]
+          },
+          {
+            "name": "鸡脆骨"
+          },
+          {
+            "name": "乙酰化二淀粉磷酸酯",
+            "ins": "1414",
+            "is_additive": true
+          },
+          {
+            "name": "饮用水"
+          },
+          {
+            "name": "木糖醇",
+            "ins": "967",
+            "is_additive": true
+          },
+          {
+            "name": "胶原蛋白粉"
+          },
+          {
+            "name": "焦磷酸钠",
+            "ins": "450",
+            "is_additive": true
+          },
+          {
+            "name": "D-异抗坏血酸钠",
+            "ins": "316",
+            "is_additive": true
+          },
+          {
+            "name": "乳酸链球菌素",
+            "ins": "234",
+            "is_additive": true
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "味精",
+            "ins": "621",
+            "is_additive": true
+          },
+          {
+            "name": "食用香精香料"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "嗨食兽",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "低脂轻咔肠(原味脆骨)"
+      }
+    ],
+    "declared_category": "肉灌肠类",
+    "net_content_label": "130g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "鸡胸肉(添加量≥85%)、鸡脆骨、乙酰化二淀粉磷酸酯、饮用水、木糖醇、胶原蛋白粉、焦磷酸钠、D-异抗坏血酸钠、乳酸链球菌素、食用盐、味精、食用香精香料"
+      }
+    ],
+    "product_standard": [
+      "GB2726"
+    ],
+    "shelf_life": {
+      "value": "60",
+      "unit": "day",
+      "label": "60天"
+    },
+    "storage_text": "收到货后建议冷藏保存或放置阴凉干燥处。",
+    "usage_text": "开袋即食，加热后食用风味更佳",
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "山东非尝厨艺食品有限公司",
+        "address": "山东省临沂市平邑县铜石镇北327国道路东",
+        "license": "SC11637132601665"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "sha256:6696681ed526478546f7a2a88c0553227cdc73441a25a5914a61d95693793df3",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "6696681ed526478546f7a2a88c0553227cdc73441a25a5914a61d95693793df3",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-26T17:39:05Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:6696681ed526478546f7a2a88c0553227cdc73441a25a5914a61d95693793df3"
+      ],
+      "patch": [],
+      "reason": "Batch 33-web 网图参考录入（私有L0哈希存证）"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "462",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "16.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "2.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "5.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "522",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "110.4",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.31",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "1414",
+      "234",
+      "316",
+      "450",
+      "621",
+      "967"
+    ],
+    "allergens": {
+      "contains": [
+        "chicken"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "chicken"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "130",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "600.6",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "21.3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "3.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "6.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "678.6",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "143.5",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "1.7",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:32e137307e19cae69d76be22795407611b62864228a22f19f3628a2a6d1e018f",
+  "label_fingerprint": "sha256:b42663b4ccdbc8d1b16564b8db3165663f700d647eab24b0821df74ffa001940"
+}

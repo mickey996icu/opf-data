@@ -1,0 +1,318 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06973870139351",
+  "edition_id": "01MASPYKR305DSNFCS0HSZNP26",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [],
+    "special_indicators": [
+      {
+        "name": "速溶红茶添加量",
+        "qualifier": ">",
+        "value": "0.8",
+        "unit": "g/L"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "27",
+          "unit": "kJ",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "dietary_fiber",
+          "value": "3.4",
+          "unit": "g",
+          "nrv_pct": "14"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "23",
+          "unit": "mg",
+          "nrv_pct": "1"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "聚葡萄糖",
+            "ins": "1200",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "膳食纤维"
+              }
+            ]
+          },
+          {
+            "name": "速溶红茶"
+          },
+          {
+            "name": "柠檬浓缩汁"
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "红茶浓缩液"
+          },
+          {
+            "name": "赤藓糖醇",
+            "ins": "968",
+            "is_additive": true
+          },
+          {
+            "name": "柠檬酸",
+            "ins": "330",
+            "is_additive": true
+          },
+          {
+            "name": "柠檬酸钠",
+            "ins": "331(iii)",
+            "is_additive": true
+          },
+          {
+            "name": "乳酸钾"
+          },
+          {
+            "name": "DL-苹果酸",
+            "ins": "296",
+            "is_additive": true
+          },
+          {
+            "name": "蔗糖素",
+            "ins": "955",
+            "is_additive": true
+          },
+          {
+            "name": "维生素C",
+            "ins": "300",
+            "is_additive": true
+          },
+          {
+            "name": "安赛蜜",
+            "ins": "950",
+            "is_additive": true
+          },
+          {
+            "name": "食用香精"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "康师傅",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "冰红茶(柠檬口味茶饮料)"
+      }
+    ],
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、聚葡萄糖(膳食纤维)、速溶红茶、柠檬浓缩汁、食用盐、红茶浓缩液、赤藓糖醇、柠檬酸、柠檬酸钠、乳酸钾、DL-苹果酸、蔗糖素、维生素C、安赛蜜、食用香精"
+      }
+    ],
+    "product_standard": [
+      "GB/T 21733"
+    ],
+    "lot_code_rule": "生产商具体见日期打印后首两位英文字母生产商代码；生产日期:打印于瓶身或瓶盖",
+    "shelf_life": {
+      "value": "10",
+      "unit": "month",
+      "label": "10个月"
+    },
+    "storage_text": "保存于阴凉干燥处，避免阳光曝晒",
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "天津顶津食品有限公司",
+        "address": "天津经济技术开发区第五大街20号",
+        "plant_code": "TD",
+        "license": "SC10612011600563"
+      },
+      {
+        "role": "manufacturer",
+        "name": "杭州顶津食品有限公司",
+        "address": "浙江省杭州市钱塘区银海街535号",
+        "plant_code": "HD",
+        "license": "SC10633019904797"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "sha256:5faf37bec8b072232ade60501b196b1eb162c88b61e987a95a648fdd3bf01e67",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "5faf37bec8b072232ade60501b196b1eb162c88b61e987a95a648fdd3bf01e67",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26"
+    },
+    {
+      "evidence_id": "sha256:3af43a43c1ab3ab0224a650054e408bedf08b5c53f92997c34488ab422ae0602",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "3af43a43c1ab3ab0224a650054e408bedf08b5c53f92997c34488ab422ae0602",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-26T17:39:06Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:5faf37bec8b072232ade60501b196b1eb162c88b61e987a95a648fdd3bf01e67",
+        "sha256:3af43a43c1ab3ab0224a650054e408bedf08b5c53f92997c34488ab422ae0602"
+      ],
+      "patch": [],
+      "reason": "Batch 33-web 网图参考录入（私有L0哈希存证）"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "value": "27",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "dietary_fiber": {
+        "value": "3.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "23",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "6.5",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.06",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "1200",
+      "296",
+      "300",
+      "330",
+      "331(iii)",
+      "950",
+      "955",
+      "968"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "carbs_available",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:9d72cf0d1e085363746c05abb5bc916a99a699601364794d164535283952336b",
+  "label_fingerprint": "sha256:45e5a7c945aedbf384c59a4e8975ae4ad704cb9d7b87b0b6fb465f4655862558"
+}

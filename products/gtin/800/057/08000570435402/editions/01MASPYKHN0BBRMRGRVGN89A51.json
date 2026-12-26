@@ -1,0 +1,144 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:08000570435402",
+  "edition_id": "01MASPYKHN0BBRMRGRVGN89A51",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "750",
+        "unit": "ml"
+      }
+    ],
+    "special_indicators": [
+      {
+        "name": "酒精度",
+        "value": "7.5",
+        "unit": "%vol"
+      }
+    ],
+    "nutrition_declared": null,
+    "nutrition_exemption": {
+      "category": "alcoholic_beverage",
+      "legal_basis": "GB 28050 乙醇含量≥0.5%的饮料酒类豁免强制标示营养成分表"
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "葡萄汁"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "二氧化硫",
+            "allergens": [
+              "sulphites"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "MARTINI",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "马天尼阿斯蒂起泡葡萄酒"
+      }
+    ],
+    "declared_category": "甜高泡葡萄酒",
+    "net_content_label": "750毫升",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "葡萄汁、白砂糖、二氧化硫"
+      }
+    ],
+    "shelf_life": {
+      "value": "5",
+      "unit": "year",
+      "label": "五年"
+    },
+    "storage_text": "储藏于干燥、凉爽的环境、避免阳光直射。",
+    "origin": {
+      "country": "IT",
+      "raw_text": "意大利"
+    },
+    "parties": [
+      {
+        "role": "manufacturer",
+        "name": "MARTINI & ROSSI S.p.A. (在华注册编号: CITA23012112070042)",
+        "address": "P.ZZA LUIGI ROSSI 2 - 10023 PESSIONE - TORINO - ITALY"
+      },
+      {
+        "role": "distributor",
+        "name": "百加得洋酒贸易有限公司",
+        "address": "上海市静安区愚园路246弄10号2层209室"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "sha256:7f2d563ed0cbb354ce3406936595ba1e14fcae8b4e6cb416af0b89dbe643e288",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "7f2d563ed0cbb354ce3406936595ba1e14fcae8b4e6cb416af0b89dbe643e288",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26"
+    },
+    {
+      "evidence_id": "sha256:13d6cb8979edd896126a14867f8bdb333966e86a46af5fc021f7d7fff8e351df",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "13d6cb8979edd896126a14867f8bdb333966e86a46af5fc021f7d7fff8e351df",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-26T17:39:05Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:7f2d563ed0cbb354ce3406936595ba1e14fcae8b4e6cb416af0b89dbe643e288",
+        "sha256:13d6cb8979edd896126a14867f8bdb333966e86a46af5fc021f7d7fff8e351df"
+      ],
+      "patch": [],
+      "reason": "Batch 33-web 网图参考录入（私有L0哈希存证）"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {},
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "sulphites"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "sulphites"
+      ],
+      "may_contain": []
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "NUTRITION_LABEL_EXEMPT",
+      "field": "nutrition_declared",
+      "detail": "Nutrition panel legally exempt under category 'alcoholic_beverage' (GB 28050 乙醇含量≥0.5%的饮料酒类豁免强制标示营养成分表); normalized.nutrients is intentionally empty."
+    }
+  ],
+  "core_fingerprint": "sha256:9642acf996f8ef98fc0d728a52141defcc099773eaba9fc1ac1f09ff8d36e3b0",
+  "label_fingerprint": "sha256:3062aa5ac1d61860a144d1e9ec3ac1d678ccbe77292cf8d7827df4d56cda5f35"
+}

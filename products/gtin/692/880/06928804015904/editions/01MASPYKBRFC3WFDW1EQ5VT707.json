@@ -1,0 +1,307 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06928804015904",
+  "edition_id": "01MASPYKBRFC3WFDW1EQ5VT707",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "200",
+        "unit": "ml"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "180",
+          "unit": "kJ",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "10.6",
+          "unit": "g",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "10.6",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "12",
+          "unit": "mg",
+          "nrv_pct": "1"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "果葡萄糖浆"
+          },
+          {
+            "name": "白砂糖"
+          },
+          {
+            "name": "食品添加剂",
+            "is_additive": true,
+            "children": [
+              {
+                "name": "二氧化碳",
+                "ins": "290",
+                "is_additive": true
+              },
+              {
+                "name": "焦糖色",
+                "ins": "150a",
+                "is_additive": true
+              },
+              {
+                "name": "磷酸",
+                "ins": "338",
+                "is_additive": true
+              },
+              {
+                "name": "咖啡因",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "食用香精"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "可口可乐",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "可口可乐 汽水"
+      }
+    ],
+    "declared_category": "可乐型碳酸饮料",
+    "net_content_label": "200毫升",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、果葡萄糖浆、白砂糖、食品添加剂(二氧化碳、焦糖色、磷酸、咖啡因)、食用香精"
+      }
+    ],
+    "product_standard": [
+      "GB/T 10792"
+    ],
+    "shelf_life": {
+      "value": "12",
+      "unit": "month",
+      "label": "12个月"
+    },
+    "storage_text": "禁止加热或0℃以下冷冻，避免阳光直晒及高温。",
+    "origin": {
+      "country": "CN",
+      "region": "广东省广州市",
+      "raw_text": "广东省广州市"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "可口可乐公司"
+      },
+      {
+        "role": "manufacturer",
+        "name": "广东太古可口可乐有限公司",
+        "address": "广东省广州市黄埔区永吉路2号",
+        "license": "SC10644011200126"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "sha256:dc0e9bfe2a90a63db292fb6e39436831f9381597463d97e9054060ff3131a8de",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "dc0e9bfe2a90a63db292fb6e39436831f9381597463d97e9054060ff3131a8de",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26"
+    },
+    {
+      "evidence_id": "sha256:69014c7c1a0cd737782449c395ce4a3f75bb9e7fc4bf61950de9683c29bd7c5e",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "69014c7c1a0cd737782449c395ce4a3f75bb9e7fc4bf61950de9683c29bd7c5e",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-26T17:39:05Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:dc0e9bfe2a90a63db292fb6e39436831f9381597463d97e9054060ff3131a8de",
+        "sha256:69014c7c1a0cd737782449c395ce4a3f75bb9e7fc4bf61950de9683c29bd7c5e"
+      ],
+      "patch": [],
+      "reason": "Batch 33-web 网图参考录入（私有L0哈希存证）"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "value": "180",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "10.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "value": "10.6",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "12",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "43",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.03",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "150a",
+      "290",
+      "338"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "200",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "360",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "1",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "1",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "21.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "21.2",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "24",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "86",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.06",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:458a45fa4c84590ac9ca78655db4d7d58158aed662af730d34f4e82383ce33c7",
+  "label_fingerprint": "sha256:7cfde2a3cd8b80f77e996678894413568f7034384d223a2df4dfe7cba4eb0a61"
+}

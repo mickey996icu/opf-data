@@ -1,0 +1,404 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06937481685720",
+  "edition_id": "01MASPYMBSJJW3Q3ERAYC49Y6B",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "170",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "992",
+          "unit": "kJ",
+          "nrv_pct": "12"
+        },
+        {
+          "nutrient": "protein",
+          "value": "7.4",
+          "unit": "g",
+          "nrv_pct": "12"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "13.3",
+          "unit": "g",
+          "nrv_pct": "22"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "22",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "502",
+          "unit": "mg",
+          "nrv_pct": "25"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "crustaceans",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "南美白对虾",
+            "allergens": [
+              "crustaceans"
+            ]
+          },
+          {
+            "name": "面包屑",
+            "children": [
+              {
+                "name": "小麦粉",
+                "allergens": [
+                  "gluten_cereals"
+                ]
+              },
+              {
+                "name": "食用葡萄糖"
+              },
+              {
+                "name": "白砂糖"
+              },
+              {
+                "name": "食用盐"
+              },
+              {
+                "name": "食品加工用酵母"
+              }
+            ]
+          },
+          {
+            "name": "裹粉",
+            "children": [
+              {
+                "name": "小麦粉",
+                "allergens": [
+                  "gluten_cereals"
+                ]
+              },
+              {
+                "name": "木薯淀粉"
+              },
+              {
+                "name": "食用盐"
+              },
+              {
+                "name": "葵花籽油"
+              }
+            ]
+          },
+          {
+            "name": "浆粉",
+            "children": [
+              {
+                "name": "小麦粉",
+                "allergens": [
+                  "gluten_cereals"
+                ]
+              },
+              {
+                "name": "黄玉米粉"
+              },
+              {
+                "name": "食用盐"
+              },
+              {
+                "name": "膨松剂",
+                "is_additive": true,
+                "children": [
+                  {
+                    "name": "碳酸氢钠",
+                    "ins": "500(ii)",
+                    "is_additive": true
+                  },
+                  {
+                    "name": "焦磷酸钠",
+                    "ins": "450",
+                    "is_additive": true
+                  }
+                ]
+              },
+              {
+                "name": "增稠剂",
+                "is_additive": true,
+                "children": [
+                  {
+                    "name": "氧化淀粉",
+                    "ins": "1404",
+                    "is_additive": true
+                  },
+                  {
+                    "name": "黄原胶",
+                    "ins": "415",
+                    "is_additive": true
+                  },
+                  {
+                    "name": "羧甲基纤维素钠",
+                    "ins": "466",
+                    "is_additive": true
+                  }
+                ]
+              },
+              {
+                "name": "香辛料"
+              },
+              {
+                "name": "辣椒红",
+                "ins": "160c",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "水"
+          },
+          {
+            "name": "食用盐"
+          },
+          {
+            "name": "植物油"
+          },
+          {
+            "name": "复配水分保持剂",
+            "children": [
+              {
+                "name": "柠檬酸钠",
+                "ins": "331(iii)",
+                "is_additive": true
+              },
+              {
+                "name": "碳酸氢钠",
+                "ins": "500(ii)",
+                "is_additive": true
+              },
+              {
+                "name": "三聚磷酸钠",
+                "ins": "451(i)",
+                "is_additive": true
+              },
+              {
+                "name": "焦磷酸钠",
+                "ins": "450",
+                "is_additive": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "大希地",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "预炸蝴蝶面包虾"
+      }
+    ],
+    "declared_category": "裹面制品（速冻生制品、非即食）",
+    "net_content_label": "170克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "南美白对虾、面包屑(小麦粉、食用葡萄糖、白砂糖、食用盐、食品加工用酵母)、裹粉(小麦粉、木薯淀粉、食用盐、葵花籽油)、浆粉(小麦粉、黄玉米粉、食用盐、膨松剂(碳酸氢钠、焦磷酸钠)、增稠剂(氧化淀粉、黄原胶、羧甲基纤维素钠)、香辛料、辣椒红)、水、食用盐、植物油、复配水分保持剂(柠檬酸钠、碳酸氢钠、三聚磷酸钠、焦磷酸钠)"
+      }
+    ],
+    "allergens_raw_text": "本产品含有虾、小麦粉、大豆制品。",
+    "product_standard": [
+      "SB/T 10379"
+    ],
+    "shelf_life": {
+      "value": "2",
+      "unit": "year",
+      "label": "2年"
+    },
+    "storage_text": "-18℃及以下冷冻保存",
+    "usage_text": "1.空气炸锅:产品无需解冻，200℃左右烤8-10分钟左右至熟即可食用(中途翻面一次)。2.烤箱:产品无需解冻，200℃左右烤12-15分钟左右至熟即可食用。",
+    "origin": {
+      "country": "CN",
+      "region": "广东省湛江市",
+      "raw_text": "广东省湛江市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "杭州大希地科技股份有限公司",
+        "address": "浙江省杭州市西湖区古荡街道西斗门路3号天堂软件园A幢3楼J座"
+      },
+      {
+        "role": "manufacturer",
+        "name": "广东泷泽食品有限公司",
+        "address": "湛江市霞山区华港小区华港路5号厂房5",
+        "license": "SC11144080301167"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "evidence_id": "sha256:552bbf5486dd1873b15ff4079c72bdd8bcb54a058b2f7f7b4ceceb806cc23e33",
+      "type": "community_report",
+      "provenance": "maintainer",
+      "vault_raw_sha256": "552bbf5486dd1873b15ff4079c72bdd8bcb54a058b2f7f7b4ceceb806cc23e33",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-26T17:39:06Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:552bbf5486dd1873b15ff4079c72bdd8bcb54a058b2f7f7b4ceceb806cc23e33"
+      ],
+      "patch": [],
+      "reason": "Batch 33-web 网图参考录入（私有L0哈希存证）"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "992",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "7.4",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "13.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "22",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "502",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "237.1",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.26",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "1404",
+      "160c",
+      "331(iii)",
+      "415",
+      "450",
+      "451(i)",
+      "466",
+      "500(ii)"
+    ],
+    "allergens": {
+      "contains": [
+        "crustaceans",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "declared_contains": [
+        "crustaceans",
+        "gluten_cereals",
+        "soybeans"
+      ],
+      "inferred_from_ingredients": [
+        "crustaceans",
+        "gluten_cereals"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "170",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "1686.4",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "12.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "22.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "37.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "853.4",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "403.1",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "2.14",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:71a000d068573f7484fa4c97aa3094ff7b4cb9ab0c306eea5ddbe52ecadcb7b9",
+  "label_fingerprint": "sha256:4f9b1a9b43dfa6b19064bde26ed594c65338a87d42c64395a40a643f4e8c19b0"
+}
