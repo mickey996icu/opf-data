@@ -1,0 +1,322 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06932571070554",
+  "edition_id": "01MASPPGJM57K08Z8W8ASCB160",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "240",
+        "unit": "ml"
+      }
+    ],
+    "special_indicators": [
+      {
+        "name": "非脂乳固体",
+        "qualifier": ">=",
+        "value": "8.4",
+        "unit": "%"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "287",
+          "unit": "kJ",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "protein",
+          "value": "3.5",
+          "unit": "g",
+          "nrv_pct": "6"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "3.9",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "4.9",
+          "unit": "g",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "52",
+          "unit": "mg",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "113",
+          "unit": "mg",
+          "nrv_pct": "14"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "生牛乳",
+            "allergens": [
+              "milk"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "味全",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "牛乳 高温杀菌乳"
+      }
+    ],
+    "declared_category": "高温杀菌乳",
+    "net_content_label": "240mL",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "生牛乳"
+      }
+    ],
+    "allergens_raw_text": "本产品含有生牛乳",
+    "product_standard": [
+      "Q/WEC0010S"
+    ],
+    "lot_code_rule": "生产商见瓶盖喷码首位字母工厂代码；生产日期/保质期(至):标于瓶盖",
+    "shelf_life": {
+      "value": "15",
+      "unit": "day",
+      "label": "15天"
+    },
+    "storage_text": "冷藏于2℃-6℃，开启后尽快饮完为佳，如发生异味、胀瓶等现象，请勿饮用。",
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "brand_owner",
+        "name": "味全食品工业股份有限公司"
+      },
+      {
+        "role": "commissioner",
+        "name": "杭州味全食品有限公司",
+        "address": "浙江省杭州市钱塘区白杨街道银海街468号"
+      },
+      {
+        "role": "manufacturer",
+        "name": "杭州味全食品有限公司",
+        "address": "浙江省杭州市钱塘区白杨街道银海街468号",
+        "plant_code": "H",
+        "license": "SC10533019904530"
+      },
+      {
+        "role": "manufacturer",
+        "name": "廊坊味全食品有限公司",
+        "address": "河北省廊坊市大厂回族自治县夏垫镇华夏南路759号",
+        "plant_code": "L",
+        "license": "SC10613102800026"
+      },
+      {
+        "role": "manufacturer",
+        "name": "苏州味全食品有限公司",
+        "address": "苏州市吴江区黎里镇北厍文昌路158号",
+        "plant_code": "S",
+        "license": "SC10632050903397"
+      }
+    ],
+    "claims_text": [
+      "SQF奶源限定 SQF是食品行业安全与质量体系的国际标准",
+      "严于欧盟标准* *指生乳指标：菌落总数、体细胞数等严于欧盟标准",
+      "730*天慢牧慢养 遵循自然，慢慢养出的好牛乳"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "a6d92b2a3b24a6f4966cc8d2ad9bc76f426458f4bfad68af896608780f8e56d8",
+      "media_ref": "opf-media://sha256/a6d92b2a3b24a6f4966cc8d2ad9bc76f426458f4bfad68af896608780f8e56d8",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26",
+      "evidence_id": "sha256:a6d92b2a3b24a6f4966cc8d2ad9bc76f426458f4bfad68af896608780f8e56d8",
+      "specimen_id": "sp-01masppgjm"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "c2ac6596f9bef78e2c46de56d2c3e0bf7a61eda24bd6bb254ddfa73cbbc7e8d2",
+      "media_ref": "opf-media://sha256/c2ac6596f9bef78e2c46de56d2c3e0bf7a61eda24bd6bb254ddfa73cbbc7e8d2",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26",
+      "evidence_id": "sha256:c2ac6596f9bef78e2c46de56d2c3e0bf7a61eda24bd6bb254ddfa73cbbc7e8d2",
+      "specimen_id": "sp-01masppgjm"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "24fa89195ae61bb8cf91672b75eb7b1dd080bced2f57c66728ce7e8ad770945e",
+      "media_ref": "opf-media://sha256/24fa89195ae61bb8cf91672b75eb7b1dd080bced2f57c66728ce7e8ad770945e",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26",
+      "evidence_id": "sha256:24fa89195ae61bb8cf91672b75eb7b1dd080bced2f57c66728ce7e8ad770945e",
+      "specimen_id": "sp-01masppgjm"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-26T17:34:40Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:a6d92b2a3b24a6f4966cc8d2ad9bc76f426458f4bfad68af896608780f8e56d8",
+        "sha256:c2ac6596f9bef78e2c46de56d2c3e0bf7a61eda24bd6bb254ddfa73cbbc7e8d2",
+        "sha256:24fa89195ae61bb8cf91672b75eb7b1dd080bced2f57c66728ce7e8ad770945e"
+      ],
+      "patch": [],
+      "reason": "Batch 33 实拍裁图首发录入"
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "value": "287",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "3.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "3.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "4.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "52",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "113",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "68.6",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.13",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "declared_contains": [
+        "milk"
+      ],
+      "inferred_from_ingredients": [
+        "milk"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "240",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "688.8",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "8.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "9.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "11.8",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "124.8",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "calcium": {
+          "value": "271.2",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "164.6",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.31",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:48ceed8a9d1ba1e9c3a8ffadb7b84011d0b8a8036b2fe8b2bebb89cd339a8144",
+  "label_fingerprint": "sha256:ccaa0f1ec596b1bb683211497d79738ac9788a1664782e82e0310b3984f98e56"
+}
