@@ -1,0 +1,400 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06980504961929",
+  "edition_id": "01MASPPGV1NMJQ4CVP3SBND13B",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "256",
+        "unit": "g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "858",
+          "unit": "kJ",
+          "nrv_pct": "10"
+        },
+        {
+          "nutrient": "protein",
+          "value": "5.9",
+          "unit": "g",
+          "nrv_pct": "10"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "3.9",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "fat_trans",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "36.1",
+          "unit": "g",
+          "nrv_pct": "12"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "540",
+          "unit": "mg",
+          "nrv_pct": "27"
+        }
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "大米"
+          },
+          {
+            "name": "寿司醋",
+            "children": [
+              {
+                "name": "复合调味料"
+              }
+            ]
+          },
+          {
+            "name": "青瓜"
+          },
+          {
+            "name": "土豆沙拉风味酱",
+            "children": [
+              {
+                "name": "复合调味料"
+              }
+            ]
+          },
+          {
+            "name": "油浸金枪鱼",
+            "qualifier": "≥6%",
+            "allergens": [
+              "fish"
+            ],
+            "children": [
+              {
+                "name": "罐头食品"
+              }
+            ]
+          },
+          {
+            "name": "去膜蟹味棒",
+            "qualifier": "≥6%",
+            "allergens": [
+              "crustaceans"
+            ],
+            "children": [
+              {
+                "name": "速冻调制食品"
+              }
+            ]
+          },
+          {
+            "name": "沙拉酱",
+            "children": [
+              {
+                "name": "复合调味料"
+              }
+            ]
+          },
+          {
+            "name": "火腿切片",
+            "allergens": [
+              "pork"
+            ],
+            "children": [
+              {
+                "name": "熏煮火腿",
+                "allergens": [
+                  "pork"
+                ]
+              }
+            ]
+          },
+          {
+            "name": "鳕鱼蟹味柳丝",
+            "qualifier": "≥2%",
+            "allergens": [
+              "crustaceans",
+              "fish"
+            ],
+            "children": [
+              {
+                "name": "动物性水产制品"
+              }
+            ]
+          },
+          {
+            "name": "玉米"
+          },
+          {
+            "name": "海苔"
+          },
+          {
+            "name": "调味飞鱼籽",
+            "qualifier": "≥0.3%",
+            "allergens": [
+              "fish"
+            ],
+            "children": [
+              {
+                "name": "动物性水产制品"
+              }
+            ]
+          },
+          {
+            "name": "大豆油",
+            "allergens": [
+              "soybeans"
+            ]
+          },
+          {
+            "name": "酿造食醋"
+          },
+          {
+            "name": "面包糠",
+            "children": [
+              {
+                "name": "小麦粉",
+                "allergens": [
+                  "gluten_cereals"
+                ]
+              },
+              {
+                "name": "淀粉"
+              },
+              {
+                "name": "起酥油"
+              },
+              {
+                "name": "碳酸钙",
+                "ins": "170(i)",
+                "is_additive": true
+              }
+            ]
+          },
+          {
+            "name": "白砂糖"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "FamilyMart",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "海鲜双手卷"
+      }
+    ],
+    "declared_category": "米饭夹馅类制品（寿司组合类）",
+    "net_content_label": "256g",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水,大米,寿司醋(复合调味料),青瓜,土豆沙拉风味酱(复合调味料),油浸金枪鱼(罐头食品)(≥6%),去膜蟹味棒(速冻调制食品)(≥6%),沙拉酱(复合调味料),火腿切片(熏煮火腿),鳕鱼蟹味柳丝(动物性水产制品)(≥2%),玉米,海苔,调味飞鱼籽(动物性水产制品)(≥0.3%),大豆油,酿造食醋,面包糠(小麦粉,淀粉,起酥油,碳酸钙),白砂糖"
+      }
+    ],
+    "product_standard": [
+      "Q/DHGZ 0002S"
+    ],
+    "storage_text": "0℃至10℃保存",
+    "usage_text": "开盖后微波，微波按②，微波后尽速食用",
+    "origin": {
+      "country": "CN",
+      "region": "广东省广州市",
+      "raw_text": "广东省广州市"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "广州市福满家连锁便利店有限公司",
+        "address": "广州市经济技术开发区东区宏明路16号"
+      },
+      {
+        "role": "manufacturer",
+        "name": "广州顶鸿食品有限公司",
+        "address": "广州黄埔区斗塘路26号之一、之二、之三、之四",
+        "license": "SC10744011201367"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "bcae3ab4320248fe8cc1c198cde7eabc7aed590d2bd9c370159864a0e61b29e2",
+      "media_ref": "opf-media://sha256/bcae3ab4320248fe8cc1c198cde7eabc7aed590d2bd9c370159864a0e61b29e2",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-26",
+      "vintage_month": "2026-12",
+      "evidence_id": "sha256:bcae3ab4320248fe8cc1c198cde7eabc7aed590d2bd9c370159864a0e61b29e2"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-26T17:34:40Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:bcae3ab4320248fe8cc1c198cde7eabc7aed590d2bd9c370159864a0e61b29e2"
+      ],
+      "patch": [],
+      "reason": "Batch 33 实拍裁图首发录入"
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "858",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "5.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "3.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_trans": {
+        "qualifier": "<",
+        "value": "0.3",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "36.1",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "540",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "205.1",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "1.35",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "170(i)"
+    ],
+    "allergens": {
+      "contains": [
+        "crustaceans",
+        "fish",
+        "gluten_cereals",
+        "pork",
+        "soybeans"
+      ],
+      "declared_contains": [],
+      "inferred_from_ingredients": [
+        "crustaceans",
+        "fish",
+        "gluten_cereals",
+        "pork",
+        "soybeans"
+      ],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "256",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "2196.5",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "15.1",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "10",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_trans": {
+          "value": "0.77",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "92.4",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "1382.4",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "525.1",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "3.46",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_trans",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.3 g/100g"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:86a0958ddb7a69cd570814776916521c4f5b7867a0b20ed626885ee6e1e6a01f",
+  "label_fingerprint": "sha256:b1d98d506b426ca93a0fc4931bfbbd0f1794718e58e4a4b8f65a9fafa299dad9"
+}
