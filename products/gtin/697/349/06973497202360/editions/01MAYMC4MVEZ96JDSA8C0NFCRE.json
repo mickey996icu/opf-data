@@ -1,0 +1,426 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06973497202360",
+  "edition_id": "01MAYMC4MVEZ96JDSA8C0NFCRE",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "500",
+        "unit": "ml"
+      }
+    ],
+    "special_indicators": [
+      {
+        "name": "乌龙茶添加量",
+        "qualifier": ">=",
+        "value": "3.5",
+        "unit": "g/kg"
+      },
+      {
+        "name": "茶多酚",
+        "qualifier": ">=",
+        "value": "150",
+        "unit": "mg/kg"
+      },
+      {
+        "name": "金桂提取物添加量",
+        "qualifier": ">=",
+        "value": "200",
+        "unit": "mg/kg"
+      },
+      {
+        "name": "桂花添加量",
+        "qualifier": ">=",
+        "value": "100",
+        "unit": "mg/kg"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "0",
+          "unit": "kJ",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "1.3",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "15",
+          "unit": "mg",
+          "nrv_pct": "1"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "乌龙茶",
+            "children": [
+              {
+                "name": "武夷山大红袍"
+              }
+            ]
+          },
+          {
+            "name": "金桂提取物",
+            "children": [
+              {
+                "name": "水"
+              },
+              {
+                "name": "桂花"
+              }
+            ]
+          },
+          {
+            "name": "赤藓糖醇",
+            "ins": "968",
+            "is_additive": true
+          },
+          {
+            "name": "维生素C",
+            "ins": "300",
+            "is_additive": true
+          },
+          {
+            "name": "碳酸氢钠",
+            "ins": "500(ii)",
+            "is_additive": true
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "果子熟了",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "金桂乌龙无糖茶(桂花味乌龙茶饮品)"
+      }
+    ],
+    "declared_category": "其他调味茶饮料",
+    "net_content_label": "500mL",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水、乌龙茶（武夷山大红袍）、金桂提取物(水、桂花)、赤藓糖醇、维生素C、碳酸氢钠"
+      }
+    ],
+    "product_standard": [
+      "GB/T 21733"
+    ],
+    "lot_code_rule": "生产日期及批号:见瓶身(盖)；实际生产商见生产日期后端工厂代码",
+    "shelf_life": {
+      "value": "9",
+      "unit": "month",
+      "label": "9个月"
+    },
+    "storage_text": "避免阳光直射及高温、不宜冷冻。",
+    "usage_text": "本品冷热饮均可,加热温度不宜超过50℃。勿将瓶装产品置于火上或微波炉中直接加热,以免发生危险。",
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "菓子熟了(南京)食品有限公司",
+        "address": "南京市栖霞区八卦洲街道鹂岛路268号服贸区A区12-1990"
+      },
+      {
+        "role": "manufacturer",
+        "name": "广东紫泉饮料工业有限公司",
+        "address": "河源市源城区海云路3号",
+        "plant_code": "DZ",
+        "license": "SC10644160214258"
+      },
+      {
+        "role": "manufacturer",
+        "name": "果子熟了(湖南)生物科技有限责任公司",
+        "address": "湖南省株洲市石峰区龙头铺街道龙升社区云龙大道2268号",
+        "plant_code": "HN",
+        "license": "SC10643020410025"
+      },
+      {
+        "role": "manufacturer",
+        "name": "四川紫泉饮料工业有限公司",
+        "address": "四川省内江经济技术开发区汉阳路1333号",
+        "plant_code": "CZ",
+        "license": "SC10651100100018"
+      },
+      {
+        "role": "manufacturer",
+        "name": "上海紫泉饮料工业有限公司",
+        "address": "上海市闵行区颛兴路1188号",
+        "plant_code": "SZ",
+        "license": "SC10631011200841"
+      }
+    ],
+    "claims_text": [
+      "0糖·0脂肪·0能量",
+      "乌龙茶添加量≥3.5g/kg",
+      "茶多酚含量≥150mg/kg",
+      "金桂提取物添加量≥200mg/kg(桂花添加量≥100mg/kg)",
+      "产品在保质期内因茶成分自然氧化导致色泽加深和瓶底沉淀,实属自然现象,并无品质问题。",
+      "产品中碳水化合物的主要来源为赤藓糖醇(1.3g/100mL),据GB28050-2011问答\"建议赤藓糖醇能量系数为0kJ/g\""
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "c461d060db396c9df072e581075e158d360ced6137d5dcda86490623101a887a",
+      "media_ref": "opf-media://sha256/c461d060db396c9df072e581075e158d360ced6137d5dcda86490623101a887a",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-28",
+      "evidence_id": "sha256:c461d060db396c9df072e581075e158d360ced6137d5dcda86490623101a887a",
+      "specimen_id": "sp-01maymc4mv"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "459e06faa9ceac9980d009c20621ee016129d3235d5253fc7e61448f49502a61",
+      "media_ref": "opf-media://sha256/459e06faa9ceac9980d009c20621ee016129d3235d5253fc7e61448f49502a61",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-28",
+      "evidence_id": "sha256:459e06faa9ceac9980d009c20621ee016129d3235d5253fc7e61448f49502a61",
+      "specimen_id": "sp-01maymc4mv"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "215404538f1ffff21f9e0acedd66ebe2c4c02b0c8324d15812aac7be3571b17b",
+      "media_ref": "opf-media://sha256/215404538f1ffff21f9e0acedd66ebe2c4c02b0c8324d15812aac7be3571b17b",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-28",
+      "evidence_id": "sha256:215404538f1ffff21f9e0acedd66ebe2c4c02b0c8324d15812aac7be3571b17b",
+      "specimen_id": "sp-01maymc4mv"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "278537a3f3865cac9c5142775aa83d10ceef4503262a7a5564267504a3fae5c8",
+      "media_ref": "opf-media://sha256/278537a3f3865cac9c5142775aa83d10ceef4503262a7a5564267504a3fae5c8",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-28",
+      "evidence_id": "sha256:278537a3f3865cac9c5142775aa83d10ceef4503262a7a5564267504a3fae5c8",
+      "specimen_id": "sp-01maymc4mv"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "30aa4ef04cb6816bc681bbfb500a36d9bd19b40d1f0cf53a1d096551101ad4f4",
+      "media_ref": "opf-media://sha256/30aa4ef04cb6816bc681bbfb500a36d9bd19b40d1f0cf53a1d096551101ad4f4",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-28",
+      "evidence_id": "sha256:30aa4ef04cb6816bc681bbfb500a36d9bd19b40d1f0cf53a1d096551101ad4f4",
+      "specimen_id": "sp-01maymc4mv"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-28T15:30:15Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:c461d060db396c9df072e581075e158d360ced6137d5dcda86490623101a887a",
+        "sha256:459e06faa9ceac9980d009c20621ee016129d3235d5253fc7e61448f49502a61",
+        "sha256:215404538f1ffff21f9e0acedd66ebe2c4c02b0c8324d15812aac7be3571b17b",
+        "sha256:278537a3f3865cac9c5142775aa83d10ceef4503262a7a5564267504a3fae5c8",
+        "sha256:30aa4ef04cb6816bc681bbfb500a36d9bd19b40d1f0cf53a1d096551101ad4f4"
+      ],
+      "patch": [],
+      "reason": "Initial submission of GuoZiShuLe Golden Osmanthus Oolong Tea 500mL from flat label scan (QR code, portrait, and floral illustrations excluded)."
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "qualifier": "<",
+        "value": "17",
+        "unit": "kJ",
+        "basis": "regulatory_upper_bound"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "value": "1.3",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "15",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "4.06",
+        "unit": "kcal",
+        "basis": "regulatory_upper_bound",
+        "qualifier": "<"
+      },
+      "salt_equivalent": {
+        "value": "0.04",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "300",
+      "500(ii)",
+      "968"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "500",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "85",
+          "unit": "kJ",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "protein": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "6.5",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sugars_total": {
+          "value": "2.5",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "75",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "20.3",
+          "unit": "kcal",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "salt_equivalent": {
+          "value": "0.2",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "energy_kj",
+      "detail": "Declared 0 kJ under CN/GB28050-2011 zero-threshold rule implies <17 kJ/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2011 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:91cf05f6818db66c924588d8004bd714f690d21c262d00d3ab6ce8437084cbee",
+  "label_fingerprint": "sha256:7b82f8973e3b218eced1fcc5510238f68e361fa97112a27f0528ef6f1653d0f0"
+}
