@@ -1,7 +1,7 @@
 {
   "opf_schema": "0.3",
   "id": "gtin:06971550821305",
-  "edition_id": "01MAYMD5GGECMTQ9JFWBGRRY87",
+  "edition_id": "01MB075DQWVRZTM3S3MH30Y7AY",
   "rev": 1,
   "track": "CN/default",
   "supersedes": [],
@@ -99,7 +99,9 @@
       "contains": [
         "milk"
       ],
-      "may_contain": []
+      "may_contain": [
+        "peach"
+      ]
     },
     "ingredients_tree": [
       {
@@ -151,6 +153,7 @@
         "text": "生牛乳≥89%、蓝莓黑加仑果酱(添加量≥10%)、德氏乳杆菌保加利亚亚种、唾液链球菌嗜热亚种、鼠李糖乳酪杆菌"
       }
     ],
+    "allergens_raw_text": "此生产线也生产含有黄桃芦荟、草莓桑葚、芭乐水蜜桃、羽衣甘蓝牛油果猕猴桃等口味的产品。",
     "product_standard": [
       "GB 19302"
     ],
@@ -161,6 +164,7 @@
       "label": "28天"
     },
     "storage_text": "2℃～6℃冷藏",
+    "usage_text": "温馨提示：产品表面略有乳清析出，属正常现象，请放心食用；",
     "origin": {
       "country": "CN"
     },
@@ -203,10 +207,10 @@
       "cropped_sha256": "0c3ce75eb034e3150eb7cb33483662747ddab9fbd8df7a915807dd43e91677c4",
       "media_ref": "opf-media://sha256/0c3ce75eb034e3150eb7cb33483662747ddab9fbd8df7a915807dd43e91677c4",
       "contributor": "github:mickey996icu",
-      "reported_at": "2026-12-28",
+      "reported_at": "2026-12-29",
       "vintage_month": "2026-12",
       "evidence_id": "sha256:0c3ce75eb034e3150eb7cb33483662747ddab9fbd8df7a915807dd43e91677c4",
-      "specimen_id": "sp-01maymd5gg"
+      "specimen_id": "sp-01mb075dqw"
     },
     {
       "type": "label_photo",
@@ -215,22 +219,22 @@
       "cropped_sha256": "0411baf9fd601578c5aa331d6bbe9be6747d382d81ba281773833727953d9819",
       "media_ref": "opf-media://sha256/0411baf9fd601578c5aa331d6bbe9be6747d382d81ba281773833727953d9819",
       "contributor": "github:mickey996icu",
-      "reported_at": "2026-12-28",
+      "reported_at": "2026-12-29",
       "vintage_month": "2026-12",
       "evidence_id": "sha256:0411baf9fd601578c5aa331d6bbe9be6747d382d81ba281773833727953d9819",
-      "specimen_id": "sp-01maymd5gg"
+      "specimen_id": "sp-01mb075dqw"
     },
     {
       "type": "label_photo",
       "provenance": "maintainer",
       "region": "full_back_label",
-      "cropped_sha256": "2d3888e84b1706daf3adc7fa681a828f92edaadd21f9b231376b2cb23e13531a",
-      "media_ref": "opf-media://sha256/2d3888e84b1706daf3adc7fa681a828f92edaadd21f9b231376b2cb23e13531a",
+      "cropped_sha256": "775d2e9468acdc74486d2881bab72fa4cae03a9146edbb7ccf623ee96218d53e",
+      "media_ref": "opf-media://sha256/775d2e9468acdc74486d2881bab72fa4cae03a9146edbb7ccf623ee96218d53e",
       "contributor": "github:mickey996icu",
-      "reported_at": "2026-12-28",
+      "reported_at": "2026-12-29",
       "vintage_month": "2026-12",
-      "evidence_id": "sha256:2d3888e84b1706daf3adc7fa681a828f92edaadd21f9b231376b2cb23e13531a",
-      "specimen_id": "sp-01maymd5gg"
+      "evidence_id": "sha256:775d2e9468acdc74486d2881bab72fa4cae03a9146edbb7ccf623ee96218d53e",
+      "specimen_id": "sp-01mb075dqw"
     },
     {
       "type": "label_photo",
@@ -239,10 +243,10 @@
       "cropped_sha256": "8443ae073fcd4faf421879d0e5e42a40c229c46b3c51fafee1fde6b634464d57",
       "media_ref": "opf-media://sha256/8443ae073fcd4faf421879d0e5e42a40c229c46b3c51fafee1fde6b634464d57",
       "contributor": "github:mickey996icu",
-      "reported_at": "2026-12-28",
+      "reported_at": "2026-12-29",
       "vintage_month": "2026-12",
       "evidence_id": "sha256:8443ae073fcd4faf421879d0e5e42a40c229c46b3c51fafee1fde6b634464d57",
-      "specimen_id": "sp-01maymd5gg"
+      "specimen_id": "sp-01mb075dqw"
     },
     {
       "type": "label_photo",
@@ -251,10 +255,10 @@
       "cropped_sha256": "6585527c3dab1b8c729c6dd8cd8c2167be41d22362cc505a57c169c38df80a03",
       "media_ref": "opf-media://sha256/6585527c3dab1b8c729c6dd8cd8c2167be41d22362cc505a57c169c38df80a03",
       "contributor": "github:mickey996icu",
-      "reported_at": "2026-12-28",
+      "reported_at": "2026-12-29",
       "vintage_month": "2026-12",
       "evidence_id": "sha256:6585527c3dab1b8c729c6dd8cd8c2167be41d22362cc505a57c169c38df80a03",
-      "specimen_id": "sp-01maymd5gg"
+      "specimen_id": "sp-01mb075dqw"
     },
     {
       "type": "label_photo",
@@ -263,29 +267,29 @@
       "cropped_sha256": "8e787784258433e886909c34d3df5481987965b724a558466da5b6eee1336473",
       "media_ref": "opf-media://sha256/8e787784258433e886909c34d3df5481987965b724a558466da5b6eee1336473",
       "contributor": "github:mickey996icu",
-      "reported_at": "2026-12-28",
+      "reported_at": "2026-12-29",
       "vintage_month": "2026-12",
       "evidence_id": "sha256:8e787784258433e886909c34d3df5481987965b724a558466da5b6eee1336473",
-      "specimen_id": "sp-01maymd5gg"
+      "specimen_id": "sp-01mb075dqw"
     }
   ],
   "revisions": [
     {
       "rev": 1,
       "kind": "initial",
-      "created_at": "2026-12-28T15:30:49Z",
+      "created_at": "2026-12-29T06:17:53Z",
       "author": "github:mickey996icu",
       "provenance": "maintainer",
       "evidence_refs": [
         "sha256:0c3ce75eb034e3150eb7cb33483662747ddab9fbd8df7a915807dd43e91677c4",
         "sha256:0411baf9fd601578c5aa331d6bbe9be6747d382d81ba281773833727953d9819",
-        "sha256:2d3888e84b1706daf3adc7fa681a828f92edaadd21f9b231376b2cb23e13531a",
+        "sha256:775d2e9468acdc74486d2881bab72fa4cae03a9146edbb7ccf623ee96218d53e",
         "sha256:8443ae073fcd4faf421879d0e5e42a40c229c46b3c51fafee1fde6b634464d57",
         "sha256:6585527c3dab1b8c729c6dd8cd8c2167be41d22362cc505a57c169c38df80a03",
         "sha256:8e787784258433e886909c34d3df5481987965b724a558466da5b6eee1336473"
       ],
       "patch": [],
-      "reason": "Initial submission of DaVinci YouXing Blueberry & Blackcurrant Yogurt 150g from physical cup photos (day-level inkjet code masked)."
+      "reason": "Initial submission of DaVinci YouXing Blueberry & Blackcurrant Yogurt 150g from physical cup photos (day-level inkjet code masked; allergens cross-contact & usage_text included)."
     }
   ],
   "normalized": {
@@ -343,7 +347,9 @@
       "inferred_from_ingredients": [
         "milk"
       ],
-      "may_contain": []
+      "may_contain": [
+        "peach"
+      ]
     },
     "per_unit": {
       "unit_amount": {
@@ -401,6 +407,6 @@
       "detail": "Derived from sodium using ratio 2.5"
     }
   ],
-  "core_fingerprint": "sha256:2e8c5e59eb26117a9dce8c045b37a8bcae83c5d979871cf8d403653518c63166",
-  "label_fingerprint": "sha256:a7418417033b7f8f1ae8cbbe258a5f88c1e535e4089e3b01973601f329c3ce11"
+  "core_fingerprint": "sha256:7a8b8a7a3def0436e5a02161594c8f08a9cd522ba2d415f22f2bc52316849248",
+  "label_fingerprint": "sha256:705193a024a0a4df782b862cec49430939abdd85a78caab2932b6407f7d320f6"
 }
