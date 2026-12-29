@@ -1,0 +1,412 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06971550821305",
+  "edition_id": "01MB075DQWVRZTM3S3MH30Y7AY",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2011",
+    "net_content": [
+      {
+        "value": "150",
+        "unit": "g"
+      }
+    ],
+    "special_indicators": [
+      {
+        "name": "生牛乳",
+        "qualifier": ">=",
+        "value": "89",
+        "unit": "%"
+      },
+      {
+        "name": "蓝莓黑加仑果酱添加量",
+        "qualifier": ">=",
+        "value": "10",
+        "unit": "%"
+      },
+      {
+        "name": "蓝莓添加量(果酱中)",
+        "qualifier": ">=",
+        "value": "30",
+        "unit": "%"
+      },
+      {
+        "name": "黑加仑添加量(果酱中)",
+        "qualifier": ">=",
+        "value": "2",
+        "unit": "%"
+      },
+      {
+        "name": "乳酸菌活菌数(出厂时)",
+        "qualifier": ">=",
+        "value": "10",
+        "unit": "亿CFU/100g"
+      },
+      {
+        "name": "乳糖",
+        "qualifier": "<=",
+        "value": "0.5",
+        "unit": "g/100g"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "g"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "335",
+          "unit": "kJ",
+          "nrv_pct": "4"
+        },
+        {
+          "nutrient": "protein",
+          "value": "3.5",
+          "unit": "g",
+          "nrv_pct": "6"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "3.9",
+          "unit": "g",
+          "nrv_pct": "7"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "7.7",
+          "unit": "g",
+          "nrv_pct": "3"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "47",
+          "unit": "mg",
+          "nrv_pct": "2"
+        },
+        {
+          "nutrient": "calcium",
+          "value": "99",
+          "unit": "mg",
+          "nrv_pct": "12"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [
+        "milk"
+      ],
+      "may_contain": [
+        "peach"
+      ]
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "生牛乳",
+            "qualifier": "≥89%",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "蓝莓黑加仑果酱",
+            "qualifier": "添加量≥10%"
+          },
+          {
+            "name": "德氏乳杆菌保加利亚亚种",
+            "allergens": [
+              "milk"
+            ]
+          },
+          {
+            "name": "唾液链球菌嗜热亚种"
+          },
+          {
+            "name": "鼠李糖乳酪杆菌",
+            "allergens": [
+              "milk"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "达芬奇优形",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "蓝莓黑加仑果粒风味发酵乳"
+      }
+    ],
+    "declared_category": "风味发酵乳",
+    "net_content_label": "150克",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "生牛乳≥89%、蓝莓黑加仑果酱(添加量≥10%)、德氏乳杆菌保加利亚亚种、唾液链球菌嗜热亚种、鼠李糖乳酪杆菌"
+      }
+    ],
+    "allergens_raw_text": "此生产线也生产含有黄桃芦荟、草莓桑葚、芭乐水蜜桃、羽衣甘蓝牛油果猕猴桃等口味的产品。",
+    "product_standard": [
+      "GB 19302"
+    ],
+    "lot_code_rule": "生产日期：见杯身标签；具体产地及受托方见生产日期末端代码",
+    "shelf_life": {
+      "value": "28",
+      "unit": "day",
+      "label": "28天"
+    },
+    "storage_text": "2℃～6℃冷藏",
+    "usage_text": "温馨提示：产品表面略有乳清析出，属正常现象，请放心食用；",
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "新蓝海乳业(北京)有限公司",
+        "address": "北京市朝阳区来广营西路国创产业园1号楼3层301室"
+      },
+      {
+        "role": "manufacturer",
+        "name": "河北新希望天香乳业有限公司",
+        "address": "河北省保定市满城区新兴产业园区新希望路8号",
+        "plant_code": "C",
+        "license": "SC10613060500018"
+      },
+      {
+        "role": "manufacturer",
+        "name": "北海牧场（咸宁）乳品有限公司",
+        "address": "湖北省咸宁市咸安区横沟桥镇高新社区金桂大道2015号(2号饮料车间)，3幢1-2层号",
+        "plant_code": "H",
+        "license": "SC10542120260142"
+      }
+    ],
+    "claims_text": [
+      "营养声称以每420kJ计",
+      "蓝莓黑加仑果酱中蓝莓添加量≥30%、黑加仑添加量≥2%",
+      "乳酸菌活菌数≥1x10⁹CFU/100g(出厂时)",
+      "0蔗糖指本品生产过程中不加入蔗糖 蔗糖含量:未检出(依据GB 5009.8 第一法 检出限为0.2g/100g)",
+      "0代糖是指产品中不添加且原料也不带入下述甜味剂 以下甜味剂未检出: 三氯蔗糖 未检出(依据GB 5009.298 第一法 检出限为0.01g/kg) 安赛蜜 未检出(依据GB 5009.140 检出限为0.0006g/kg) 阿斯巴甜 未检出(依据GB 5009.263 检出限为1mg/kg)",
+      "*本产品乳糖含量≤0.5g/100g，符合GB 28050对于无乳糖的标准",
+      "**蛋白质含量比风味发酵乳国家标准最低要求多52%"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "nutrition_table",
+      "cropped_sha256": "0c3ce75eb034e3150eb7cb33483662747ddab9fbd8df7a915807dd43e91677c4",
+      "media_ref": "opf-media://sha256/0c3ce75eb034e3150eb7cb33483662747ddab9fbd8df7a915807dd43e91677c4",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-29",
+      "vintage_month": "2026-12",
+      "evidence_id": "sha256:0c3ce75eb034e3150eb7cb33483662747ddab9fbd8df7a915807dd43e91677c4",
+      "specimen_id": "sp-01mb075dqw"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "0411baf9fd601578c5aa331d6bbe9be6747d382d81ba281773833727953d9819",
+      "media_ref": "opf-media://sha256/0411baf9fd601578c5aa331d6bbe9be6747d382d81ba281773833727953d9819",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-29",
+      "vintage_month": "2026-12",
+      "evidence_id": "sha256:0411baf9fd601578c5aa331d6bbe9be6747d382d81ba281773833727953d9819",
+      "specimen_id": "sp-01mb075dqw"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "775d2e9468acdc74486d2881bab72fa4cae03a9146edbb7ccf623ee96218d53e",
+      "media_ref": "opf-media://sha256/775d2e9468acdc74486d2881bab72fa4cae03a9146edbb7ccf623ee96218d53e",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-29",
+      "vintage_month": "2026-12",
+      "evidence_id": "sha256:775d2e9468acdc74486d2881bab72fa4cae03a9146edbb7ccf623ee96218d53e",
+      "specimen_id": "sp-01mb075dqw"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "8443ae073fcd4faf421879d0e5e42a40c229c46b3c51fafee1fde6b634464d57",
+      "media_ref": "opf-media://sha256/8443ae073fcd4faf421879d0e5e42a40c229c46b3c51fafee1fde6b634464d57",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-29",
+      "vintage_month": "2026-12",
+      "evidence_id": "sha256:8443ae073fcd4faf421879d0e5e42a40c229c46b3c51fafee1fde6b634464d57",
+      "specimen_id": "sp-01mb075dqw"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "6585527c3dab1b8c729c6dd8cd8c2167be41d22362cc505a57c169c38df80a03",
+      "media_ref": "opf-media://sha256/6585527c3dab1b8c729c6dd8cd8c2167be41d22362cc505a57c169c38df80a03",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-29",
+      "vintage_month": "2026-12",
+      "evidence_id": "sha256:6585527c3dab1b8c729c6dd8cd8c2167be41d22362cc505a57c169c38df80a03",
+      "specimen_id": "sp-01mb075dqw"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "8e787784258433e886909c34d3df5481987965b724a558466da5b6eee1336473",
+      "media_ref": "opf-media://sha256/8e787784258433e886909c34d3df5481987965b724a558466da5b6eee1336473",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-29",
+      "vintage_month": "2026-12",
+      "evidence_id": "sha256:8e787784258433e886909c34d3df5481987965b724a558466da5b6eee1336473",
+      "specimen_id": "sp-01mb075dqw"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-29T06:17:53Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:0c3ce75eb034e3150eb7cb33483662747ddab9fbd8df7a915807dd43e91677c4",
+        "sha256:0411baf9fd601578c5aa331d6bbe9be6747d382d81ba281773833727953d9819",
+        "sha256:775d2e9468acdc74486d2881bab72fa4cae03a9146edbb7ccf623ee96218d53e",
+        "sha256:8443ae073fcd4faf421879d0e5e42a40c229c46b3c51fafee1fde6b634464d57",
+        "sha256:6585527c3dab1b8c729c6dd8cd8c2167be41d22362cc505a57c169c38df80a03",
+        "sha256:8e787784258433e886909c34d3df5481987965b724a558466da5b6eee1336473"
+      ],
+      "patch": [],
+      "reason": "Initial submission of DaVinci YouXing Blueberry & Blackcurrant Yogurt 150g from physical cup photos (day-level inkjet code masked; allergens cross-contact & usage_text included)."
+    }
+  ],
+  "normalized": {
+    "basis": "100g",
+    "nutrients": {
+      "energy_kj": {
+        "value": "335",
+        "unit": "kJ",
+        "basis": "reported"
+      },
+      "protein": {
+        "value": "3.5",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "fat_total": {
+        "value": "3.9",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "carbs_available": {
+        "value": "7.7",
+        "unit": "g",
+        "basis": "reported"
+      },
+      "sodium": {
+        "value": "47",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "calcium": {
+        "value": "99",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "80.1",
+        "unit": "kcal",
+        "basis": "derived"
+      },
+      "salt_equivalent": {
+        "value": "0.12",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [],
+    "allergens": {
+      "contains": [
+        "milk"
+      ],
+      "declared_contains": [
+        "milk"
+      ],
+      "inferred_from_ingredients": [
+        "milk"
+      ],
+      "may_contain": [
+        "peach"
+      ]
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "150",
+        "unit": "g"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "502.5",
+          "unit": "kJ",
+          "basis": "derived"
+        },
+        "protein": {
+          "value": "5.3",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "fat_total": {
+          "value": "5.9",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "carbs_available": {
+          "value": "11.6",
+          "unit": "g",
+          "basis": "derived"
+        },
+        "sodium": {
+          "value": "70.5",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "calcium": {
+          "value": "148.5",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "120.2",
+          "unit": "kcal",
+          "basis": "derived"
+        },
+        "salt_equivalent": {
+          "value": "0.18",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:7a8b8a7a3def0436e5a02161594c8f08a9cd522ba2d415f22f2bc52316849248",
+  "label_fingerprint": "sha256:705193a024a0a4df782b862cec49430939abdd85a78caab2932b6407f7d320f6"
+}

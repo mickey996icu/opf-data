@@ -1,0 +1,400 @@
+{
+  "opf_schema": "0.3",
+  "id": "gtin:06938309700526",
+  "edition_id": "01MAYMD5RW0B0V6663629ZZ2ER",
+  "rev": 1,
+  "track": "CN/default",
+  "supersedes": [],
+  "core": {
+    "regulatory_profile": "CN/GB28050-2025",
+    "net_content": [
+      {
+        "value": "375",
+        "unit": "ml"
+      }
+    ],
+    "special_indicators": [
+      {
+        "name": "碳酸氢钠添加量",
+        "qualifier": ">=",
+        "value": "180",
+        "unit": "mg/L"
+      },
+      {
+        "name": "pH值",
+        "value": "7.8",
+        "tolerance": "0.4"
+      }
+    ],
+    "nutrition_declared": {
+      "basis": {
+        "value": "100",
+        "unit": "ml"
+      },
+      "rows": [
+        {
+          "nutrient": "energy",
+          "value": "0",
+          "unit": "kJ",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "protein",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_total",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "fat_saturated",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "carbs_available",
+          "value": "0",
+          "unit": "g",
+          "nrv_pct": "0"
+        },
+        {
+          "nutrient": "sugars_total",
+          "value": "0",
+          "unit": "g"
+        },
+        {
+          "nutrient": "sodium",
+          "value": "8",
+          "unit": "mg",
+          "nrv_pct": "0"
+        }
+      ]
+    },
+    "allergens_declared": {
+      "contains": [],
+      "may_contain": []
+    },
+    "ingredients_tree": [
+      {
+        "lang": "zh-Hans",
+        "nodes": [
+          {
+            "name": "水"
+          },
+          {
+            "name": "碳酸氢钠",
+            "ins": "500(ii)",
+            "is_additive": true
+          },
+          {
+            "name": "氯化钾",
+            "ins": "508",
+            "is_additive": true
+          },
+          {
+            "name": "安赛蜜",
+            "ins": "950",
+            "is_additive": true
+          },
+          {
+            "name": "三氯蔗糖",
+            "ins": "955",
+            "is_additive": true
+          },
+          {
+            "name": "食用香精"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "brand": "名仁",
+    "product_name": [
+      {
+        "lang": "zh-Hans",
+        "text": "无汽苏打水饮料"
+      }
+    ],
+    "net_content_label": "375ml",
+    "ingredients_text": [
+      {
+        "lang": "zh-Hans",
+        "text": "水,碳酸氢钠,氯化钾,安赛蜜,三氯蔗糖,食用香精"
+      }
+    ],
+    "product_standard": [
+      "T/CNHAW 3"
+    ],
+    "lot_code_rule": "具体生产方信息见瓶体上部打码首个字母标示；保质期至:见瓶体上部",
+    "shelf_life": {
+      "value": "12",
+      "unit": "month",
+      "label": "12个月"
+    },
+    "storage_text": "置于通风、干燥处，避免高温、阳光直射,宜冷藏。",
+    "origin": {
+      "country": "CN"
+    },
+    "parties": [
+      {
+        "role": "commissioner",
+        "name": "焦作市明仁天然药物有限责任公司",
+        "address": "焦作市黄河大道(西段)68号"
+      },
+      {
+        "role": "manufacturer",
+        "name": "焦作市明仁天然药物有限责任公司",
+        "address": "焦作市黄河大道(西段)68号",
+        "plant_code": "X",
+        "license": "SC12741089100011"
+      },
+      {
+        "role": "manufacturer",
+        "name": "焦作市明仁天然药物有限责任公司",
+        "address": "焦作市中原路(南段)2618号",
+        "plant_code": "N",
+        "license": "SC12741089100011"
+      },
+      {
+        "role": "manufacturer",
+        "name": "扬州名仁天然药物有限公司",
+        "address": "扬州市宝应县经济开发区东阳路816号",
+        "plant_code": "Y",
+        "license": "SC10632102301802"
+      }
+    ],
+    "claims_text": [
+      "无糖·弱碱",
+      "明仁药业参与制定(T/CNHAW 3-2018)《无汽(气)苏打水饮料》团体标准",
+      "明仁企业以严格的生产工艺致力于人类的健康事业，一瓶苏打水、一颗关爱心。",
+      "pH值7.8±0.4",
+      "0糖 0脂 0卡",
+      "碳酸氢钠添加量≥180mg/L"
+    ]
+  },
+  "evidence": [
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "full_back_label",
+      "cropped_sha256": "768fe094a9e00fac9337bbd884df5134689468b3e7f68545e8da8c1da3d7ab4d",
+      "media_ref": "opf-media://sha256/768fe094a9e00fac9337bbd884df5134689468b3e7f68545e8da8c1da3d7ab4d",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-28",
+      "evidence_id": "sha256:768fe094a9e00fac9337bbd884df5134689468b3e7f68545e8da8c1da3d7ab4d",
+      "specimen_id": "sp-01maymd5rw"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "barcode_net_content",
+      "cropped_sha256": "ebc9c4be7d3ced7a1489a06a0b54fc01a9f9229dd01b0dd8777e051e1299735c",
+      "media_ref": "opf-media://sha256/ebc9c4be7d3ced7a1489a06a0b54fc01a9f9229dd01b0dd8777e051e1299735c",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-28",
+      "evidence_id": "sha256:ebc9c4be7d3ced7a1489a06a0b54fc01a9f9229dd01b0dd8777e051e1299735c",
+      "specimen_id": "sp-01maymd5rw"
+    },
+    {
+      "type": "label_photo",
+      "provenance": "maintainer",
+      "region": "other",
+      "cropped_sha256": "dd21ab6de05222475bdd39908236e6b325911d9e9f14d900cda56473e5a75fbe",
+      "media_ref": "opf-media://sha256/dd21ab6de05222475bdd39908236e6b325911d9e9f14d900cda56473e5a75fbe",
+      "contributor": "github:mickey996icu",
+      "reported_at": "2026-12-28",
+      "evidence_id": "sha256:dd21ab6de05222475bdd39908236e6b325911d9e9f14d900cda56473e5a75fbe",
+      "specimen_id": "sp-01maymd5rw"
+    }
+  ],
+  "revisions": [
+    {
+      "rev": 1,
+      "kind": "initial",
+      "created_at": "2026-12-28T15:30:49Z",
+      "author": "github:mickey996icu",
+      "provenance": "maintainer",
+      "evidence_refs": [
+        "sha256:768fe094a9e00fac9337bbd884df5134689468b3e7f68545e8da8c1da3d7ab4d",
+        "sha256:ebc9c4be7d3ced7a1489a06a0b54fc01a9f9229dd01b0dd8777e051e1299735c",
+        "sha256:dd21ab6de05222475bdd39908236e6b325911d9e9f14d900cda56473e5a75fbe"
+      ],
+      "patch": [],
+      "reason": "Initial submission of Mingren Still Soda Water 375ml from flat label scan (QR code and scenery cropped out)."
+    }
+  ],
+  "normalized": {
+    "basis": "100ml",
+    "nutrients": {
+      "energy_kj": {
+        "qualifier": "<",
+        "value": "17",
+        "unit": "kJ",
+        "basis": "regulatory_upper_bound"
+      },
+      "protein": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "fat_saturated": {
+        "qualifier": "<",
+        "value": "0.1",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "carbs_available": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sugars_total": {
+        "qualifier": "<",
+        "value": "0.5",
+        "unit": "g",
+        "basis": "regulatory_upper_bound"
+      },
+      "sodium": {
+        "value": "8",
+        "unit": "mg",
+        "basis": "reported"
+      },
+      "energy_kcal": {
+        "value": "4.06",
+        "unit": "kcal",
+        "basis": "regulatory_upper_bound",
+        "qualifier": "<"
+      },
+      "salt_equivalent": {
+        "value": "0.02",
+        "unit": "g",
+        "basis": "derived"
+      }
+    },
+    "additives_ins": [
+      "500(ii)",
+      "508",
+      "950",
+      "955"
+    ],
+    "allergens": {
+      "contains": [],
+      "declared_contains": [],
+      "inferred_from_ingredients": [],
+      "may_contain": []
+    },
+    "per_unit": {
+      "unit_amount": {
+        "value": "375",
+        "unit": "ml"
+      },
+      "nutrients": {
+        "energy_kj": {
+          "value": "63.75",
+          "unit": "kJ",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "protein": {
+          "value": "1.88",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_total": {
+          "value": "1.88",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "fat_saturated": {
+          "value": "0.38",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "carbs_available": {
+          "value": "1.88",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sugars_total": {
+          "value": "1.88",
+          "unit": "g",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "sodium": {
+          "value": "30",
+          "unit": "mg",
+          "basis": "derived"
+        },
+        "energy_kcal": {
+          "value": "15.23",
+          "unit": "kcal",
+          "basis": "regulatory_upper_bound",
+          "qualifier": "<"
+        },
+        "salt_equivalent": {
+          "value": "0.08",
+          "unit": "g",
+          "basis": "derived"
+        }
+      }
+    }
+  },
+  "quality_flags": [
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "energy_kj",
+      "detail": "Declared 0 kJ under CN/GB28050-2025 zero-threshold rule implies <17 kJ/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "protein",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "fat_saturated",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.1 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "carbs_available",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "REGULATORY_ZERO_ROUNDING_ARTIFACT",
+      "field": "sugars_total",
+      "detail": "Declared 0 g under CN/GB28050-2025 zero-threshold rule implies <0.5 g/100ml"
+    },
+    {
+      "code": "SALT_DERIVED_FROM_SODIUM",
+      "field": "salt_equivalent",
+      "detail": "Derived from sodium using ratio 2.5"
+    }
+  ],
+  "core_fingerprint": "sha256:1dfafccda91f9e4079334d7ddffc99270479a46442a9705d44fea93e492d660e",
+  "label_fingerprint": "sha256:72f342f3f39a2557a28ec5e43b1d3c80b6ba094afdc0e11ec7be5c2852586a3a"
+}
